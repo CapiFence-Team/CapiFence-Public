@@ -1,0 +1,193 @@
+# PROPOSED ONLY: publication and dispatch require separate owner approvals.
+name: CapiFence Clock Environment Preflight Once
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Exact confirmation CLOCK_PREFLIGHT_ONCE_NO_6B
+        required: true
+        type: string
+      approved_commit:
+        description: Exact separately approved preflight commit
+        required: true
+        type: string
+      cost_receipt_sha256:
+        description: Fresh independent zero-cost receipt SHA256
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: cf-clock-environment-preflight-once
+  cancel-in-progress: false
+jobs:
+  clock_only:
+    if: ${{ github.repository == 'shlomigerbi1311-source/CapiFence' && github.repository_id == '1475367950' && github.event.repository.private && github.event_name == 'workflow_dispatch' && github.run_number == 1 && github.run_attempt == 1 && github.ref == 'refs/heads/main' && github.actor == 'shlomigerbi1311-source' && github.actor_id == '297635931' && github.triggering_actor == github.actor && inputs.confirmation == 'CLOCK_PREFLIGHT_ONCE_NO_6B' && inputs.approved_commit == github.sha }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 3
+    steps:
+      - name: Observe pre-existing clock; do not modify host
+        shell: bash
+        env:
+          CONFIRMATION: ${{ inputs.confirmation }}
+          APPROVED_COMMIT: ${{ inputs.approved_commit }}
+          COST_RECEIPT_SHA256: ${{ inputs.cost_receipt_sha256 }}
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          timeout --kill-after=3s 105s /usr/bin/python3 -B -S - <<'PYTHON_CLOCK_PREFLIGHT'
+          import datetime, errno, hashlib, json, math, os, pathlib, re, subprocess, sys, time
+          P=pathlib.Path
+          PREFIX='CF_CLOCK_PREFLIGHT_V1 '
+          CAP=512*1024
+          GAP=2_000_000_000
+          SOURCE=['/usr/bin/chronyc','-n','tracking']
+          ENV={'PATH':'/usr/bin:/bin','LC_ALL':'C','HOME':'/tmp'}
+          nbytes=seq=0
+          chain=hashlib.sha256()
+          
+          def need(ok,reason):
+              if not ok: raise RuntimeError(reason)
+          
+          def emit(kind,**fields):
+              global seq,nbytes
+              line=(PREFIX+json.dumps(dict(seq=seq,kind=kind,mono_ns=time.monotonic_ns(),**fields),sort_keys=True,separators=(',',':'),allow_nan=False)+'\n').encode()
+              need(nbytes+len(line)<=CAP,'log limit')
+              sys.stdout.buffer.write(line);sys.stdout.buffer.flush()
+              chain.update(line);nbytes+=len(line);seq+=1
+          
+          def command(args,seconds=1,limit=8192):
+              try:
+                  p=subprocess.run(args,capture_output=True,timeout=seconds,env=ENV)
+                  need(len(p.stdout)+len(p.stderr)<=limit,'command output limit')
+                  return dict(command=args,rc=p.returncode,stdout=p.stdout.decode('utf-8','replace'),stderr=p.stderr.decode('utf-8','replace'))
+              except (OSError,subprocess.TimeoutExpired) as e:
+                  return dict(command=args,rc=None,stdout='',stderr=type(e).__name__)
+          
+          def read_small(path):
+              try:
+                  with open(path,'rb') as f: data=f.read(8193)
+                  if len(data)>8192:return {'status':'too_large'}
+                  return {'status':'ok','value':data.decode('utf-8','replace').strip()}
+              except OSError as e:return {'status':type(e).__name__}
+          
+          def config_summary():
+              # Never log full config or keyfiles, only explicitly safe settings.
+              base=P('/etc/chrony');paths=[P('/etc/chrony.conf'),base/'chrony.conf']
+              for folder in (base/'conf.d',base/'sources.d'):
+                  paths+=sorted(folder.glob('*.conf'))+sorted(folder.glob('*.sources'))
+              result=[]
+              numeric={'maxclockerror','maxslewrate','maxdrift','maxupdateskew','makestep','corrtimeratio','maxchange'}
+              for p in paths[:40]:
+                  if p.is_symlink():result.append({'path':str(p),'status':'symlink_not_read'});continue
+                  if not p.is_file():continue
+                  try:
+                      with p.open('rb') as f:raw=f.read(65537)
+                      if len(raw)>65536:result.append({'path':str(p),'status':'too_large'});continue
+                      ds=[]
+                      for line in raw.decode('utf-8','replace').splitlines():
+                          w=line.split('#',1)[0].strip().split()
+                          if not w:continue
+                          k,*v=w
+                          if k in numeric:
+                              ds.append([k,v if all(re.fullmatch(r'[+-]?[0-9]+(?:\.[0-9]+)?',x) for x in v) else ['UNPARSED']])
+                          elif k in {'server','pool','peer'} and v:
+                              ds.append([k,v[0] if re.fullmatch(r'[A-Za-z0-9.:%_-]{1,253}',v[0]) else 'UNPARSED',{'nts':'nts' in v,'key_configured':'key' in v}])
+                          elif k=='refclock' and len(v)>=2:
+                              ds.append([k,v[0] if v[0] in ('PHC','PPS','SHM','SOCK') else 'OTHER',v[1] if re.fullmatch(r'/dev/[A-Za-z0-9_./-]+',v[1]) else 'UNPARSED'])
+                          elif k in {'include','confdir','sourcedir'}:
+                              ds.append([k,[x if re.fullmatch(r'/[A-Za-z0-9_./*?-]+',x) else 'UNPARSED' for x in v]])
+                          elif k in {'local','manual','rtcsync','leapsectz','leapsecmode'}:ds.append([k,'present'])
+                      result.append({'path':str(p),'status':'ok','directives':ds})
+                  except OSError as e:result.append({'path':str(p),'status':type(e).__name__})
+              return {'files':result,'complete_claim':False,'candidates_seen':len(paths),'candidate_path_limit':40}
+          
+          def inventory(label):
+              cmds=[['/usr/bin/chronyc','-v'],['/usr/bin/chronyc','-n','sources'],['/usr/bin/chronyc','-N','sources'],['/usr/bin/chronyc','-n','sourcestats'],['/usr/bin/chronyc','-n','authdata'],['/usr/bin/chronyc','-n','ntpdata'],['/usr/bin/systemctl','is-active','chrony.service','chronyd.service','systemd-timesyncd.service'],['/usr/bin/systemctl','show','chrony.service','-p','MainPID','-p','ActiveState','-p','SubState','-p','FragmentPath'],['/usr/bin/dpkg-query','-W','chrony']]
+              for args in cmds:emit('inventory',label=label,**command(args))
+              emit('config_summary',label=label,**config_summary())
+          
+          def check(fd):
+              try:os.read(fd,8)
+              except BlockingIOError as e:need(e.errno==errno.EAGAIN,'timerfd read error')
+              except OSError as e:
+                  if e.errno==errno.ECANCELED:raise RuntimeError('clock discontinuity')
+                  raise
+              else:raise RuntimeError('timerfd expired')
+              rem,interval=os.timerfd_gettime_ns(fd)
+              need(rem>0 and interval==0,'timerfd not armed')
+              return 'armed_EAGAIN'
+          
+          def parse(raw,wl,wh,ml,mh,res):
+              d={}
+              for line in raw.splitlines():
+                  if not line.strip():continue
+                  k,sep,v=line.partition(':')
+                  need(sep and k.strip() not in d,'tracking format')
+                  d[k.strip()]=v.strip()
+              ref=d.get('Reference ID','').split()
+              need(ref and re.fullmatch(r'[0-9A-F]{8}',ref[0]) and ref[0] not in ('00000000','7F7F0101'),'nonexternal reference')
+              need(re.fullmatch(r'[1-9]|1[0-5]',d.get('Stratum','')) and d.get('Leap status')=='Normal','unsynchronized')
+              def sec(k):
+                  m=re.fullmatch(r'([0-9]+(?:\.[0-9]+)?) seconds',d[k]);need(m is not None,'tracking units');return float(m.group(1))
+              m=re.fullmatch(r'([0-9]+(?:\.[0-9]+)?) seconds (?:fast|slow) of NTP time',d['System time']);need(m is not None,'offset units')
+              ns=int(datetime.datetime.strptime(d['Ref time (UTC)'],'%a %b %d %H:%M:%S %Y').replace(tzinfo=datetime.timezone.utc).timestamp()*1e9)
+              age=(wh-ns)/1e9
+              need(-.05<=age<=300 and wl<=wh and ml<=mh and 0<res<=1_000_000,'freshness or bracket or resolution')
+              base=float(m.group(1))+sec('Root dispersion')+sec('Root delay')/2+max(wh-wl,mh-ml)/1e9+2*res/1e9
+              need(math.isfinite(base) and 0<=base<=.05,'base bound > 50ms')
+              return ref[0],age,base
+          
+          def main():
+              fd=None
+              try:
+                  want={'GITHUB_REPOSITORY':'shlomigerbi1311-source/CapiFence','GITHUB_REPOSITORY_ID':'1475367950','GITHUB_ACTOR':'shlomigerbi1311-source','GITHUB_ACTOR_ID':'297635931','GITHUB_TRIGGERING_ACTOR':'shlomigerbi1311-source','GITHUB_EVENT_NAME':'workflow_dispatch','GITHUB_RUN_NUMBER':'1','GITHUB_RUN_ATTEMPT':'1','GITHUB_REF':'refs/heads/main','RUNNER_ENVIRONMENT':'github-hosted','RUNNER_OS':'Linux','RUNNER_ARCH':'X64'}
+                  need(all(os.environ.get(k)==v for k,v in want.items()),'runner/repo/owner identity')
+                  need(os.environ.get('APPROVED_COMMIT')==os.environ.get('GITHUB_SHA') and re.fullmatch('[0-9a-f]{40}',os.environ['APPROVED_COMMIT']),'commit mismatch')
+                  cost=os.environ.get('COST_RECEIPT_SHA256','')
+                  need(re.fullmatch('[0-9a-f]{64}',cost) and set(cost)!={'0'},'missing cost receipt digest')
+                  need(os.environ.get('CONFIRMATION')=='CLOCK_PREFLIGHT_ONCE_NO_6B','confirmation')
+                  emit('identity',identities={k:os.environ[k] for k in want},run_id=os.environ.get('GITHUB_RUN_ID'),job=os.environ.get('GITHUB_JOB'),commit=os.environ['APPROVED_COMMIT'],cost_receipt_sha256=cost,image_os=os.environ.get('ImageOS'),image_version=os.environ.get('ImageVersion'),python=sys.version.split()[0],kernel=os.uname().release,boot_id_sha256=hashlib.sha256(read_small('/proc/sys/kernel/random/boot_id').get('value','').encode()).hexdigest())
+                  need(sys.version_info>=(3,13),'system Python timerfd unavailable')
+                  emit('provider_hints',values={p:read_small(p) for p in ['/sys/class/dmi/id/sys_vendor','/sys/class/dmi/id/product_name','/sys/devices/system/clocksource/clocksource0/current_clocksource','/run/cloud-init/cloud-id']},ptp=[{'name':p.name,'clock_name':read_small(str(p/'clock_name'))} for p in sorted(P('/sys/class/ptp').glob('ptp*'))[:16]],virt=command(['/usr/bin/systemd-detect-virt']))
+                  emit('ptp_error_bounds',values=[{'device':p.parent.name,'bound':read_small(str(p))} for p in sorted(P('/sys/bus/pci/devices').glob('*/phc_error_bound'))[:16]])
+                  inventory('before')
+                  res=max(1,math.ceil(time.clock_getres(time.CLOCK_REALTIME)*1e9),math.ceil(time.clock_getres(time.CLOCK_MONOTONIC)*1e9))
+                  fd=os.timerfd_create(time.CLOCK_REALTIME,flags=os.TFD_NONBLOCK|os.TFD_CLOEXEC)
+                  os.timerfd_settime_ns(fd,flags=os.TFD_TIMER_ABSTIME|os.TFD_TIMER_CANCEL_ON_SET,initial=time.time_ns()+1800*10**9,interval=0)
+                  emit('detector_start',resolution_ns=res,detector=check(fd),monotonic_adjustable=time.get_clock_info('monotonic').adjustable)
+                  need(not time.get_clock_info('monotonic').adjustable,'monotonic adjustable')
+                  previous=None;reference=None;maximum=0.;max_age=0.;count=0;first=None
+                  while True:
+                      before=check(fd);ml=time.monotonic_ns();wl=time.time_ns()
+                      v=command(SOURCE,.75,4096);wh=time.time_ns();mh=time.monotonic_ns()
+                      emit('sample',**v,wall_lo_ns=wl,wall_hi_ns=wh,mono_lo_ns=ml,mono_hi_ns=mh,detector_before=before)
+                      after=check(fd)
+                      emit('sample_end',detector_after=after)
+                      need(v['rc']==0 and not v['stderr'],'tracking unavailable')
+                      rid,age,base=parse(v['stdout'],wl,wh,ml,mh,res)
+                      if previous:
+                          pml,pmh,pwh=previous
+                          need(pmh<=ml and mh-pml<=GAP and pwh<=wl,'sample continuity')
+                      else:first=ml;reference=rid
+                      need(reference==rid,'source changed')
+                      previous=(ml,mh,wh);maximum=max(maximum,base);max_age=max(max_age,age);count+=1
+                      if mh-first>=60_000_000_000:break
+                      time.sleep(.75)
+                  need(count>=31,'insufficient samples')
+                  headroom=min(10000.,max(0.,(.05-maximum)*1e6/2))
+                  emit('sampling_complete',count=count,first_mono_ns=first,last_mono_ns=previous[1],reference_id=reference,max_age_seconds=max_age,max_base_seconds=maximum,headroom_rate_ppm=headroom,bound_at_10000_ppm=maximum+.02,detector=check(fd))
+                  inventory('after')
+                  emit('final_detector',status=check(fd))
+                  need(headroom>0,'no positive rate headroom')
+                  emit('result',decision='OBSERVATION_COMPLETE_REVIEW_REQUIRED',approved_rate_ppm=None,source_policy_approved=False,qualification_authorized=False)
+                  return 0
+              except Exception as e:
+                  reason=str(e) if isinstance(e,RuntimeError) else type(e).__name__
+                  try:emit('result',decision='HOLD',reason=reason,qualification_authorized=False)
+                  except Exception:pass
+                  return 1
+              finally:
+                  if fd is not None:os.close(fd)
+                  print('CF_CLOCK_PREFLIGHT_SEAL '+json.dumps({'record_count':seq,'record_bytes':nbytes,'sha256':chain.hexdigest()},sort_keys=True,separators=(',',':')),flush=True)
+          if __name__=='__main__':sys.exit(main())
+          PYTHON_CLOCK_PREFLIGHT

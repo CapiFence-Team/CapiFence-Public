@@ -1,0 +1,1 @@
+Before any execution, static inspection identified Python tuple/list comparison in parity check. Normalize tuple to list for equality; no change to expected results, scenarios or evaluator. Initial frozen runner and manifest retained in prefreeze. This is the final pre-execution freeze.

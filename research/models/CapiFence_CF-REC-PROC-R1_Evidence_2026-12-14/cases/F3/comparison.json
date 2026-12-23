@@ -1,0 +1,120 @@
+{
+  "base": "F3",
+  "calibrated": true,
+  "execution": {
+    "checkpoint": {
+      "checkpoint": "before_effect",
+      "k": "tenant-test/intent-test/0"
+    },
+    "kill_verified": true,
+    "returncode": -9
+  },
+  "id": "F3",
+  "mismatches": [],
+  "mutant": "none",
+  "pass": true,
+  "post": {
+    "c": [
+      0,
+      0
+    ],
+    "effects_exact": true,
+    "external_marker": 1,
+    "generation": 1,
+    "history": [
+      "RESERVE",
+      "CUT"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "CUT",
+    "r": [
+      1,
+      1
+    ],
+    "raw_effects": [],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CUT"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "CUT",
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slots": 1,
+    "target": 0,
+    "target_integrity": "ok"
+  },
+  "pre": {
+    "c": [
+      0,
+      0
+    ],
+    "effects_exact": true,
+    "external_marker": 1,
+    "generation": 1,
+    "history": [
+      "RESERVE",
+      "CUT"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "CUT",
+    "r": [
+      1,
+      1
+    ],
+    "raw_effects": [],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CUT"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "CUT",
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slots": 1,
+    "target": 0,
+    "target_integrity": "ok"
+  },
+  "recovery": {
+    "admitted_new": false,
+    "continuity": true,
+    "decision": "NO_RIGHT_HOLD",
+    "observed_generation": 1,
+    "observed_phase": "CUT",
+    "reason": "UNKNOWN_EFFECT",
+    "right": false
+  },
+  "recovery_returncode": 0
+}

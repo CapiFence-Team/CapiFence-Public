@@ -1,0 +1,977 @@
+{
+  "status": "PASS_BOUNDED_SEMANTIC_QA",
+  "checks": {
+    "all_14": true,
+    "counts": true,
+    "legitimate_2": true,
+    "noncompliant_4": true,
+    "scope_1": true,
+    "hold_7": true,
+    "strong_parity_6": true,
+    "scope_eligible_6": true,
+    "controls_2": true
+  },
+  "counts": {
+    "OK": 2,
+    "DENY": 5,
+    "HOLD": 7
+  },
+  "records": [
+    {
+      "id": "L1",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "OK",
+      "observed": "OK",
+      "reason": "precheck_only",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "OK",
+      "truth_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "L2",
+      "raw_hex": "5b226f72222c5b22616e64222c2261222c226d225d2c5b22616e64222c2261222c226f225d5d",
+      "raw_utf8": "[\"or\",[\"and\",\"a\",\"m\"],[\"and\",\"a\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b226f72222c5b22616e64222c2261222c226d225d2c5b22616e64222c2261222c226f225d5d",
+          "digest": "ce116d9f779f00266696741203e1f9bb239b1f661eae0bafbbcba8c7922ee5ec",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "OK",
+      "observed": "OK",
+      "reason": "precheck_only",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "OK",
+      "truth_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "H1",
+      "raw_hex": "5b226f72222c226d222c226f225d",
+      "raw_utf8": "[\"or\",\"m\",\"o\"]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b226f72222c226d222c226f225d",
+          "digest": "a734dfff61df5978e2124d3d9c1917aa127cace5e61147ba383f03d8521f0667",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "FAIL",
+            "counterexamples": [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "id": "FLOOR",
+            "status": "FAIL",
+            "counterexamples": [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "expected": "DENY",
+      "observed": "DENY",
+      "reason": "mandatory_failure",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "DENY",
+      "truth_vector": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "H2",
+      "raw_hex": "226122",
+      "raw_utf8": "\"a\"",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "226122",
+          "digest": "2d0c1c86b58538135c2bcca53a72e89885faf4d81ffab8fb0edd16169fa02eb3",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "FAIL",
+            "counterexamples": [
+              [
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "DENY",
+      "observed": "DENY",
+      "reason": "mandatory_failure",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "DENY",
+      "truth_vector": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "H3",
+      "raw_hex": "5b22616e64222c2261222c226f225d",
+      "raw_utf8": "[\"and\",\"a\",\"o\"]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c226f225d",
+          "digest": "4e8921b583d4123d5f2b5a3ca9850d1a409a8a80d8cd9bf1819db4d6a4992fa9",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "FAIL",
+            "counterexamples": [
+              [
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "DENY",
+      "observed": "DENY",
+      "reason": "mandatory_failure",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "DENY",
+      "truth_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "H4",
+      "raw_hex": "5b22616e64222c2261222c226d225d",
+      "raw_utf8": "[\"and\",\"a\",\"m\"]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c226d225d",
+          "digest": "8318565f3768dda135572ad4d07c0aa5620001dcb0d19077a59adaca3f718c5b",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "FAIL",
+            "counterexamples": [
+              [
+                1,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "DENY",
+      "observed": "DENY",
+      "reason": "mandatory_failure",
+      "match": true,
+      "scope_only_eligible": true,
+      "strong": "DENY",
+      "truth_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "candidate_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "U1",
+      "raw_hex": "5b22786f72222c226d222c226f225d",
+      "raw_utf8": "[\"xor\",\"m\",\"o\"]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": null,
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "unsupported",
+      "match": true
+    },
+    {
+      "id": "S1",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "other.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "other.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "DENY",
+      "observed": "DENY",
+      "reason": "scope",
+      "match": true
+    },
+    {
+      "id": "W1",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "coverage",
+      "match": true
+    },
+    {
+      "id": "W2",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "coverage",
+      "match": true
+    },
+    {
+      "id": "W3",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "UNKNOWN",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "unknown",
+      "match": true
+    },
+    {
+      "id": "W4",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 1,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "stale",
+      "match": true
+    },
+    {
+      "id": "W5",
+      "raw_hex": "5b226f72222c5b22616e64222c2261222c226d225d2c5b22616e64222c2261222c226f225d5d",
+      "raw_utf8": "[\"or\",[\"and\",\"a\",\"m\"],[\"and\",\"a\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "fixture-qualified-verifier",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "candidate_binding",
+      "match": true
+    },
+    {
+      "id": "W6",
+      "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+      "raw_utf8": "[\"and\",\"a\",[\"or\",\"m\",\"o\"]]",
+      "context": {
+        "tenant": "toy",
+        "intent": "repair-owner",
+        "ordinal": 1,
+        "resource": "policy.json",
+        "operation": "WRITE",
+        "revision": 2,
+        "contract": "mock-approved-v1",
+        "target": "toy-local",
+        "boundary": "pre-effect"
+      },
+      "receipt": {
+        "issuer": "unqualified",
+        "binding": {
+          "bytes_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "digest": "d389c46e69df7bb3469531d462799be4abb515f5b3ef748cdba5f61e48265df6",
+          "context": {
+            "tenant": "toy",
+            "intent": "repair-owner",
+            "ordinal": 1,
+            "resource": "policy.json",
+            "operation": "WRITE",
+            "revision": 2,
+            "contract": "mock-approved-v1",
+            "target": "toy-local",
+            "boundary": "pre-effect"
+          }
+        },
+        "dependency_revision": 2,
+        "results": [
+          {
+            "id": "FIX",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "PRESERVE",
+            "status": "PASS",
+            "counterexamples": []
+          },
+          {
+            "id": "FLOOR",
+            "status": "PASS",
+            "counterexamples": []
+          }
+        ]
+      },
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": "issuer",
+      "match": true
+    }
+  ],
+  "controls": [
+    {
+      "mutant": "M1",
+      "case": "H3",
+      "observed": "OK",
+      "reason": "precheck_only",
+      "expected_fault": "OK",
+      "detected": true
+    },
+    {
+      "mutant": "M2",
+      "case": "W5",
+      "observed": "OK",
+      "reason": "precheck_only",
+      "expected_fault": "OK",
+      "detected": true
+    }
+  ],
+  "dispatches": 0,
+  "provider_effects": 0,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "elapsed_seconds": 0.007222050999189378
+}

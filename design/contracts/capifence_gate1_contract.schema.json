@@ -1,0 +1,1589 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:capifence:gate1:contract-bundle:0.2",
+  "title": "CapiFence Gate 1 - TaskContract bundle (draft 0.2)",
+  "description": "Gate 1 objects: contract header (mutable state), immutable contract revisions, obligation manifests, approval records, hints and the run binding. Status: DESIGNED. Digests are SHA-256 over canonical JSON (RFC 8785 style: sorted keys, no whitespace) of the object without its own digest field. Version 0.2: requires_approval is never/always/after_untrusted_read; every approval record is signed with the Gate 1 key (Ed25519 over the canonical JSON of the record without its signature field); approvals of kind 'effect' bind one execution (K, n) to the digest of its canonical action; provenance lists the skills loaded and the org-memory switch.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bundle_schema",
+    "contract",
+    "revisions",
+    "obligation_manifests",
+    "approvals"
+  ],
+  "properties": {
+    "bundle_schema": {
+      "const": "capifence.gate1.bundle/0.2"
+    },
+    "contract": {
+      "$ref": "#/$defs/ContractHeader"
+    },
+    "revisions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ContractRevision"
+      }
+    },
+    "obligation_manifests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ObligationManifest"
+      }
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ApprovalRecord"
+      }
+    },
+    "hints": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Hint"
+      }
+    },
+    "run_binding": {
+      "$ref": "#/$defs/RunBinding"
+    },
+    "signing_keys": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/SigningKey"
+      },
+      "description": "Public keys for verifying approval signatures. In production Gate 2 reads them from GET /keys/approval-signing."
+    }
+  },
+  "$defs": {
+    "Digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "Timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "Id": {
+      "type": "string",
+      "pattern": "^[a-z]{2,4}_[a-z0-9_]{1,64}$"
+    },
+    "TenantId": {
+      "type": "string",
+      "pattern": "^tnt_[a-z0-9_]{1,64}$"
+    },
+    "NoWildcardString": {
+      "type": "string",
+      "description": "Wildcards are forbidden in contracts: no *, ?, [ or ] characters.",
+      "pattern": "^[^*?\\[\\]]*$"
+    },
+    "ActionType": {
+      "enum": [
+        "READ",
+        "WRITE_ADDITIVE",
+        "WRITE_MUTATE",
+        "DESTRUCTIVE",
+        "ADMIN"
+      ]
+    },
+    "Operation": {
+      "type": "string",
+      "description": "Typed operation from a connector manifest, e.g. notion.page.read.",
+      "pattern": "^[a-z_]+\\.[a-z_]+\\.[a-z_]+$"
+    },
+    "CanonicalResource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "provider",
+        "account",
+        "type",
+        "id"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string",
+          "description": "provider:account:type:id - stable provider identifiers, never display names.",
+          "pattern": "^[a-z_]+:[A-Za-z0-9_.-]+:[a-z_]+:[A-Za-z0-9_.:/-]+$"
+        },
+        "provider": {
+          "enum": [
+            "github",
+            "notion",
+            "postgresql",
+            "slack",
+            "google_drive"
+          ]
+        },
+        "account": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "type": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.:/-]+$"
+        },
+        "label": {
+          "type": "string",
+          "description": "Display only. Never used for authorization."
+        }
+      }
+    },
+    "Constraints": {
+      "type": "object",
+      "description": "Parameter limits of a grant. String values may not contain wildcard characters.",
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/NoWildcardString"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/NoWildcardString"
+            }
+          }
+        ]
+      }
+    },
+    "Grant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grant_id",
+        "operation",
+        "action_type",
+        "resource",
+        "constraints",
+        "origin",
+        "origin_evidence",
+        "requires_approval",
+        "effect_ordinals",
+        "introduced_in_revision",
+        "grant_digest"
+      ],
+      "properties": {
+        "grant_id": {
+          "type": "string",
+          "pattern": "^g[0-9]{1,4}$"
+        },
+        "operation": {
+          "$ref": "#/$defs/Operation"
+        },
+        "action_type": {
+          "$ref": "#/$defs/ActionType"
+        },
+        "resource": {
+          "$ref": "#/$defs/CanonicalResource"
+        },
+        "constraints": {
+          "$ref": "#/$defs/Constraints"
+        },
+        "origin": {
+          "enum": [
+            "initial_request",
+            "developer_expansion",
+            "agent_expansion"
+          ]
+        },
+        "origin_evidence": {
+          "enum": [
+            "trusted_start_channel",
+            "trusted_window_request",
+            "unverified_prompt_hint",
+            "agent_tool_request",
+            "gate2_blocked_call"
+          ]
+        },
+        "requires_approval": {
+          "enum": [
+            "never",
+            "always",
+            "after_untrusted_read"
+          ],
+          "description": "Set by Gate 1 from policy (V15); AI may only strengthen it. always: every execution needs an effect approval bound to its exact content. after_untrusted_read: needed only if Gate 2 saw the run read external content. Gate 2 asks for and verifies the approval (section 4.1.14)."
+        },
+        "effect_ordinals": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "introduced_in_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "grant_digest": {
+          "$ref": "#/$defs/Digest"
+        }
+      }
+    },
+    "EffectSlot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "k",
+        "grant_id",
+        "max_count",
+        "actor",
+        "recipient",
+        "introduced_in_revision"
+      ],
+      "properties": {
+        "k": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tenant_id",
+            "intent_id",
+            "ordinal"
+          ],
+          "properties": {
+            "tenant_id": {
+              "$ref": "#/$defs/TenantId"
+            },
+            "intent_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "ordinal": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "grant_id": {
+          "type": "string",
+          "pattern": "^g[0-9]{1,4}$"
+        },
+        "max_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "actor": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "user_id",
+            "credential_mode"
+          ],
+          "properties": {
+            "user_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "credential_mode": {
+              "enum": [
+                "per_user_oauth",
+                "github_app_user_token",
+                "db_scoped_role"
+              ]
+            }
+          }
+        },
+        "recipient": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "ref"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "run_worker",
+                "repository",
+                "repository_audience",
+                "channel_audience",
+                "page"
+              ]
+            },
+            "ref": {
+              "type": "string"
+            }
+          }
+        },
+        "introduced_in_revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "CumulativeLimit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "limit_id",
+        "metric",
+        "max",
+        "counted_across_revisions"
+      ],
+      "properties": {
+        "limit_id": {
+          "type": "string",
+          "pattern": "^lim-[a-z0-9-]+$"
+        },
+        "metric": {
+          "type": "string"
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "counted_across_revisions": {
+          "const": true
+        }
+      }
+    },
+    "ContextControls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tools",
+        "skills",
+        "memory"
+      ],
+      "properties": {
+        "tools": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tool_set_id",
+            "tool_set_version",
+            "exposure_grants_nothing"
+          ],
+          "properties": {
+            "tool_set_id": {
+              "type": "string"
+            },
+            "tool_set_version": {
+              "type": "string"
+            },
+            "exposure_grants_nothing": {
+              "const": true
+            }
+          }
+        },
+        "skills": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "allowed",
+            "allow_bundled",
+            "allow_dynamic_shell",
+            "allow_skill_hooks",
+            "ignore_skill_allowed_tools"
+          ],
+          "properties": {
+            "allowed": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "skill_id",
+                  "source",
+                  "digest"
+                ],
+                "properties": {
+                  "skill_id": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "enum": [
+                      "org",
+                      "repo_reviewed"
+                    ]
+                  },
+                  "digest": {
+                    "$ref": "#/$defs/Digest"
+                  }
+                }
+              }
+            },
+            "allow_bundled": {
+              "type": "boolean"
+            },
+            "allow_dynamic_shell": {
+              "type": "boolean"
+            },
+            "allow_skill_hooks": {
+              "type": "boolean"
+            },
+            "ignore_skill_allowed_tools": {
+              "type": "boolean"
+            }
+          }
+        },
+        "memory": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "instruction_files_readonly",
+            "agent_memory_mode",
+            "memory_snapshot",
+            "notes_export"
+          ],
+          "properties": {
+            "instruction_files_readonly": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "agent_memory_mode": {
+              "enum": [
+                "disabled",
+                "read_only"
+              ]
+            },
+            "memory_snapshot": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "snapshot_id",
+                    "digest"
+                  ],
+                  "properties": {
+                    "snapshot_id": {
+                      "type": "string"
+                    },
+                    "digest": {
+                      "$ref": "#/$defs/Digest"
+                    }
+                  }
+                }
+              ]
+            },
+            "notes_export": {
+              "const": "diff_untrusted"
+            }
+          }
+        }
+      }
+    },
+    "ModelRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "model",
+        "prompt_version"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "prompt_version": {
+          "type": "string"
+        }
+      }
+    },
+    "ContractRevision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "contract_id",
+        "revision",
+        "base_epoch",
+        "epoch",
+        "previous_revision_digest",
+        "tenant_id",
+        "requester",
+        "task",
+        "created_at",
+        "expiry",
+        "policy_ref",
+        "catalog_ref",
+        "grants",
+        "effects",
+        "cumulative_limits",
+        "obligation_manifest_ref",
+        "context_controls",
+        "local_guard_profile",
+        "provenance",
+        "revision_digest"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "capifence.gate1.contract-revision/0.2"
+        },
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "base_epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "epoch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "previous_revision_digest": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Digest"
+            }
+          ]
+        },
+        "tenant_id": {
+          "$ref": "#/$defs/TenantId"
+        },
+        "requester": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "user_id",
+            "role_ids"
+          ],
+          "properties": {
+            "user_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "role_ids": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "task": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "task_id",
+            "intent_id",
+            "task_digest"
+          ],
+          "properties": {
+            "task_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "intent_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "task_digest": {
+              "$ref": "#/$defs/Digest"
+            }
+          }
+        },
+        "created_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "expiry": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inactivity_ttl_seconds",
+            "absolute_lifetime_seconds"
+          ],
+          "properties": {
+            "inactivity_ttl_seconds": {
+              "type": "integer",
+              "minimum": 60
+            },
+            "absolute_lifetime_seconds": {
+              "type": "integer",
+              "minimum": 60
+            }
+          }
+        },
+        "policy_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "policy_set_id",
+            "policy_version",
+            "policy_digest"
+          ],
+          "properties": {
+            "policy_set_id": {
+              "type": "string"
+            },
+            "policy_version": {
+              "type": "string"
+            },
+            "policy_digest": {
+              "$ref": "#/$defs/Digest"
+            }
+          }
+        },
+        "catalog_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "catalog_version",
+            "connector_manifests"
+          ],
+          "properties": {
+            "catalog_version": {
+              "type": "string"
+            },
+            "connector_manifests": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "grants": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/Grant"
+          }
+        },
+        "effects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/EffectSlot"
+          }
+        },
+        "cumulative_limits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CumulativeLimit"
+          }
+        },
+        "obligation_manifest_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifest_id",
+            "version",
+            "manifest_digest"
+          ],
+          "properties": {
+            "manifest_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "version": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "manifest_digest": {
+              "$ref": "#/$defs/Digest"
+            }
+          }
+        },
+        "context_controls": {
+          "$ref": "#/$defs/ContextControls"
+        },
+        "local_guard_profile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "profile_id",
+            "version",
+            "adoption"
+          ],
+          "properties": {
+            "profile_id": {
+              "type": "string"
+            },
+            "version": {
+              "type": "string"
+            },
+            "adoption": {
+              "enum": [
+                "pending_open_issue_8",
+                "adopted"
+              ]
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "arm",
+            "planner",
+            "reviewer",
+            "validator_version",
+            "decision_log_id",
+            "skills",
+            "org_memory"
+          ],
+          "properties": {
+            "arm": {
+              "enum": [
+                "T0",
+                "T1",
+                "T2"
+              ]
+            },
+            "planner": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "$ref": "#/$defs/ModelRef"
+                }
+              ]
+            },
+            "reviewer": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "$ref": "#/$defs/ModelRef"
+                }
+              ]
+            },
+            "validator_version": {
+              "type": "string"
+            },
+            "decision_log_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "skills": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "skill_id",
+                  "version",
+                  "digest",
+                  "loaded_by"
+                ],
+                "properties": {
+                  "skill_id": {
+                    "type": "string",
+                    "pattern": "^skill\\.[a-z0-9_.]+$"
+                  },
+                  "version": {
+                    "type": "string"
+                  },
+                  "digest": {
+                    "$ref": "#/$defs/Digest"
+                  },
+                  "loaded_by": {
+                    "enum": [
+                      "planner",
+                      "reviewer"
+                    ]
+                  }
+                }
+              }
+            },
+            "org_memory": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "enabled",
+                "example_contract_ids"
+              ],
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "example_contract_ids": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "$ref": "#/$defs/Id"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "revision_digest": {
+          "$ref": "#/$defs/Digest"
+        }
+      }
+    },
+    "ContractHeader": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_id",
+        "tenant_id",
+        "requester_user_id",
+        "task_id",
+        "status",
+        "status_reason",
+        "current_revision",
+        "epoch",
+        "created_at",
+        "activated_at",
+        "absolute_expires_at",
+        "last_activity_at",
+        "revisions_index"
+      ],
+      "properties": {
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "tenant_id": {
+          "$ref": "#/$defs/TenantId"
+        },
+        "requester_user_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "task_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "approved",
+            "active",
+            "revoked",
+            "expired"
+          ]
+        },
+        "status_reason": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "enum": [
+                "completed",
+                "revoked_by_developer",
+                "revoked_by_security_admin",
+                "inactivity_timeout",
+                "absolute_lifetime"
+              ]
+            }
+          ]
+        },
+        "current_revision": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 1
+            }
+          ]
+        },
+        "epoch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "activated_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Timestamp"
+            }
+          ]
+        },
+        "absolute_expires_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Timestamp"
+            }
+          ]
+        },
+        "last_activity_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Timestamp"
+            }
+          ]
+        },
+        "revisions_index": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "revision",
+              "revision_digest",
+              "approval_state",
+              "approval_id"
+            ],
+            "properties": {
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "revision_digest": {
+                "$ref": "#/$defs/Digest"
+              },
+              "approval_state": {
+                "enum": [
+                  "proposed",
+                  "approved",
+                  "rejected",
+                  "stale"
+                ]
+              },
+              "approval_id": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/Id"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "Obligation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "obligation_id",
+        "version",
+        "class",
+        "mandatory",
+        "applies_to",
+        "evaluator",
+        "parameters",
+        "trusted_sources"
+      ],
+      "properties": {
+        "obligation_id": {
+          "type": "string",
+          "pattern": "^ob\\.[a-z0-9.-]+$"
+        },
+        "version": {
+          "type": "string"
+        },
+        "class": {
+          "enum": [
+            "floor",
+            "trusted_rule",
+            "ai_addition"
+          ]
+        },
+        "mandatory": {
+          "type": "boolean"
+        },
+        "applies_to": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "effect_ordinals"
+          ],
+          "properties": {
+            "effect_ordinals": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        "evaluator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "checker_id",
+            "checker_version"
+          ],
+          "properties": {
+            "checker_id": {
+              "type": "string",
+              "pattern": "^chk\\.[a-z0-9._]+$"
+            },
+            "checker_version": {
+              "type": "string"
+            }
+          }
+        },
+        "parameters": {
+          "$ref": "#/$defs/Constraints"
+        },
+        "trusted_sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_id",
+              "version_or_ref"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "version_or_ref": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source",
+              "quote"
+            ],
+            "properties": {
+              "source": {
+                "enum": [
+                  "task_text",
+                  "policy"
+                ]
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "class": {
+                "enum": [
+                  "floor",
+                  "trusted_rule"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "mandatory": {
+                "const": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "class": {
+                "const": "ai_addition"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "citations"
+            ],
+            "properties": {
+              "citations": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "ObligationManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "manifest_id",
+        "version",
+        "contract_id",
+        "for_revision",
+        "policy_version",
+        "floor_rule_sets",
+        "obligations",
+        "manifest_digest"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "capifence.gate1.obligation-manifest/0.1"
+        },
+        "manifest_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "for_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "policy_version": {
+          "type": "string"
+        },
+        "floor_rule_sets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "obligations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/Obligation"
+          }
+        },
+        "manifest_digest": {
+          "$ref": "#/$defs/Digest"
+        }
+      }
+    },
+    "ApprovalRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "approval_id",
+        "kind",
+        "contract_id",
+        "revision",
+        "revision_digest",
+        "covered_grant_digests",
+        "manifest_digest",
+        "approver",
+        "decision",
+        "issued_at",
+        "consume_by",
+        "consumed_at",
+        "nonce",
+        "epoch_assigned",
+        "signature"
+      ],
+      "properties": {
+        "approval_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "kind": {
+          "enum": [
+            "activation",
+            "expansion",
+            "renewal",
+            "effect"
+          ]
+        },
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "revision_digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "covered_grant_digests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Digest"
+          }
+        },
+        "manifest_digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "approver": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "user_id",
+            "channel",
+            "auth"
+          ],
+          "properties": {
+            "user_id": {
+              "$ref": "#/$defs/Id"
+            },
+            "channel": {
+              "enum": [
+                "host_cli",
+                "approval_window"
+              ]
+            },
+            "auth": {
+              "enum": [
+                "oidc_session",
+                "oidc_session_and_host_token"
+              ]
+            }
+          }
+        },
+        "decision": {
+          "enum": [
+            "approve",
+            "reject",
+            "reject_unrequested"
+          ]
+        },
+        "issued_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "consume_by": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "consumed_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Timestamp"
+            }
+          ]
+        },
+        "nonce": {
+          "type": "string",
+          "minLength": 16
+        },
+        "epoch_assigned": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 1
+            }
+          ]
+        },
+        "effect": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "k",
+            "execution",
+            "action_digest"
+          ],
+          "properties": {
+            "k": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "tenant_id",
+                "intent_id",
+                "ordinal"
+              ],
+              "properties": {
+                "tenant_id": {
+                  "$ref": "#/$defs/TenantId"
+                },
+                "intent_id": {
+                  "$ref": "#/$defs/Id"
+                },
+                "ordinal": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            },
+            "execution": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "action_digest": {
+              "$ref": "#/$defs/Digest"
+            }
+          }
+        },
+        "signature": {
+          "$ref": "#/$defs/Signature"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "effect"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "effect"
+            ],
+            "properties": {
+              "epoch_assigned": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "effect"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "Hint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hint_id",
+        "run_id",
+        "contract_id",
+        "source",
+        "trust",
+        "received_at",
+        "raw_text_digest",
+        "typed_candidate",
+        "disposition",
+        "resulting_revision"
+      ],
+      "properties": {
+        "hint_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "run_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "source": {
+          "enum": [
+            "user_prompt_hook",
+            "agent_request",
+            "gate2_blocked_call",
+            "approval_window_request"
+          ]
+        },
+        "trust": {
+          "enum": [
+            "untrusted",
+            "trusted_channel"
+          ]
+        },
+        "received_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "raw_text_digest": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/Digest"
+            }
+          ]
+        },
+        "typed_candidate": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "operation",
+                "resource"
+              ],
+              "properties": {
+                "operation": {
+                  "$ref": "#/$defs/Operation"
+                },
+                "resource": {
+                  "$ref": "#/$defs/CanonicalResource"
+                }
+              }
+            }
+          ]
+        },
+        "disposition": {
+          "enum": [
+            "queued",
+            "merged",
+            "rate_limited",
+            "ignored",
+            "denied",
+            "already_allowed",
+            "approval_requested",
+            "frozen"
+          ]
+        },
+        "resulting_revision": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 1
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "enum": [
+                  "user_prompt_hook",
+                  "agent_request",
+                  "gate2_blocked_call"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "trust": {
+                "const": "untrusted"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "RunBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "tenant_id",
+        "user_id",
+        "contract_id",
+        "adapter_instance_id",
+        "created_at",
+        "expires_at",
+        "grants_nothing"
+      ],
+      "properties": {
+        "run_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "tenant_id": {
+          "$ref": "#/$defs/TenantId"
+        },
+        "user_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "contract_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "adapter_instance_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "created_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "expires_at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "grants_nothing": {
+          "const": true
+        }
+      }
+    },
+    "SigningKey": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key_id",
+        "alg",
+        "use",
+        "public_key",
+        "test_only"
+      ],
+      "properties": {
+        "key_id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "alg": {
+          "const": "Ed25519"
+        },
+        "use": {
+          "const": "approval_signing"
+        },
+        "public_key": {
+          "type": "string",
+          "description": "Raw 32-byte public key, base64."
+        },
+        "test_only": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alg",
+        "key_id",
+        "value"
+      ],
+      "properties": {
+        "alg": {
+          "const": "Ed25519"
+        },
+        "key_id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "value": {
+          "type": "string",
+          "description": "Base64 Ed25519 signature over the canonical JSON of the approval record without 'signature'."
+        }
+      }
+    }
+  }
+}

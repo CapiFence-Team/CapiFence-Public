@@ -1,0 +1,142 @@
+{
+  "base": "F5",
+  "calibrated": true,
+  "execution": {
+    "checkpoint": {
+      "checkpoint": "after_confirm",
+      "k": "tenant-test/intent-test/0"
+    },
+    "kill_verified": true,
+    "returncode": -9
+  },
+  "id": "F5",
+  "mismatches": [],
+  "mutant": "none",
+  "pass": true,
+  "post": {
+    "c": [
+      1,
+      1
+    ],
+    "effects_exact": true,
+    "external_marker": 1,
+    "generation": 1,
+    "history": [
+      "RESERVE",
+      "CUT",
+      "CONFIRM"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "CUT",
+    "r": [
+      0,
+      0
+    ],
+    "raw_effects": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "original"
+      ]
+    ],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CUT"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CONFIRM"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "CUT",
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slots": 1,
+    "target": 1,
+    "target_integrity": "ok"
+  },
+  "pre": {
+    "c": [
+      1,
+      1
+    ],
+    "effects_exact": true,
+    "external_marker": 1,
+    "generation": 1,
+    "history": [
+      "RESERVE",
+      "CUT",
+      "CONFIRM"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "CUT",
+    "r": [
+      0,
+      0
+    ],
+    "raw_effects": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "original"
+      ]
+    ],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CUT"
+      ],
+      [
+        "tenant-test/intent-test/0",
+        "CONFIRM"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "CUT",
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slots": 1,
+    "target": 1,
+    "target_integrity": "ok"
+  },
+  "recovery": {
+    "admitted_new": false,
+    "continuity": true,
+    "decision": "NO_RIGHT_HOLD",
+    "observed_generation": 1,
+    "observed_phase": "CUT",
+    "reason": "COMPLETED_HISTORY_NO_RIGHT",
+    "right": false
+  },
+  "recovery_returncode": 0
+}

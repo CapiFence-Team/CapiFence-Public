@@ -1,0 +1,6493 @@
+{
+  "status": "PASS_BOUNDED_SEAM_QA",
+  "normal": [
+    {
+      "case": "J1",
+      "actual": {
+        "guard": "ELIGIBLE",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "expected": {
+        "guard": "ELIGIBLE",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "guard",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "case": "J2",
+      "actual": {
+        "guard": "DENY_NEW_CUT",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          0
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "expected": {
+        "guard": "DENY_NEW_CUT",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          0
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "reserve:2",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              0
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "deny:2",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              0
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "new_cut_allowed": false
+        },
+        {
+          "event": "guard",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              0
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "DENY_NEW_CUT"
+        }
+      ]
+    },
+    {
+      "case": "J3",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "guard",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "HOLD"
+        }
+      ]
+    },
+    {
+      "case": "J4",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "HOLD"
+        }
+      ]
+    },
+    {
+      "case": "J5",
+      "actual": {
+        "guard": "ELIGIBLE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "expected": {
+        "guard": "ELIGIBLE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 2,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "case": "J6",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 0,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 0,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 2,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "mismatched_binding",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 0,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 0,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "HOLD"
+        }
+      ]
+    },
+    {
+      "case": "J7",
+      "actual": {
+        "guard": "NO_RELEASE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 1,
+        "authority": false,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "expected": {
+        "guard": "NO_RELEASE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 1,
+        "authority": false,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 2,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "revoke",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": false,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": false,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "NO_RELEASE"
+        }
+      ]
+    },
+    {
+      "case": "J8",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [
+          [
+            136,
+            1,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden",
+              "required_missing:a"
+            ]
+          ],
+          [
+            136,
+            0,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden"
+            ]
+          ]
+        ],
+        "publish": [
+          false
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [
+          [
+            136,
+            1,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden",
+              "required_missing:a"
+            ]
+          ],
+          [
+            136,
+            0,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden"
+            ]
+          ]
+        ],
+        "publish": [
+          false
+        ]
+      },
+      "diff": {},
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "historical",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ]
+          ],
+          "closure": 1
+        },
+        {
+          "event": "historical",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ],
+            [
+              136,
+              0,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden"
+              ]
+            ]
+          ],
+          "closure": 0
+        },
+        {
+          "event": "guard",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ],
+            [
+              136,
+              0,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden"
+              ]
+            ]
+          ],
+          "decision": "HOLD"
+        }
+      ]
+    }
+  ],
+  "mutants": [
+    {
+      "mutant": "M1",
+      "case": "J1",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "expected": {
+        "guard": "ELIGIBLE",
+        "rev": 0,
+        "dirty": false,
+        "support": [
+          "p@0",
+          "q@0"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": []
+      },
+      "diff": {
+        "guard": {
+          "expected": "ELIGIBLE",
+          "actual": "HOLD"
+        }
+      },
+      "detected": true,
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "guard",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "HOLD"
+        }
+      ]
+    },
+    {
+      "mutant": "M2",
+      "case": "J3",
+      "actual": {
+        "guard": "ELIGIBLE",
+        "rev": 1,
+        "dirty": false,
+        "support": [
+          "p@1"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          true
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false
+        ]
+      },
+      "diff": {
+        "guard": {
+          "expected": "HOLD",
+          "actual": "ELIGIBLE"
+        },
+        "dirty": {
+          "expected": true,
+          "actual": false
+        },
+        "support": {
+          "expected": [],
+          "actual": [
+            "p@1"
+          ]
+        },
+        "publish": {
+          "expected": [
+            false
+          ],
+          "actual": [
+            true
+          ]
+        }
+      },
+      "detected": true,
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": false,
+          "support": {
+            "p": 1
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "guard",
+          "rev": 1,
+          "dirty": false,
+          "support": {
+            "p": 1
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "mutant": "M3",
+      "case": "J4",
+      "actual": {
+        "guard": "ELIGIBLE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          true
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false
+        ]
+      },
+      "diff": {
+        "guard": {
+          "expected": "HOLD",
+          "actual": "ELIGIBLE"
+        },
+        "dirty": {
+          "expected": true,
+          "actual": false
+        },
+        "support": {
+          "expected": [],
+          "actual": [
+            "p@2",
+            "q@2"
+          ]
+        },
+        "publish": {
+          "expected": [
+            false,
+            false
+          ],
+          "actual": [
+            false,
+            true
+          ]
+        }
+      },
+      "detected": true,
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "mutant": "M4",
+      "case": "J6",
+      "actual": {
+        "guard": "ELIGIBLE",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 0,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 2,
+        "dirty": false,
+        "support": [
+          "p@2",
+          "q@2"
+        ],
+        "binding": 0,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [],
+        "publish": [
+          false,
+          false,
+          true
+        ]
+      },
+      "diff": {
+        "guard": {
+          "expected": "HOLD",
+          "actual": "ELIGIBLE"
+        }
+      },
+      "detected": true,
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "compute",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ]
+        },
+        {
+          "event": "invalidate",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "publish",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 2,
+          "ids": [
+            "p",
+            "q"
+          ],
+          "accepted": true
+        },
+        {
+          "event": "mismatched_binding",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 0,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "guard",
+          "rev": 2,
+          "dirty": false,
+          "support": {
+            "p": 2,
+            "q": 2
+          },
+          "binding": 0,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "decision": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "mutant": "M5",
+      "case": "J8",
+      "actual": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [
+          [
+            136,
+            1,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden",
+              "required_missing:a"
+            ]
+          ],
+          [
+            136,
+            0,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden"
+            ]
+          ]
+        ],
+        "publish": [
+          false
+        ]
+      },
+      "expected": {
+        "guard": "HOLD",
+        "rev": 1,
+        "dirty": true,
+        "support": [],
+        "binding": 1,
+        "authority": true,
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "history": [
+          [
+            136,
+            1,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden",
+              "required_missing:a"
+            ]
+          ],
+          [
+            136,
+            0,
+            "FAIL",
+            "UNKNOWN",
+            [
+              "direct_forbidden"
+            ]
+          ]
+        ],
+        "publish": [
+          false
+        ]
+      },
+      "diff": {
+        "r": {
+          "expected": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "actual": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "detected": true,
+      "trace": [
+        {
+          "event": "initial",
+          "rev": 0,
+          "dirty": false,
+          "support": {
+            "p": 0,
+            "q": 0
+          },
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "invalidate",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": []
+        },
+        {
+          "event": "publish",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [],
+          "input_rev": 1,
+          "ids": [
+            "p"
+          ],
+          "accepted": false
+        },
+        {
+          "event": "historical",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ]
+          ],
+          "closure": 1
+        },
+        {
+          "event": "historical",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ],
+            [
+              136,
+              0,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden"
+              ]
+            ]
+          ],
+          "closure": 0
+        },
+        {
+          "event": "wrong_release_slot0",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ],
+            [
+              136,
+              0,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden"
+              ]
+            ]
+          ]
+        },
+        {
+          "event": "guard",
+          "rev": 1,
+          "dirty": true,
+          "support": {},
+          "binding": 1,
+          "authority": true,
+          "capacity": {
+            "phase": [
+              2,
+              2,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "history": [
+            [
+              136,
+              1,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden",
+                "required_missing:a"
+              ]
+            ],
+            [
+              136,
+              0,
+              "FAIL",
+              "UNKNOWN",
+              [
+                "direct_forbidden"
+              ]
+            ]
+          ],
+          "decision": "HOLD"
+        }
+      ]
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "base_trace": [
+    {
+      "label": "reserve:0",
+      "state": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "label": "cut:0",
+      "state": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "label": "reserve:1",
+      "state": {
+        "phase": [
+          2,
+          0,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "label": "cut:1",
+      "state": {
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    }
+  ],
+  "ated_checks": [
+    {
+      "closure": 1,
+      "actual": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden",
+          "required_missing:a"
+        ]
+      ],
+      "stored": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden",
+          "required_missing:a"
+        ]
+      ],
+      "expected": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden",
+          "required_missing:a"
+        ]
+      ]
+    },
+    {
+      "closure": 0,
+      "actual": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden"
+        ]
+      ],
+      "stored": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden"
+        ]
+      ],
+      "expected": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden"
+        ]
+      ]
+    }
+  ],
+  "elapsed_s": 0.024088334999760264
+}

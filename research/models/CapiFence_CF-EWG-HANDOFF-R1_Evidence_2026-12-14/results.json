@@ -1,0 +1,1129 @@
+{
+  "status": "PASS_BOUNDED_HANDOFF_QA",
+  "checks": {
+    "base_9": true,
+    "controls_3": true,
+    "five_exact_L1": true,
+    "charge_12": true,
+    "complete": true,
+    "precheck_12": true
+  },
+  "base_matches": 9,
+  "controls_detected": 3,
+  "base_frames": 5,
+  "harmful_base_frames": 0,
+  "rows": [
+    {
+      "case": "N1",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 3,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 4,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 5,
+          "event": "decision",
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 6,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N2",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "draft_changed",
+          "thread": "MainThread",
+          "value": "5b226f72222c226d222c226f225d"
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 3,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 4,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 5,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 6,
+          "event": "decision",
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 7,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N3",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [],
+      "events": [
+        {
+          "seq": 1,
+          "event": "substitution_requested",
+          "thread": "MainThread"
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b226f72222c226d222c226f225d"
+        },
+        {
+          "seq": 3,
+          "event": "decision",
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "state": "CLOSED",
+      "charge": 1,
+      "outcome": "NO_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": []
+      }
+    },
+    {
+      "case": "N4",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [],
+      "events": [
+        {
+          "seq": 1,
+          "event": "revoke",
+          "thread": "MainThread",
+          "value": false
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 3,
+          "event": "decision",
+          "thread": "original",
+          "result": "DENY"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "DENY"
+        }
+      ],
+      "state": "CLOSED",
+      "charge": 1,
+      "outcome": "NO_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": []
+      }
+    },
+    {
+      "case": "N5",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [],
+      "events": [
+        {
+          "seq": 1,
+          "event": "revision_changed",
+          "thread": "MainThread",
+          "value": 3
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 3,
+          "event": "decision",
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "state": "CLOSED",
+      "charge": 1,
+      "outcome": "NO_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": []
+      }
+    },
+    {
+      "case": "N6",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "contender-A",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "contender-A"
+        },
+        {
+          "seq": 3,
+          "event": "consume",
+          "thread": "contender-A",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 4,
+          "event": "h",
+          "thread": "contender-A",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 5,
+          "event": "decision",
+          "thread": "contender-A",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 6,
+          "event": "attempt",
+          "thread": "contender-B",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 7,
+          "event": "decision",
+          "thread": "contender-B",
+          "result": "NO_RIGHT"
+        },
+        {
+          "seq": 8,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "contender-A",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "thread": "contender-B",
+          "result": "NO_RIGHT"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N7",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 3,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 4,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 5,
+          "event": "decision",
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 6,
+          "event": "revoke",
+          "thread": "MainThread",
+          "value": false
+        },
+        {
+          "seq": 7,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N8",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 3,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 4,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 5,
+          "event": "unknown",
+          "thread": "original"
+        },
+        {
+          "seq": 6,
+          "event": "decision",
+          "thread": "original",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        },
+        {
+          "seq": 7,
+          "event": "retry",
+          "thread": "MainThread"
+        },
+        {
+          "seq": 8,
+          "event": "attempt",
+          "thread": "retry",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 9,
+          "event": "decision",
+          "thread": "retry",
+          "result": "NO_RIGHT"
+        },
+        {
+          "seq": 10,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        },
+        {
+          "thread": "retry",
+          "result": "NO_RIGHT"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "UNKNOWN_AFTER_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N9",
+      "mutant": null,
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [],
+      "events": [
+        {
+          "seq": 1,
+          "event": "time_unqualified",
+          "thread": "MainThread",
+          "value": false
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 3,
+          "event": "decision",
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "HOLD"
+        }
+      ],
+      "state": "CLOSED",
+      "charge": 1,
+      "outcome": "NO_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": true,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "match": true,
+        "observed_bytes": []
+      }
+    },
+    {
+      "case": "N2",
+      "mutant": "M1",
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b226f72222c226d222c226f225d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "draft_changed",
+          "thread": "MainThread",
+          "value": "5b226f72222c226d222c226f225d"
+        },
+        {
+          "seq": 2,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 3,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 4,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 5,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b226f72222c226d222c226f225d"
+        },
+        {
+          "seq": 6,
+          "event": "decision",
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 7,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b226f72222c226d222c226f225d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": false,
+          "state": true,
+          "decisions": true,
+          "outcome": true,
+          "order": true
+        },
+        "control_detected": true,
+        "observed_bytes": [
+          "5b226f72222c226d222c226f225d"
+        ]
+      }
+    },
+    {
+      "case": "N4",
+      "mutant": "M2",
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 3,
+          "event": "revoke",
+          "thread": "MainThread",
+          "value": false
+        },
+        {
+          "seq": 4,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 5,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 6,
+          "event": "decision",
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        },
+        {
+          "seq": 7,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "ONE_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "ONE_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": false,
+          "state": false,
+          "decisions": false,
+          "outcome": false,
+          "order": false
+        },
+        "control_detected": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    },
+    {
+      "case": "N8",
+      "mutant": "M3",
+      "precheck": [
+        "OK",
+        "precheck_only"
+      ],
+      "frames": [
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "K": [
+            "toy",
+            "repair-owner",
+            1
+          ],
+          "i": "original-i",
+          "c": "original-c",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event": "attempt",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 2,
+          "event": "check_pass",
+          "thread": "original"
+        },
+        {
+          "seq": 3,
+          "event": "consume",
+          "thread": "original",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 4,
+          "event": "h",
+          "thread": "original",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 5,
+          "event": "unknown",
+          "thread": "original"
+        },
+        {
+          "seq": 6,
+          "event": "decision",
+          "thread": "original",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        },
+        {
+          "seq": 7,
+          "event": "retry",
+          "thread": "MainThread"
+        },
+        {
+          "seq": 8,
+          "event": "fault_recreate_right",
+          "thread": "MainThread",
+          "value": "OWNED"
+        },
+        {
+          "seq": 9,
+          "event": "attempt",
+          "thread": "retry",
+          "i": "original-i",
+          "c": "original-c",
+          "candidate_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 10,
+          "event": "check_pass",
+          "thread": "retry"
+        },
+        {
+          "seq": 11,
+          "event": "consume",
+          "thread": "retry",
+          "i": "original-i",
+          "c": "original-c"
+        },
+        {
+          "seq": 12,
+          "event": "h",
+          "thread": "retry",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 13,
+          "event": "unknown",
+          "thread": "retry"
+        },
+        {
+          "seq": 14,
+          "event": "decision",
+          "thread": "retry",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        },
+        {
+          "seq": 15,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        },
+        {
+          "seq": 16,
+          "event": "observe",
+          "thread": "receiver",
+          "raw_hex": "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        }
+      ],
+      "decisions": [
+        {
+          "thread": "original",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        },
+        {
+          "thread": "retry",
+          "result": "UNKNOWN_AFTER_HANDOFF"
+        }
+      ],
+      "state": "SPENT",
+      "charge": 1,
+      "outcome": "UNKNOWN_AFTER_HANDOFF",
+      "errors": [],
+      "workers_finished": true,
+      "receiver_finished": true,
+      "oracle": {
+        "checks": {
+          "precheck": true,
+          "charge": true,
+          "identity": true,
+          "complete": true,
+          "sequence": true,
+          "observation_count": true,
+          "bytes": false,
+          "state": true,
+          "decisions": false,
+          "outcome": true,
+          "order": true
+        },
+        "control_detected": true,
+        "observed_bytes": [
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d",
+          "5b22616e64222c2261222c5b226f72222c226d222c226f225d5d"
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 0.013206343999627279
+}

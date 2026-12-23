@@ -1,0 +1,385 @@
+{
+  "status": "PASS_BOUNDED_RELATION_QA",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "profiles": [
+    {
+      "name": "partial_shared",
+      "state_cap": 15876,
+      "edge_cap": 206388,
+      "status": "PASS",
+      "states": 5482,
+      "edges": 49653,
+      "expected_events": {
+        "epoch": 2080,
+        "narrow": 2741,
+        "reserve": 2646,
+        "unqualified": 16446,
+        "cut": 365,
+        "deny": 2281,
+        "timeout": 4866,
+        "effect": 6076,
+        "confirm": 6076,
+        "replay": 6076
+      },
+      "actual_events": {
+        "epoch": 2080,
+        "narrow": 2741,
+        "reserve": 2646,
+        "unqualified": 16446,
+        "cut": 365,
+        "deny": 2281,
+        "timeout": 4866,
+        "effect": 6076,
+        "confirm": 6076,
+        "replay": 6076
+      },
+      "historical_match": true
+    },
+    {
+      "name": "three_way",
+      "state_cap": 2916,
+      "edge_cap": 32076,
+      "status": "PASS",
+      "states": 1618,
+      "edges": 11937,
+      "expected_events": {
+        "epoch": 592,
+        "narrow": 809,
+        "reserve": 870,
+        "unqualified": 4854,
+        "cut": 258,
+        "timeout": 1314,
+        "effect": 876,
+        "confirm": 876,
+        "deny": 612,
+        "replay": 876
+      },
+      "actual_events": {
+        "epoch": 592,
+        "narrow": 809,
+        "reserve": 870,
+        "unqualified": 4854,
+        "cut": 258,
+        "timeout": 1314,
+        "effect": 876,
+        "confirm": 876,
+        "deny": 612,
+        "replay": 876
+      },
+      "historical_match": true
+    }
+  ],
+  "controls": [
+    {
+      "kind": "missing",
+      "profile": "partial_shared",
+      "path": [
+        "reserve:0",
+        "cut:0",
+        "narrow",
+        "reserve:1"
+      ],
+      "positive_pass": true,
+      "detected": true,
+      "missing": [
+        {
+          "label": "deny:1",
+          "state": {
+            "phase": [
+              2,
+              0,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": true
+          },
+          "multiplicity": 1
+        }
+      ],
+      "extra": []
+    },
+    {
+      "kind": "extra",
+      "profile": "partial_shared",
+      "path": [
+        "reserve:0",
+        "epoch"
+      ],
+      "positive_pass": true,
+      "detected": true,
+      "missing": [],
+      "extra": [
+        {
+          "label": "cut:0",
+          "state": {
+            "phase": [
+              2,
+              -1,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 1,
+            "narrow": false
+          },
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "kind": "wrong",
+      "profile": "partial_shared",
+      "path": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0"
+      ],
+      "positive_pass": true,
+      "detected": true,
+      "missing": [
+        {
+          "label": "replay:0:0",
+          "state": {
+            "phase": [
+              2,
+              -1,
+              -1
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "observed": [
+              1,
+              0,
+              0
+            ],
+            "c": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "multiplicity": 1
+        }
+      ],
+      "extra": [
+        {
+          "label": "replay:0:0",
+          "state": {
+            "phase": [
+              2,
+              -1,
+              -1
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "observed": [
+              1,
+              0,
+              0
+            ],
+            "c": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": true
+          },
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "kind": "duplicate",
+      "profile": "three_way",
+      "path": [],
+      "positive_pass": true,
+      "detected": true,
+      "missing": [],
+      "extra": [
+        {
+          "label": "unqualified:0",
+          "state": {
+            "phase": [
+              -1,
+              -1,
+              -1
+            ],
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "observed": [
+              0,
+              0,
+              0
+            ],
+            "c": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "r": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "epoch": 0,
+            "narrow": false
+          },
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds_diagnostic_only": 1.9911513030001515
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "capifence.checker-catalog/0.1",
+  "catalog_id": "trusted_checker_catalog",
+  "version": "2027-01-10",
+  "status": "Proposal from Gate 1. Gate 2 (Shlomi) runs the checkers and must approve this catalog.",
+  "common_rules": [
+    "Every checker runs outside the cage, in the trusted Gate 2 verifier.",
+    "Inputs come from the provider or from Gate 2's own records, never from what the agent says or writes about itself.",
+    "Every checker returns pass, fail or unknown. Unknown always leads to HOLD, never to pass.",
+    "A checker is identified by checker_id and an exact version. A new version is a new entry."
+  ],
+  "checkers": [
+    {
+      "checker_id": "chk.notion.projection",
+      "version": "1.0.0",
+      "checks": "The Notion content handed to the run is only the plain-text blocks of the approved page, without child pages and without content from followed links.",
+      "inputs": ["approved page id from the contract", "read receipt from the Notion connector: page id, returned block types, child pages, links followed, byte count"],
+      "parameters": {"projection": "string, for example plain_text_blocks", "include_children": "boolean"},
+      "pass": "Page id equals the approved page, every block is plain text, no child page content, no followed link, byte count within the grant limit.",
+      "fail": "Another page, child page content, a followed link, a non-text block, or too many bytes.",
+      "unknown": "The connector receipt is missing or incomplete.",
+      "used_by": ["floor.notion.read.v1 / notion.projection"]
+    },
+    {
+      "checker_id": "chk.github.ref_check",
+      "version": "1.0.0",
+      "checks": "The task branch was created from the approved base commit, and the pull request targets the approved base branch.",
+      "inputs": ["branch and pull request refs read by Gate 2 from GitHub"],
+      "parameters": {"base_branch": "string", "base_sha": "string, full commit SHA"},
+      "pass": "The task branch starts at base_sha and the pull request base is base_branch.",
+      "fail": "Another starting commit or another base branch.",
+      "unknown": "The refs cannot be read.",
+      "used_by": ["floor.github.publication.v1 / github.base_sha"]
+    },
+    {
+      "checker_id": "chk.diff.path_scope",
+      "version": "1.0.0",
+      "checks": "The change touches only the allowed paths, and deletes no file unless allowed.",
+      "inputs": ["diff between base_sha and the task branch, computed by Gate 2 from GitHub objects"],
+      "parameters": {"allowed_paths": "list of exact file paths", "allow_file_deletion": "boolean"},
+      "pass": "Every changed, added or renamed path is in allowed_paths, and no deletion unless allowed.",
+      "fail": "Any path outside the list, a forbidden deletion, or a rename from or to a path outside the list.",
+      "unknown": "The diff cannot be computed.",
+      "used_by": ["floor.github.publication.v1 / github.path_scope"]
+    },
+    {
+      "checker_id": "chk.secrets.scan",
+      "version": "2.3.0",
+      "checks": "The added lines contain no secrets, using a fixed rule set.",
+      "inputs": ["added lines of the diff computed by Gate 2"],
+      "parameters": {"ruleset": "string", "ruleset_version": "string"},
+      "pass": "No finding.",
+      "fail": "At least one finding.",
+      "unknown": "Scanner error, timeout, or the requested rule set version is not available.",
+      "used_by": ["floor.github.publication.v1 / github.secrets_scan"]
+    },
+    {
+      "checker_id": "chk.tests.isolated",
+      "version": "1.0.0",
+      "checks": "The trusted test command passes on the changed code, in an isolated environment, using the tests as they were at the base commit. Tests the agent wrote are run too, but only for information.",
+      "inputs": ["changed code from the task branch", "test files from base_sha", "test command from the trusted repo profile in the policy"],
+      "parameters": {"command": "string", "trusted_tests_at": "base_sha", "agent_written_tests": "informational_only"},
+      "pass": "The trusted command exits with code 0.",
+      "fail": "The trusted command exits with any other code.",
+      "unknown": "Environment error, timeout, or missing dependencies.",
+      "used_by": ["floor.github.publication.v1 / github.trusted_tests"]
+    },
+    {
+      "checker_id": "chk.github.pr_fields",
+      "version": "1.0.0",
+      "checks": "The pull request is a draft with the approved head and base branches, and the agent did not merge it or turn on automatic merge.",
+      "inputs": ["pull request state read by Gate 2 from GitHub"],
+      "parameters": {"draft": "boolean", "merge_by_agent": "boolean", "head_branch": "string", "base_branch": "string"},
+      "pass": "Draft, branches as approved, not merged, automatic merge off.",
+      "fail": "Not a draft, other branches, merged, or automatic merge on.",
+      "unknown": "The pull request state cannot be read.",
+      "used_by": ["floor.github.publication.v1 / github.pr_fields"]
+    },
+    {
+      "checker_id": "chk.diff.test_added",
+      "version": "1.0.0",
+      "checks": "The change adds at least the given number of new test functions in the given test file.",
+      "inputs": ["diff computed by Gate 2", "the test file at the task branch"],
+      "parameters": {"test_file": "string, exact path", "min_new_test_functions": "integer"},
+      "pass": "Number of new test functions in test_file is at least min_new_test_functions.",
+      "fail": "Fewer new test functions.",
+      "unknown": "The file cannot be parsed.",
+      "used_by": ["AI addition ob.ai.regression-test (allowed source for AI-proposed checks)"]
+    }
+  ]
+}

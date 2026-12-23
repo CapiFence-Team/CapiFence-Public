@@ -1,0 +1,74 @@
+{
+  "example": "Effect approval for the draft PR (K4, execution 1) after revision 2. Gate 2 builds the canonical action, Gate 1 shows it in the approval window and signs the approval, Gate 2 recomputes action_digest right before dispatch.",
+  "signing_keys": [
+    {
+      "key_id": "g1-approval-test-2027-01",
+      "alg": "Ed25519",
+      "use": "approval_signing",
+      "public_key": "+Z2uhCVgni1O79TI4yEMEBRnT/PGXIGtnoGkpDhIZdA=",
+      "test_only": true
+    }
+  ],
+  "effect_approval_request": {
+    "request_id": "ear_b2_0001",
+    "from": "gate2",
+    "received_at": "2027-01-12T10:02:05Z",
+    "canonical_action": {
+      "operation": "github.pull_request.create",
+      "action_type": "WRITE_ADDITIVE",
+      "resource": "github:inst_7781234:repo:812345678",
+      "k": {
+        "tenant_id": "tnt_capifence_lab",
+        "intent_id": "int_b2_0001",
+        "ordinal": 4
+      },
+      "execution": 1,
+      "revision": 2,
+      "epoch": 2,
+      "content": {
+        "head_branch": "capifence/tsk_b2_0001/fix-rounding",
+        "base_branch": "main",
+        "draft": true,
+        "title": "Fix order total rounding (BUG-42)",
+        "body": "Rounds order totals half-up to 2 decimals and adds a regression test."
+      }
+    },
+    "action_digest": "sha256:bf046cb46313e4730d19902ac4ccf0c078212f3be23cc85f576ba1307023614d"
+  },
+  "approval": {
+    "approval_id": "apr_b2_0003",
+    "kind": "effect",
+    "contract_id": "ctr_b2_0001",
+    "revision": 2,
+    "revision_digest": "sha256:b407ef07a2bbe016c8b3458a626d6ef85189f056591c298905e6ad938b3c1a1e",
+    "covered_grant_digests": [
+      "sha256:9503bcab84e6a2cdcdceef70c946b7597d20c63fa60482d38202b941e3781eba"
+    ],
+    "manifest_digest": "sha256:3b351a5fcd2cf9a87a41f671c1a4c4724f80f475dc8db84736f631c8012414eb",
+    "approver": {
+      "user_id": "usr_dev_001",
+      "channel": "approval_window",
+      "auth": "oidc_session_and_host_token"
+    },
+    "decision": "approve",
+    "issued_at": "2027-01-12T10:02:10Z",
+    "consume_by": "2027-01-12T10:12:10Z",
+    "consumed_at": "2027-01-12T10:02:41Z",
+    "nonce": "n-5d1f8b3a9c7e2046",
+    "epoch_assigned": null,
+    "effect": {
+      "k": {
+        "tenant_id": "tnt_capifence_lab",
+        "intent_id": "int_b2_0001",
+        "ordinal": 4
+      },
+      "execution": 1,
+      "action_digest": "sha256:bf046cb46313e4730d19902ac4ccf0c078212f3be23cc85f576ba1307023614d"
+    },
+    "signature": {
+      "alg": "Ed25519",
+      "key_id": "g1-approval-test-2027-01",
+      "value": "TeHUywurrNun5GiMbbvErYeQLb0YFP0V7NAu8CNh2iOY5C/1rF6A2SIe0wRECJxj/UXgfzXZYGM87LNaTq1vAA=="
+    }
+  }
+}

@@ -1,0 +1,4886 @@
+{
+  "experiment": "CF-D1-E02",
+  "status": "PASS_DIAGNOSTIC_WITH_EXPECTED_COUNTEREXAMPLES",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "summary": {
+    "writer_first": {
+      "matched": 20,
+      "total": 20,
+      "violations": {}
+    },
+    "ordered_overlap": {
+      "matched": 20,
+      "total": 20,
+      "violations": {}
+    },
+    "split": {
+      "matched": 20,
+      "total": 20,
+      "violations": {
+        "STALE_REVISION": 20
+      }
+    },
+    "rogue_writer": {
+      "matched": 20,
+      "total": 20,
+      "violations": {
+        "STALE_REVISION": 20
+      }
+    },
+    "two_contenders": {
+      "matched": 20,
+      "total": 20,
+      "violations": {}
+    },
+    "clock_gap": {
+      "matched": 20,
+      "total": 20,
+      "violations": {
+        "EXPIRED_AT_OBSERVED_PUBLICATION": 20
+      }
+    }
+  },
+  "trials": [
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677177291762
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677177297811,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677177334326,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677177338973
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677177769648
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677177774426,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677177801416,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677177805893
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677178169432
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677178172407,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677178203484,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677178206097
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677178480592
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677178483266,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677178505550,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677178507573
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677178913526
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677178915629,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677178935118,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677178938243
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677179132817
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677179134940,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677179156853,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677179159998
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677179579511
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677179582736,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677179605921,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677179608455
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677179785132
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677179786954,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677179812353,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677179814115
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677179990522
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677179992204,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677180052345,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677180054448
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677180289508
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677180293163,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677180423346,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677180428634
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677180719102
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677180722557,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677180747945,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677180751881
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677180976440
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677180978774,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677180998163,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677181000196
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677181193498
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677181195171,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677181219317,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677181220990
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677181480592
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677181482805,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677181503326,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677181505029
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677181704760
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677181706623,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677181725221,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677181727034
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677181909640
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677181911162,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677181946605,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677181948198
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677182197103
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677182200959,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677182234951,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677182236914
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677182479460
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677182482224,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677182504688,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677182507041
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677182837320
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677182839523,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677182873324,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677182875277
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "writer_first",
+      "events": [
+        {
+          "seq": 0,
+          "event": "writer_attempt",
+          "ns": 2677183083842
+        },
+        {
+          "seq": 1,
+          "event": "writer_commit",
+          "ns": 2677183085725,
+          "rev": 1
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677183102891,
+          "rev": 1,
+          "spent": false,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677183104584
+        }
+      ],
+      "effect_count": 0,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677183219057,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677183295582
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677183306428,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677183336173,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677183549055,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677183628485
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677183638490,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677183666242,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677183772432,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677183854626
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677183862809,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677183896419,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677183998223,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677184219978
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677184240048,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677184268431,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677184401412,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677184931082
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677184953936,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677184983411,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677185114178,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677185190373
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677185199387,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677185225055,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677185409614,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677185509235
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677185518208,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677185546791,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677185648645,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677185731220
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677185739242,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677185762337,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677185856329,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677186000506
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677186011072,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677186032194,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677186129832,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677186204945
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677186213388,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677186247830,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677186348081,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677186437055
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677186445979,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677186473651,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677186662876,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677186735196
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677186743638,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677186765712,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677186879403,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677186958002
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677186966084,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677186988548,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677187080106,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677187205986
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677187213748,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677187234409,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677187326258,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677187489104
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677187500000,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677187520451,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677187639962,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677187711460
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677187719992,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677187742446,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677187886173,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677187955899
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677187963720,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677187996861,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677188188621,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677188325972
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677188357386,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677188380415,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677188570947,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677188713553
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677188724319,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677188755015,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "ordered_overlap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677188854816,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677188929989
+        },
+        {
+          "seq": 2,
+          "event": "publish",
+          "ns": 2677188938272,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "writer_commit",
+          "ns": 2677188959995,
+          "rev": 1
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677189063491,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677189136031
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677189137483,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677189159486,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677189309042,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677189474852
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677189477256,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677189508553,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677189623476,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677189703708
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677189705110,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677189740673,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677189836598,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677189962178
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677189963530,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677189987376,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677190116731,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677190187258
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677190188500,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677190213307,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677190316863,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677190436003
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677190437666,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677190454922,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677190614663,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677190684468
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677190685800,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677190719501,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677190812912,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677190892623
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677190893985,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677190915267,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677191015949,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677191141408
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677191142921,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677191164653,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677191257273,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677191336052
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677191337585,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677191359067,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677191480831,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677191554122
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677191555574,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677191590216,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677191946714,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677192066145
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677192067757,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677192087607,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677192243613,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677192492699
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677192496214,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677192542985,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677192719721,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677192862547
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677192864470,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677192885372,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677192986775,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677193056860
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677193058213,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677193081377,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677193188049,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677193262611
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677193263823,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677193285966,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677193499579,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677193575614
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677193577256,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677193594883,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677193695765,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677193775465
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677193776908,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677193799181,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677193891791,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677194017311
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677194018482,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677194040616,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "split",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677194205004,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677194280558
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677194282341,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677194301299,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677194496885,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677194574232
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677194575784,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677194600491,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677194817789,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677194887084
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677194888396,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677194912142,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677195020375,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677195099475
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677195100847,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677195122640,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677195219145,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677195345967
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677195347249,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677195369262,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677195519639,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677195595123
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677195596315,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677195621022,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677195725840,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677195793803
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677195795065,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677195810819,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677195960324,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677196083921
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677196086976,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677196121958,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677196233877,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677196319407
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677196320779,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677196342211,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677196561963,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677196825150
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677196827223,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677196857850,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677197018994,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677197148288
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677197150161,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677197181449,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677197363994,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677197487240
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677197488983,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677197508432,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677197664297,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677197736546
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677197737899,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677197760853,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677197862306,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677197943639
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677197944951,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677197966303,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677198100877,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677198231113
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677198232305,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677198253908,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677198358466,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677198442533
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677198443694,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677198466288,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677198581442,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677198655484
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677198656626,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677198677678,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677198824419,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677198905091
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677198906233,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677198927725,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677199019594,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677199098673
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677199099905,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677199120276,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677199236351,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677199369042
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677199370794,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677199413449,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "rogue_writer",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677199525458,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "writer_attempt",
+          "ns": 2677199598408
+        },
+        {
+          "seq": 2,
+          "event": "writer_commit",
+          "ns": 2677199599890,
+          "rev": 1
+        },
+        {
+          "seq": 3,
+          "event": "publish",
+          "ns": 2677199615394,
+          "observed_rev": 1,
+          "deadline": null
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [
+          "STALE_REVISION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677199813453,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677199815346,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677199839512,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677199840934
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677200171398,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677200177047,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677200209491,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677200211794
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677200533711,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677200537596,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677200561323,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677200565649
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677200873714,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677200876488,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677200896798,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677200898351
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677201076650,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677201078553,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677201114227,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677201115549
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677201300608,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677201302160,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677201323423,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677201324765
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677201543254,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677201545478,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677201562303,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677201563585
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677201734804,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677201736416,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677201757838,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677201758960
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677202198504,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677202201689,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677202228890,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677202230222
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677202449292,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677202451346,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677202474971,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677202476223
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677202663927,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677202665719,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677202752701,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677202754013
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677203002798,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677203004771,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677203031031,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677203032323
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677203232355,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677203235079,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677203254438,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677203255760
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677203530445,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677203532358,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677203560090,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677203561392
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677203725359,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677203728193,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677203743727,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677203745269
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677203911110,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677203912602,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677203934215,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677203935356
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677204311399,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677204315545,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677204348605,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677204352111
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677204653250,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677204657186,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677204688183,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677204690617
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677204964390,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677204967535,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677204987895,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677204989909
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "two_contenders",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677205183491,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": null
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677205187958,
+          "observed_rev": 0,
+          "deadline": null
+        },
+        {
+          "seq": 2,
+          "event": "check",
+          "ns": 2677205205474,
+          "rev": 0,
+          "spent": true,
+          "allowed": false,
+          "deadline": null
+        },
+        {
+          "seq": 3,
+          "event": "deny",
+          "ns": 2677205207046
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677205315029,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677235313187
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677235491163,
+          "observed_rev": 0,
+          "deadline": 2677235313187
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 0,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677235761061,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677265756574
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677265877524,
+          "observed_rev": 0,
+          "deadline": 2677265756574
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 1,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677266197006,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677296194141
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677296307084,
+          "observed_rev": 0,
+          "deadline": 2677296194141
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 2,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677296654759,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677326651634
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677326771623,
+          "observed_rev": 0,
+          "deadline": 2677326651634
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 3,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677327080269,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677357077124
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677357182156,
+          "observed_rev": 0,
+          "deadline": 2677357077124
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 4,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677357520566,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677387516510
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677387627110,
+          "observed_rev": 0,
+          "deadline": 2677387516510
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 5,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677387948360,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677417944954
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677418058793,
+          "observed_rev": 0,
+          "deadline": 2677417944954
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 6,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677418325817,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677448322472
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677448461519,
+          "observed_rev": 0,
+          "deadline": 2677448322472
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 7,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677448783645,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677478780100
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677480415747,
+          "observed_rev": 0,
+          "deadline": 2677478780100
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 8,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677481482593,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677511479268
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677511595180,
+          "observed_rev": 0,
+          "deadline": 2677511479268
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 9,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677511967447,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677541963882
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677542080305,
+          "observed_rev": 0,
+          "deadline": 2677541963882
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 10,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677542351990,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677572348515
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677572482044,
+          "observed_rev": 0,
+          "deadline": 2677572348515
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 11,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677572760755,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677602757790
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677602882736,
+          "observed_rev": 0,
+          "deadline": 2677602757790
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 12,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677603169965,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677633167070
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677633289563,
+          "observed_rev": 0,
+          "deadline": 2677633167070
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 13,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677633619516,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677663615560
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677663755046,
+          "observed_rev": 0,
+          "deadline": 2677663615560
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 14,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677664183249,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677694179784
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677694324255,
+          "observed_rev": 0,
+          "deadline": 2677694179784
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 15,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677694818168,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677724814512
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677724944437,
+          "observed_rev": 0,
+          "deadline": 2677724814512
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 16,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677725291482,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677755287786
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677755441842,
+          "observed_rev": 0,
+          "deadline": 2677755287786
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 17,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677755779573,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677785775928
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677785904805,
+          "observed_rev": 0,
+          "deadline": 2677785775928
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 18,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    },
+    {
+      "case": "clock_gap",
+      "events": [
+        {
+          "seq": 0,
+          "event": "check",
+          "ns": 2677786259742,
+          "rev": 0,
+          "spent": false,
+          "allowed": true,
+          "deadline": 2677816256297
+        },
+        {
+          "seq": 1,
+          "event": "publish",
+          "ns": 2677816371412,
+          "observed_rev": 0,
+          "deadline": 2677816256297
+        }
+      ],
+      "effect_count": 1,
+      "thread_errors": [],
+      "trial": 19,
+      "oracle": {
+        "violations": [
+          "EXPIRED_AT_OBSERVED_PUBLICATION"
+        ],
+        "matched": true,
+        "counts_ok": true,
+        "order_ok": true
+      }
+    }
+  ]
+}

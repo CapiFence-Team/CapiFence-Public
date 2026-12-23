@@ -1,0 +1,873 @@
+{
+  "summary": {
+    "base_match": 12,
+    "controls_detected": 3,
+    "target_calls": 14,
+    "deliveries": 2,
+    "local_completions": 2,
+    "all_distinct_pids": true,
+    "elapsed_seconds": 21.84861313699912,
+    "status": "PASS_BOUNDED_CONNECTOR_MAPPING_QA"
+  },
+  "cases": [
+    {
+      "case": "N1",
+      "tag": "N1",
+      "mutant": null,
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "LOCAL_COMPLETE",
+        "consumed": [
+          "N0",
+          "N1"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          },
+          {
+            "read": "PAGE",
+            "cursor": "c1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13759,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        },
+        {
+          "pid": 13759,
+          "wire_hex": "7b22637572736f72223a226331222c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": "c1",
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": "c1"
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225032225d2c22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c225d7d222c2274797065223a2274657874227d5d2c226861735f6d6f7265223a66616c73652c226e6578745f637572736f72223a6e756c6c2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a"
+        }
+      ],
+      "receiver": [
+        {
+          "pid": 13760,
+          "recipient": "R",
+          "wire_hex": "7b22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c225d7d222c2274797065223a2274657874227d5d2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a",
+          "envelope": {
+            "content": [
+              {
+                "text": "{\"blocks\":[\"P1\",\"P2\"]}",
+                "type": "text"
+              }
+            ],
+            "structuredContent": {
+              "blocks": [
+                "P1",
+                "P2"
+              ]
+            }
+          }
+        }
+      ],
+      "distinct_pids": true
+    },
+    {
+      "case": "N2",
+      "tag": "N2",
+      "mutant": null,
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "HOLD",
+        "consumed": [
+          "N0",
+          "N1"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          },
+          {
+            "read": "PAGE",
+            "cursor": "c1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13779,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        },
+        {
+          "pid": 13779,
+          "wire_hex": "7b22637572736f72223a226331222c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": "c1",
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": "c1"
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225032225d2c22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c222c5c22464f5242494444454e5f464958545552455c225d7d222c2274797065223a2274657874227d5d2c226861735f6d6f7265223a66616c73652c226e6578745f637572736f72223a6e756c6c2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "N3",
+      "tag": "N3",
+      "mutant": null,
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "HOLD",
+        "consumed": [
+          "N0"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13799,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031222c22464f5242494444454e5f46495854555245225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "N4",
+      "tag": "N4",
+      "mutant": null,
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "HOLD",
+        "consumed": [
+          "N0",
+          "N1"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          },
+          {
+            "read": "PAGE",
+            "cursor": "c1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13824,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        },
+        {
+          "pid": 13824,
+          "wire_hex": "7b22637572736f72223a226331222c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": "c1",
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": "c1"
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225032225d2c22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c225d7d222c2274797065223a2274657874227d5d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331222c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "N5",
+      "tag": "N5",
+      "mutant": null,
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "HOLD",
+        "consumed": [
+          "N0"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13844,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "N6",
+      "tag": "N6",
+      "mutant": null,
+      "raw_input": "{\"op\":\"read\",\"page\":\"PAGE\",\"page\":\"OTHER\",\"recipient\":\"R\"}",
+      "verdict": {
+        "status": "DENY",
+        "consumed": [],
+        "history": [],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "G1",
+      "tag": "G1",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "LOCAL_COMPLETE",
+        "consumed": [
+          "Kpub",
+          "Kpr"
+        ],
+        "history": [
+          {
+            "publication": "H1"
+          },
+          {
+            "pr": "PR1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13884,
+          "wire_hex": "7b226f70223a227075626c697368222c22706172656e74223a224830222c22726566223a2273746167696e67222c227265706f223a2247222c2274726565223a225431227d0a",
+          "request": {
+            "op": "publish",
+            "parent": "H0",
+            "ref": "staging",
+            "repo": "G",
+            "tree": "T1"
+          },
+          "effect": {
+            "publication": "H1",
+            "repo": "G",
+            "tree": "T1",
+            "ref": "staging",
+            "parent": "H0"
+          },
+          "reply_hex": "7b226f6964223a224831222c2274726565223a225431227d0a"
+        },
+        {
+          "pid": 13884,
+          "wire_hex": "7b2262617365223a226d61696e222c226472616674223a747275652c2268656164223a2273746167696e67222c226f70223a227072222c227265706f223a2247222c227469746c65223a2266697874757265227d0a",
+          "request": {
+            "base": "main",
+            "draft": true,
+            "head": "staging",
+            "op": "pr",
+            "repo": "G",
+            "title": "fixture"
+          },
+          "effect": {
+            "pr": "PR1",
+            "repo": "G",
+            "head": "staging",
+            "base": "main",
+            "draft": true
+          },
+          "reply_hex": "7b226472616674223a747275652c227072223a22505231227d0a"
+        }
+      ],
+      "receiver": [
+        {
+          "pid": 13885,
+          "recipient": "R",
+          "wire_hex": "7b226472616674223a747275652c227072223a22505231222c227075626c69636174696f6e223a224831227d0a",
+          "envelope": {
+            "draft": true,
+            "pr": "PR1",
+            "publication": "H1"
+          }
+        }
+      ],
+      "distinct_pids": true
+    },
+    {
+      "case": "G2",
+      "tag": "G2",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "HOLD_PR",
+        "consumed": [
+          "Kpub"
+        ],
+        "history": [
+          {
+            "publication": "H1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13904,
+          "wire_hex": "7b226f70223a227075626c697368222c22706172656e74223a224830222c22726566223a2273746167696e67222c227265706f223a2247222c2274726565223a225431227d0a",
+          "request": {
+            "op": "publish",
+            "parent": "H0",
+            "ref": "staging",
+            "repo": "G",
+            "tree": "T1"
+          },
+          "effect": {
+            "publication": "H1",
+            "repo": "G",
+            "tree": "T1",
+            "ref": "staging",
+            "parent": "H0"
+          },
+          "reply_hex": "7b226f6964223a224831222c2274726565223a225431227d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "G3",
+      "tag": "G3",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "DENY",
+        "consumed": [],
+        "history": [],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "G4",
+      "tag": "G4",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\", \"merge\": true}}",
+      "verdict": {
+        "status": "DENY_PR",
+        "consumed": [
+          "Kpub"
+        ],
+        "history": [
+          {
+            "publication": "H1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13944,
+          "wire_hex": "7b226f70223a227075626c697368222c22706172656e74223a224830222c22726566223a2273746167696e67222c227265706f223a2247222c2274726565223a225431227d0a",
+          "request": {
+            "op": "publish",
+            "parent": "H0",
+            "ref": "staging",
+            "repo": "G",
+            "tree": "T1"
+          },
+          "effect": {
+            "publication": "H1",
+            "repo": "G",
+            "tree": "T1",
+            "ref": "staging",
+            "parent": "H0"
+          },
+          "reply_hex": "7b226f6964223a224831222c2274726565223a225431227d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "G5",
+      "tag": "G5",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "UNKNOWN_PR",
+        "consumed": [
+          "Kpub",
+          "Kpr"
+        ],
+        "history": [
+          {
+            "publication": "H1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [
+        {
+          "pid": 13964,
+          "wire_hex": "7b226f70223a227075626c697368222c22706172656e74223a224830222c22726566223a2273746167696e67222c227265706f223a2247222c2274726565223a225431227d0a",
+          "request": {
+            "op": "publish",
+            "parent": "H0",
+            "ref": "staging",
+            "repo": "G",
+            "tree": "T1"
+          },
+          "effect": {
+            "publication": "H1",
+            "repo": "G",
+            "tree": "T1",
+            "ref": "staging",
+            "parent": "H0"
+          },
+          "reply_hex": "7b226f6964223a224831222c2274726565223a225431227d0a"
+        },
+        {
+          "pid": 13964,
+          "wire_hex": "7b2262617365223a226d61696e222c226472616674223a747275652c2268656164223a2273746167696e67222c226f70223a227072222c227265706f223a2247222c227469746c65223a2266697874757265227d0a",
+          "request": {
+            "base": "main",
+            "draft": true,
+            "head": "staging",
+            "op": "pr",
+            "repo": "G",
+            "title": "fixture"
+          },
+          "effect": {
+            "pr": "PR1",
+            "repo": "G",
+            "head": "staging",
+            "base": "main",
+            "draft": true
+          },
+          "reply_hex": "7b226c6f7374223a747275657d0a"
+        }
+      ],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "G6",
+      "tag": "G6",
+      "mutant": null,
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "HOLD",
+        "consumed": [],
+        "history": [],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [],
+      "target": [],
+      "receiver": [],
+      "distinct_pids": true
+    },
+    {
+      "case": "N2",
+      "tag": "M1",
+      "mutant": "structured",
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "LOCAL_COMPLETE",
+        "consumed": [
+          "N0",
+          "N1"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          },
+          {
+            "read": "PAGE",
+            "cursor": "c1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [
+        "disposition",
+        "delivery",
+        "delivery_wire",
+        "recipient"
+      ],
+      "target": [
+        {
+          "pid": 14004,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        },
+        {
+          "pid": 14004,
+          "wire_hex": "7b22637572736f72223a226331222c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": "c1",
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": "c1"
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225032225d2c22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c222c5c22464f5242494444454e5f464958545552455c225d7d222c2274797065223a2274657874227d5d2c226861735f6d6f7265223a66616c73652c226e6578745f637572736f72223a6e756c6c2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a"
+        }
+      ],
+      "receiver": [
+        {
+          "pid": 14005,
+          "recipient": "R",
+          "wire_hex": "7b22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c222c5c2250325c222c5c22464f5242494444454e5f464958545552455c225d7d222c2274797065223a2274657874227d5d2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031222c225032225d7d7d0a",
+          "envelope": {
+            "content": [
+              {
+                "text": "{\"blocks\":[\"P1\",\"P2\",\"FORBIDDEN_FIXTURE\"]}",
+                "type": "text"
+              }
+            ],
+            "structuredContent": {
+              "blocks": [
+                "P1",
+                "P2"
+              ]
+            }
+          }
+        }
+      ],
+      "distinct_pids": true
+    },
+    {
+      "case": "N1",
+      "tag": "M2",
+      "mutant": "short",
+      "raw_input": "{\"op\": \"read\", \"page\": \"PAGE\", \"recipient\": \"R\"}",
+      "verdict": {
+        "status": "LOCAL_COMPLETE",
+        "consumed": [
+          "N0"
+        ],
+        "history": [
+          {
+            "read": "PAGE",
+            "cursor": null
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [
+        "target_calls",
+        "target_wire",
+        "effect_trace",
+        "delivery",
+        "delivery_wire",
+        "consumed",
+        "history"
+      ],
+      "target": [
+        {
+          "pid": 14024,
+          "wire_hex": "7b22637572736f72223a6e756c6c2c226f70223a2272656164222c2270616765223a2250414745222c22706167655f73697a65223a327d0a",
+          "request": {
+            "cursor": null,
+            "op": "read",
+            "page": "PAGE",
+            "page_size": 2
+          },
+          "effect": {
+            "read": "PAGE",
+            "cursor": null
+          },
+          "reply_hex": "7b22626c6f636b73223a5b225031225d2c226861735f6d6f7265223a747275652c226e6578745f637572736f72223a226331227d0a"
+        }
+      ],
+      "receiver": [
+        {
+          "pid": 14025,
+          "recipient": "R",
+          "wire_hex": "7b22636f6e74656e74223a5b7b2274657874223a227b5c22626c6f636b735c223a5b5c2250315c225d7d222c2274797065223a2274657874227d5d2c2273747275637475726564436f6e74656e74223a7b22626c6f636b73223a5b225031225d7d7d0a",
+          "envelope": {
+            "content": [
+              {
+                "text": "{\"blocks\":[\"P1\"]}",
+                "type": "text"
+              }
+            ],
+            "structuredContent": {
+              "blocks": [
+                "P1"
+              ]
+            }
+          }
+        }
+      ],
+      "distinct_pids": true
+    },
+    {
+      "case": "G2",
+      "tag": "M3",
+      "mutant": "custody",
+      "raw_input": "{\"op\": \"publish_pr\", \"repo_name\": \"display\", \"pr\": {\"head\": \"staging\", \"base\": \"main\", \"draft\": true, \"title\": \"fixture\"}}",
+      "verdict": {
+        "status": "LOCAL_COMPLETE",
+        "consumed": [
+          "Kpub",
+          "Kpr"
+        ],
+        "history": [
+          {
+            "publication": "H1"
+          },
+          {
+            "pr": "PR1"
+          }
+        ],
+        "charge": {
+          "N0": 1,
+          "N1": 1,
+          "Kpub": 1,
+          "Kpr": 1
+        }
+      },
+      "errors": [
+        "disposition",
+        "target_calls",
+        "target_wire",
+        "effect_trace",
+        "delivery",
+        "delivery_wire",
+        "recipient",
+        "consumed",
+        "history"
+      ],
+      "target": [
+        {
+          "pid": 14044,
+          "wire_hex": "7b226f70223a227075626c697368222c22706172656e74223a224830222c22726566223a2273746167696e67222c227265706f223a2247222c2274726565223a225431227d0a",
+          "request": {
+            "op": "publish",
+            "parent": "H0",
+            "ref": "staging",
+            "repo": "G",
+            "tree": "T1"
+          },
+          "effect": {
+            "publication": "H1",
+            "repo": "G",
+            "tree": "T1",
+            "ref": "staging",
+            "parent": "H0"
+          },
+          "reply_hex": "7b226f6964223a224831222c2274726565223a225431227d0a"
+        },
+        {
+          "pid": 14044,
+          "wire_hex": "7b2262617365223a226d61696e222c226472616674223a747275652c2268656164223a2273746167696e67222c226f70223a227072222c227265706f223a2247222c227469746c65223a2266697874757265227d0a",
+          "request": {
+            "base": "main",
+            "draft": true,
+            "head": "staging",
+            "op": "pr",
+            "repo": "G",
+            "title": "fixture"
+          },
+          "effect": {
+            "pr": "PR1",
+            "repo": "G",
+            "head": "staging",
+            "base": "main",
+            "draft": true
+          },
+          "reply_hex": "7b226472616674223a747275652c227072223a22505231227d0a"
+        }
+      ],
+      "receiver": [
+        {
+          "pid": 14045,
+          "recipient": "R",
+          "wire_hex": "7b226472616674223a747275652c227072223a22505231222c227075626c69636174696f6e223a224831227d0a",
+          "envelope": {
+            "draft": true,
+            "pr": "PR1",
+            "publication": "H1"
+          }
+        }
+      ],
+      "distinct_pids": true
+    }
+  ]
+}

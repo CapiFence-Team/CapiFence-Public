@@ -1,0 +1,2402 @@
+{
+  "status": "PASS_BOUNDED_DIAGNOSTIC",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "profiles": [
+    {
+      "name": "partial_shared",
+      "vectors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "units": [
+        2,
+        2,
+        1
+      ],
+      "limits": [
+        4,
+        2
+      ],
+      "narrow": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "three_way",
+      "vectors": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "units": [
+        1,
+        1,
+        1
+      ],
+      "limits": [
+        2,
+        3
+      ],
+      "narrow": [
+        1,
+        2
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "profile": "partial_shared",
+      "mode": "candidate",
+      "status": "PASS_BOUNDED",
+      "states_discovered": 5482,
+      "edges": 49653,
+      "events": {
+        "epoch": 2080,
+        "narrow": 2741,
+        "reserve": 2646,
+        "unqualified": 16446,
+        "cut": 365,
+        "deny": 2281,
+        "timeout": 4866,
+        "effect": 6076,
+        "confirm": 6076,
+        "replay": 6076
+      },
+      "seconds": 0.58108
+    },
+    {
+      "profile": "three_way",
+      "mode": "candidate",
+      "status": "PASS_BOUNDED",
+      "states_discovered": 1618,
+      "edges": 11937,
+      "events": {
+        "epoch": 592,
+        "narrow": 809,
+        "reserve": 870,
+        "unqualified": 4854,
+        "cut": 258,
+        "timeout": 1314,
+        "effect": 876,
+        "confirm": 876,
+        "deny": 612,
+        "replay": 876
+      },
+      "seconds": 0.11643
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "confirmed_only",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 127,
+      "edges": 352,
+      "events": {
+        "epoch": 25,
+        "narrow": 30,
+        "reserve": 85,
+        "unqualified": 140,
+        "cut": 30,
+        "deny": 4,
+        "timeout": 13,
+        "effect": 23,
+        "confirm": 2
+      },
+      "seconds": 0.00338,
+      "reason": "admission_mismatch",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "reserve:2",
+        "cut:2"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          0
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          2
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "confirmed_only",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 187,
+      "edges": 619,
+      "events": {
+        "epoch": 36,
+        "narrow": 58,
+        "reserve": 135,
+        "unqualified": 256,
+        "cut": 63,
+        "timeout": 32,
+        "effect": 32,
+        "confirm": 7
+      },
+      "seconds": 0.00648,
+      "reason": "admission_mismatch",
+      "trace": [
+        "narrow",
+        "reserve:0",
+        "cut:0",
+        "reserve:1",
+        "cut:1"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          0,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": true
+      },
+      "post": {
+        "phase": [
+          2,
+          2,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": true
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "first_scope",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 32,
+      "edges": 75,
+      "events": {
+        "epoch": 6,
+        "narrow": 8,
+        "reserve": 24,
+        "unqualified": 30,
+        "cut": 7
+      },
+      "seconds": 0.00063,
+      "reason": "admission_mismatch",
+      "trace": [
+        "narrow",
+        "reserve:0",
+        "cut:0"
+      ],
+      "pre": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": true
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": true
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "first_scope",
+      "status": "PASS_BOUNDED",
+      "states_discovered": 1618,
+      "edges": 11937,
+      "events": {
+        "epoch": 592,
+        "narrow": 809,
+        "reserve": 870,
+        "unqualified": 4854,
+        "cut": 258,
+        "timeout": 1314,
+        "effect": 876,
+        "confirm": 876,
+        "deny": 612,
+        "replay": 876
+      },
+      "seconds": 0.11575
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "partial_scope",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 14,
+      "edges": 25,
+      "events": {
+        "epoch": 3,
+        "narrow": 3,
+        "reserve": 9,
+        "unqualified": 9,
+        "cut": 1
+      },
+      "seconds": 0.00033,
+      "reason": "residual_mismatch:0:1",
+      "trace": [
+        "reserve:0",
+        "cut:0"
+      ],
+      "pre": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "partial_scope",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 14,
+      "edges": 25,
+      "events": {
+        "epoch": 3,
+        "narrow": 3,
+        "reserve": 9,
+        "unqualified": 9,
+        "cut": 1
+      },
+      "seconds": 0.00024,
+      "reason": "residual_mismatch:0:1",
+      "trace": [
+        "reserve:0",
+        "cut:0"
+      ],
+      "pre": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "timeout_release",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 42,
+      "edges": 103,
+      "events": {
+        "epoch": 9,
+        "narrow": 10,
+        "reserve": 32,
+        "unqualified": 42,
+        "cut": 8,
+        "deny": 1,
+        "timeout": 1
+      },
+      "seconds": 0.00097,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "timeout:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          3,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "timeout_release",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 42,
+      "edges": 103,
+      "events": {
+        "epoch": 9,
+        "narrow": 10,
+        "reserve": 32,
+        "unqualified": 42,
+        "cut": 9,
+        "timeout": 1
+      },
+      "seconds": 0.00084,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "timeout:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          3,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "epoch_reset",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 41,
+      "edges": 101,
+      "events": {
+        "epoch": 9,
+        "narrow": 9,
+        "reserve": 32,
+        "unqualified": 42,
+        "cut": 8,
+        "deny": 1
+      },
+      "seconds": 0.00092,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "epoch"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 1,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "epoch_reset",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 42,
+      "edges": 101,
+      "events": {
+        "epoch": 9,
+        "narrow": 9,
+        "reserve": 32,
+        "unqualified": 42,
+        "cut": 9
+      },
+      "seconds": 0.00095,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "epoch"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 1,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "duplicate_transfer",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 265,
+      "edges": 880,
+      "events": {
+        "epoch": 55,
+        "narrow": 70,
+        "reserve": 176,
+        "unqualified": 348,
+        "cut": 59,
+        "deny": 20,
+        "timeout": 48,
+        "effect": 86,
+        "confirm": 17,
+        "replay": 1
+      },
+      "seconds": 0.00837,
+      "reason": "confirmed_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0",
+        "replay:0:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "duplicate_transfer",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 225,
+      "edges": 779,
+      "events": {
+        "epoch": 50,
+        "narrow": 65,
+        "reserve": 162,
+        "unqualified": 327,
+        "cut": 73,
+        "timeout": 42,
+        "effect": 43,
+        "confirm": 10,
+        "deny": 6,
+        "replay": 1
+      },
+      "seconds": 0.00677,
+      "reason": "confirmed_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0",
+        "replay:0:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "double_confirm",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 116,
+      "edges": 317,
+      "events": {
+        "epoch": 22,
+        "narrow": 27,
+        "reserve": 79,
+        "unqualified": 129,
+        "cut": 28,
+        "deny": 4,
+        "timeout": 10,
+        "effect": 17,
+        "confirm": 1
+      },
+      "seconds": 0.00381,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "double_confirm",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 109,
+      "edges": 310,
+      "events": {
+        "epoch": 22,
+        "narrow": 27,
+        "reserve": 79,
+        "unqualified": 129,
+        "cut": 32,
+        "timeout": 10,
+        "effect": 10,
+        "confirm": 1
+      },
+      "seconds": 0.00319,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0"
+      ],
+      "pre": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "partial_shared",
+      "mode": "reserve_double",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 3,
+      "edges": 3,
+      "events": {
+        "epoch": 1,
+        "narrow": 1,
+        "reserve": 1
+      },
+      "seconds": 4e-05,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0"
+      ],
+      "pre": {
+        "phase": [
+          -1,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "profile": "three_way",
+      "mode": "reserve_double",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 3,
+      "edges": 3,
+      "events": {
+        "epoch": 1,
+        "narrow": 1,
+        "reserve": 1
+      },
+      "seconds": 4e-05,
+      "reason": "residual_mismatch:0:0",
+      "trace": [
+        "reserve:0"
+      ],
+      "pre": {
+        "phase": [
+          -1,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      },
+      "post": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    }
+  ],
+  "probes": [
+    {
+      "name": "late_after_timeout",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "timeout:0",
+        "effect:0:1",
+        "confirm:0:1"
+      ],
+      "final": {
+        "phase": [
+          3,
+          -1,
+          -1
+        ],
+        "actual": [
+          2,
+          0,
+          0
+        ],
+        "observed": [
+          2,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "name": "out_of_order",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "effect:0:1",
+        "confirm:0:1",
+        "confirm:0:0"
+      ],
+      "final": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          3,
+          0,
+          0
+        ],
+        "observed": [
+          3,
+          0,
+          0
+        ],
+        "c": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "name": "replay",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "effect:0:0",
+        "confirm:0:0",
+        "replay:0:0"
+      ],
+      "final": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "observed": [
+          1,
+          0,
+          0
+        ],
+        "c": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "name": "narrow",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "narrow",
+        "reserve:1",
+        "deny:1"
+      ],
+      "final": {
+        "phase": [
+          2,
+          0,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": true
+      }
+    },
+    {
+      "name": "pairwise_conflict",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "reserve:1",
+        "cut:1",
+        "reserve:2",
+        "deny:2"
+      ],
+      "final": {
+        "phase": [
+          2,
+          2,
+          0
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "name": "unqualified",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "unqualified:0"
+      ],
+      "final": {
+        "phase": [
+          2,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    },
+    {
+      "name": "stale_reservation",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "epoch"
+      ],
+      "final": {
+        "phase": [
+          0,
+          -1,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 1,
+        "narrow": false
+      }
+    },
+    {
+      "name": "unknown_retained",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "timeout:0",
+        "epoch",
+        "reserve:1",
+        "cut:1"
+      ],
+      "final": {
+        "phase": [
+          3,
+          2,
+          -1
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 1,
+        "narrow": false
+      }
+    },
+    {
+      "name": "multi_scope",
+      "passed": true,
+      "trace": [
+        "reserve:0",
+        "cut:0",
+        "reserve:2",
+        "deny:2"
+      ],
+      "final": {
+        "phase": [
+          2,
+          -1,
+          0
+        ],
+        "actual": [
+          0,
+          0,
+          0
+        ],
+        "observed": [
+          0,
+          0,
+          0
+        ],
+        "c": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "r": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "epoch": 0,
+        "narrow": false
+      }
+    }
+  ]
+}

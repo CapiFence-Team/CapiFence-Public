@@ -1,0 +1,74 @@
+{
+  "nominal_identical_except_timing": true,
+  "original_status": "HOLD",
+  "rerun_status": "PASS_BOUNDED_DIAGNOSTIC",
+  "duplicate_counterexample": {
+    "DUPLICATE": {
+      "trace": [
+        "attach:0",
+        "retry"
+      ],
+      "pre": {
+        "phase": "SENT",
+        "rev": [
+          0
+        ],
+        "sent": 1,
+        "cut": 1
+      },
+      "post": {
+        "phase": "SENT",
+        "rev": [
+          0
+        ],
+        "sent": 2,
+        "cut": 1
+      }
+    },
+    "UNOWNED": {
+      "trace": [
+        "attach:0",
+        "retry"
+      ],
+      "pre": {
+        "phase": "SENT",
+        "rev": [
+          0
+        ],
+        "sent": 1,
+        "cut": 1
+      },
+      "post": {
+        "phase": "SENT",
+        "rev": [
+          0
+        ],
+        "sent": 2,
+        "cut": 1
+      }
+    },
+    "STALE:epoch": {
+      "trace": [
+        "attach:0",
+        "epoch invalidate",
+        "retry"
+      ],
+      "pre": {
+        "phase": "SENT",
+        "rev": [
+          1
+        ],
+        "sent": 1,
+        "cut": 1
+      },
+      "post": {
+        "phase": "SENT",
+        "rev": [
+          1
+        ],
+        "sent": 2,
+        "cut": 1
+      }
+    }
+  }
+}

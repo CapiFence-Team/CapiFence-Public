@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-21T16:05:00.000Z" agent="CapiFence Spec Generator" version="24.7.17" type="device">
+  <diagram id="arch" name="1. System Architecture &amp; Trust Boundaries">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="1010" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="arch_v2" value="&lt;b&gt;CapiFence — ארכיטקטורה לוגית וגבולות אמון (Logical Architecture &amp;amp; Trust Boundaries)&lt;/b&gt;&lt;br/&gt;&lt;font style='font-size:11px;font-weight:normal;'&gt;סטטוס: &lt;b&gt;DRAFT / HOLD&lt;/b&gt; (תרשים עקרוני לאפיון — לא תצורת רשת סופית) &amp;nbsp;|&amp;nbsp; &lt;b&gt;D1 OPEN&lt;/b&gt; &amp;nbsp;|&amp;nbsp; &lt;b&gt;B2&lt;/b&gt; מוגבל לקריאת Notion ו-GitHub Draft PR ללא merge (לא מאושר להרצה)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#0F2342;fontColor=#FFFFFF;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1680" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v3" value="אזור 1: ממשל וסמכות מהימנה (Trusted Authority &amp;amp; Governance)&lt;br/&gt;&lt;font style='font-size:10px;font-weight:normal;'&gt;אריה (חוזה ואישור) | נסהאל (ניהול ומצב)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F6FA;strokeColor=#3B6998;strokeWidth=2;dashed=1;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#1B365D;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="85" width="265" height="745" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v4" value="TCB מקומי: Local Guard (משה)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF5FB;strokeColor=#1F618D;strokeWidth=2.5;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#154360;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="345" y="85" width="315" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v5" value="אזור 3: UNTRUSTED — Managed Agent Worker (משה)&lt;br/&gt;&lt;font style='font-size:10px;font-weight:normal;'&gt;קונטיינר ארעי מבודד | Assume Breach | ללא סודות יעד&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;strokeWidth=2.5;dashed=1;dashPattern=8 4;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#922B21;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="345" y="338" width="315" height="492" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v6" value="אזור 2: Host TCB — תיווך, אכיפה חיצונית, Model Relay וראיות (משה ושלומי)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF5FB;strokeColor=#1F618D;strokeWidth=2.5;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#154360;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="705" y="85" width="625" height="745" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v7" value="אזור 4: שירותים חיצוניים (Outside TCB)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F6F7;strokeColor=#5D6D7E;strokeWidth=2;dashed=1;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#2C3E50;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="85" width="320" height="745" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v8" value="&lt;b&gt;Trusted User / Approval&lt;/b&gt;&lt;br/&gt;&lt;i&gt;מקור סמכות אנושי (אריה)&lt;/i&gt;&lt;br/&gt;אישור חוזה משימה ו-scopes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#2874A6;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="138" width="230" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v9" value="&lt;b&gt;Gate 1: Approved TaskContract&lt;/b&gt;&lt;br/&gt;&lt;i&gt;אריה (Source of Truth)&lt;/i&gt;&lt;br/&gt;• גרסת חוזה + תוקף (expiry)&lt;br/&gt;• Scopes, נמענים, כלים/Skills/Memory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#2874A6;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="245" width="230" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v10" value="&lt;div dir='rtl'&gt;&lt;b&gt;הפרדת אחריות בצוות:&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;אריה:&lt;/b&gt; Gate 1, חוזה ואישורים&lt;br/&gt;• &lt;b&gt;משה:&lt;/b&gt; בידוד Worker, Local Guard,&lt;br/&gt;&amp;nbsp;&amp;nbsp;Staging, Adapter, Relay, T/D&lt;br/&gt;• &lt;b&gt;שלומי:&lt;/b&gt; Gate 2, K/CAP, A/E והכרעה&lt;br/&gt;• &lt;b&gt;נסהאל:&lt;/b&gt; ניהול, UX, עצירה וסטטוס&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#85929E;fontSize=10;align=right;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="390" width="230" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v11" value="&lt;b&gt;Management State &amp;amp; Status&lt;/b&gt;&lt;br/&gt;&lt;i&gt;נסהאל (Schema / API / UX)&lt;/i&gt;&lt;br/&gt;• writers / epochs / restore / mode&lt;br/&gt;• בקשת Stop / Revoke מהימנה&lt;br/&gt;• הצגת סטטוס ממקור מוסמך&lt;br/&gt;&lt;i&gt;(Worker Status ≠ Provider Outcome)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#7D3C98;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="38" y="625" width="230" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v12" value="&lt;b&gt;Trusted Local Guard&lt;/b&gt; &lt;i&gt;(משה)&lt;/i&gt;&lt;br/&gt;• יצירת &lt;b&gt;RunBinding&lt;/b&gt; (worker/PID/tenant/user/run/contract/expiry)&lt;br/&gt;• הכנת &lt;b&gt;Sanitized Staging&lt;/b&gt; ו-baseline&lt;br/&gt;• בעלות בלעדית על Docker Daemon (ללא docker.sock)&lt;br/&gt;• ביצוע Stop / Teardown מקומי" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2EB;strokeColor=#148F77;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="122" width="285" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v13" value="&lt;b&gt;Untrusted Managed Agent Worker&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Docker Ephemeral Container&lt;/i&gt;&lt;br/&gt;מועמד ראשון: &lt;b&gt;Codex CLI&lt;/b&gt; (CONDITIONAL)&lt;br/&gt;חלופה חזקה: &lt;b&gt;Gemini CLI&lt;/b&gt; (CONDITIONAL)&lt;br/&gt;&lt;i&gt;(כל פלט/לוג סוכן — לא מהימן)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FADBD8;strokeColor=#B03A2E;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="385" width="285" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v14" value="&lt;div dir='rtl'&gt;&lt;b&gt;פרופיל הקשחת Docker / Linux (מועמד ל-POC):&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;non-root&lt;/b&gt; + &lt;span dir='ltr'&gt;--read-only&lt;/span&gt; + &lt;span dir='ltr'&gt;--cap-drop=ALL&lt;/span&gt;&lt;br/&gt;• &lt;span dir='ltr'&gt;no-new-privileges&lt;/span&gt; + &lt;span dir='ltr'&gt;seccomp&lt;/span&gt; / LSM + &lt;span dir='ltr'&gt;cgroups (pids.max)&lt;/span&gt;&lt;br/&gt;• &lt;b&gt;רשת:&lt;/b&gt; &lt;span dir='ltr'&gt;network=none&lt;/span&gt; (IPC בלבד) או רשת פנימית סגורה&lt;br/&gt;• &lt;b&gt;סודות:&lt;/b&gt; 0 מפתחות Notion / GitHub / LLM אמיתיים&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CD6155;strokeWidth=1.2;fontColor=#1B2631;fontSize=10.5;align=right;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="520" width="285" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v15" value="&lt;div dir='rtl'&gt;&lt;b&gt;Sanitized Staging (עותק תחום ומנוקה):&lt;/b&gt;&lt;br/&gt;• קלט Repo בלתי מהימן (מיסוך &lt;span dir='ltr'&gt;.env&lt;/span&gt;, &lt;span dir='ltr'&gt;.git/hooks&lt;/span&gt;, &lt;span dir='ltr'&gt;.codex/&lt;/span&gt;, &lt;span dir='ltr'&gt;.gemini/&lt;/span&gt;)&lt;br/&gt;• אין host mounts רגישים; אין &lt;span dir='ltr'&gt;docker.sock&lt;/span&gt;&lt;br/&gt;• פלט מועמד מלא ל-X (לא רק &lt;span dir='ltr'&gt;git diff&lt;/span&gt;)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CD6155;strokeWidth=1.2;fontColor=#1B2631;fontSize=10.5;align=right;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="360" y="680" width="285" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v16" value="&lt;b&gt;AgentAdapter &amp;amp; Broker&lt;/b&gt; &lt;i&gt;(משה)&lt;/i&gt;&lt;br/&gt;• קליטת בקשות מוגדרות-טיפוס (MCP stdio / Unix socket + SO_PEERCRED)&lt;br/&gt;• הפרדת שדות TCB מ-payload הסוכן&lt;br/&gt;• &lt;b&gt;ללא סמכות Grant או הרחבת חוזה&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2EB;strokeColor=#148F77;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="725" y="135" width="240" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v17" value="&lt;b&gt;Gate 2: External Enforcement&lt;/b&gt; &lt;i&gt;(שלומי)&lt;/i&gt;&lt;br/&gt;• נקודת ההכרעה היחידה לפעולה מוגנת&lt;br/&gt;• אוכף &lt;b&gt;X/W/O_req&lt;/b&gt;, &lt;b&gt;K&lt;/b&gt;, &lt;b&gt;CAP&lt;/b&gt;, &lt;b&gt;Reserve/Cut/Latch&lt;/b&gt;&lt;br/&gt;• שומר &lt;b&gt;D1 OPEN&lt;/b&gt; ומצב &lt;b&gt;pending/UNKNOWN&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;איסור Blind Retry&lt;/b&gt; בתקלה/עצירה" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF3CF;strokeColor=#B7950B;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="135" width="275" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v18" value="&lt;b&gt;Service Connector (Outside Worker)&lt;/b&gt;&lt;br/&gt;&lt;i&gt;TCB / Vault (שלומי)&lt;/i&gt;&lt;br/&gt;• מחזיק סודות יעד אמיתיים מחוץ ל-Worker&lt;br/&gt;• מבצע &lt;b&gt;רק&lt;/b&gt; Qualified Winning Handoff מ-Gate 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF3CF;strokeColor=#B7950B;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="335" width="275" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v19" value="&lt;b&gt;Model Relay (Outside Worker)&lt;/b&gt; &lt;i&gt;(משה)&lt;/i&gt;&lt;br/&gt;• ערוץ מודל נפרד; מחזיק מפתח LLM אמיתי&lt;br/&gt;• Scoped Proxy Token, מגבלות scope/quota/יעד&lt;br/&gt;• לוג Append-Only &lt;b&gt;Fail-Closed&lt;/b&gt; (מחוץ לסוכן)&lt;br/&gt;• &lt;b&gt;ללא הרשאות Notion / GitHub&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2EB;strokeColor=#148F77;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="725" y="420" width="240" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v20" value="&lt;div dir='rtl'&gt;&lt;b&gt;Independent Evidence Reconciliation — A / T / E / D (שלומי ומשה)&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;A (Admission):&lt;/b&gt; החלטת Gate 2 וקישור לזהות ול-X &lt;i&gt;(ALLOW ≠ Execution)&lt;/i&gt; — שלומי&lt;br/&gt;• &lt;b&gt;T (Transport / Infra):&lt;/b&gt; Local Guard, Model Relay ותצפיתן חיצוני &lt;i&gt;(connect ≠ Effect)&lt;/i&gt; — משה&lt;br/&gt;• &lt;b&gt;E (Effect):&lt;/b&gt; מקור סמכות עצמאי אצל הספק (Notion / GitHub) — שלומי&lt;br/&gt;• &lt;b&gt;D (Delivery):&lt;/b&gt; מדידת תוכן ומקבל בנתיב מבוקר — משה&lt;br/&gt;&lt;b&gt;כללי ברזל:&lt;/b&gt; לוג הסוכן אינו ראיה &amp;nbsp;|&amp;nbsp; אובדן חיישן/אי-ודאות ≠ PASS &amp;nbsp;|&amp;nbsp; FAIL מוכח נשמר&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAFAF1;strokeColor=#1E8449;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=right;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="725" y="625" width="585" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v21" value="&lt;b&gt;Protected Target Services&lt;/b&gt;&lt;br/&gt;&lt;i&gt;(B2 Scope — HOLD / Not Authorized)&lt;/i&gt;&lt;br/&gt;• &lt;b&gt;Notion:&lt;/b&gt; קריאה בלבד (Read-only)&lt;br/&gt;• &lt;b&gt;GitHub:&lt;/b&gt; פרסום Draft PR בלבד (&lt;b&gt;ללא Merge&lt;/b&gt;)&lt;br/&gt;&lt;i&gt;מקור אמת עצמאי לציר E (Effect)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#566573;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="240" width="280" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v22" value="&lt;b&gt;LLM Model Provider&lt;/b&gt;&lt;br/&gt;&lt;i&gt;(OpenAI / Gemini / Hosted API)&lt;/i&gt;&lt;br/&gt;נגיש &lt;b&gt;אך ורק&lt;/b&gt; דרך Model Relay&lt;br/&gt;&lt;i&gt;(ללא גישה ישירה מה-Worker)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#566573;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="455" width="280" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v23" value="&lt;div dir='rtl'&gt;&lt;b&gt;נתיבים חסומים וגבולות אבטחה (Blocked &amp;amp; Limits):&lt;/b&gt;&lt;br/&gt;✖ &lt;b&gt;Worker ↛ Notion / GitHub:&lt;/b&gt; אין רשת ואין סודות&lt;br/&gt;✖ &lt;b&gt;Worker ↛ LLM Provider:&lt;/b&gt; חובה דרך Model Relay&lt;br/&gt;✖ &lt;b&gt;Adapter / Relay ↛ Grant:&lt;/b&gt; רק Gate 2 מכריע&lt;br/&gt;⚠ &lt;b&gt;מגבלה ידועה (Class-II / Payload):&lt;/b&gt; אישור יעד (Relay/PR) אינו שקול לאישור תוכן; נדרש מיפוי נתונים וסקירה.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#C0392B;strokeWidth=1.6;dashed=1;fontColor=#78281F;fontSize=10.5;align=right;verticalAlign=top;spacing=7;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="625" width="280" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_v24" value="&lt;div dir='rtl'&gt;&lt;b&gt;מקרא זרימות ועקרונות תכנון (Legend &amp;amp; Invariants):&lt;/b&gt; &amp;nbsp;&amp;nbsp;&lt;font color='#1F618D'&gt;━━►&lt;/font&gt; בקרה / חוזה / אכיפה מהימנה &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; &lt;font color='#D35400'&gt;━━►&lt;/font&gt; בקשת Worker לא מהימנה (מוגדרת-טיפוס) &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; &lt;font color='#1E8449'&gt;- - ►&lt;/font&gt; הזנת ראיות עצמאיות (A/T/E/D) &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; &lt;font color='#7D3C98'&gt;━━►&lt;/font&gt; עצירה / שלילת סמכות (Stop / Revoke)&lt;br/&gt;&lt;b&gt;עקרונות מחייבים:&lt;/b&gt; (1) אין חץ ישיר מה-Worker לשירותי היעד או למודל; (2) מפתחות שירות ומודל נשמרים מחוץ ל-Worker; (3) RunBinding קושר זהות ואינו מעניק הרשאה; (4) ביסוס ספרותי (Codex/Gemini + 20 מאמרים) מגבה תכנון אך אינו תחליף ל-POC מאושר.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#ABB2B9;strokeWidth=1.5;verticalAlign=top;align=right;fontSize=11;fontColor=#2C3E50;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="880" width="1680" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_e25" value="אישור חוזה" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v8" target="arch_v9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_e26" value="חוזה מאושר" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v9" target="arch_v12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="332" y="265" />
+              <mxPoint x="332" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e27" value="RunBinding + Staging" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v12" target="arch_v13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_e28" value="בקשה מוגדרת-טיפוס (לא מהימנה)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D35400;strokeWidth=2.2;fontSize=10;fontColor=#A04000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v13" target="arch_v16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="678" y="415" />
+              <mxPoint x="678" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e29" value="בקשה + RunBinding" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v16" target="arch_v17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_e30" value="Winning Handoff בלבד" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v17" target="arch_v18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch_e31" value="קריאה מורשית (סוד ב-TCB)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v18" target="arch_v21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1355" y="392" />
+              <mxPoint x="1355" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e32" value="בקשת מודל מוגבלת בלבד" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D35400;strokeWidth=2.2;fontSize=10;fontColor=#A04000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v13" target="arch_v19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="682" y="470" />
+              <mxPoint x="682" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e33" value="תיווך למודל (מפתח ב-Relay)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v19" target="arch_v22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="512" />
+              <mxPoint x="1355" y="512" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e34" value="A (Admission)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v17" target="arch_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1012" y="265" />
+              <mxPoint x="1012" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e35" value="T / D (Connector)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v18" target="arch_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1172" y="450" />
+              <mxPoint x="1172" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e36" value="T (Relay Log)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v19" target="arch_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="845" y="575" />
+              <mxPoint x="845" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e37" value="Infra / T" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v12" target="arch_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="688" y="240" />
+              <mxPoint x="688" y="322" />
+              <mxPoint x="982" y="322" />
+              <mxPoint x="982" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e38" value="E (Provider Effect)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v21" target="arch_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1358" y="360" />
+              <mxPoint x="1358" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e39" value="ראיות מאוחדות (A/T/E/D)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v20" target="arch_v11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1017" y="852" />
+              <mxPoint x="153" y="852" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e40" value="Stop / Revoke מהימן" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=2;fontSize=10;fontColor=#5B2C6F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v11" target="arch_v12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="316" y="665" />
+              <mxPoint x="316" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arch_e41" value="שינוי סמכות (ממשק מוסכם)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=2;fontSize=10;fontColor=#5B2C6F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="arch_v11" target="arch_v17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="700" />
+              <mxPoint x="300" y="305" />
+              <mxPoint x="997" y="305" />
+              <mxPoint x="997" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="lifecycle" name="2. Lifecycle, Stop &amp; Failure Handling">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1520" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lifecycle_v2" value="&lt;b&gt;CapiFence — מחזור חיים, עצירה, תקלות והפרדת מצבים (Lifecycle, Stop &amp;amp; Unknown Handling)&lt;/b&gt;&lt;br/&gt;&lt;font style='font-size:11px;font-weight:normal;'&gt;עיקרון מנחה: הפרדה קשיחה בין מצב Worker מקומי, מצב אכיפה/סמכות ב-Gate 2, ומצב ראיה/תוצאה אצל הספק (A/T/E/D)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B365D;strokeColor=#0F2342;fontColor=#FFFFFF;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1480" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v3" value="שכבה 1: מצב Worker ו-Local Guard (משה — תשתית מקומית)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;strokeWidth=2.5;dashed=1;dashPattern=8 4;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#922B21;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="90" width="1480" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v4" value="שכבה 2: מצב סמכות וביצוע ב-Gate 2 (שלומי — אכיפה חיצונית)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF5FB;strokeColor=#1F618D;strokeWidth=2.5;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#154360;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="325" width="1480" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v5" value="שכבה 3: ראיות עצמאיות וסטטוס ניהולי (משה, שלומי ונסהאל)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F6FA;strokeColor=#3B6998;strokeWidth=2;dashed=1;verticalAlign=top;align=center;fontSize=12.5;fontStyle=1;fontColor=#1B365D;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="600" width="1480" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v6" value="&lt;b&gt;1. Staging &amp;amp; RunBinding&lt;/b&gt;&lt;br/&gt;הכנת עותק נקי ללא סודות&lt;br/&gt;קישור זהות/חוזה/תוקף" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2EB;strokeColor=#148F77;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="140" width="215" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v7" value="&lt;b&gt;2. Worker Running&lt;/b&gt;&lt;br/&gt;קונטיינר ארעי מבודד&lt;br/&gt;פועל מול Adapter ו-Relay בלבד" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FADBD8;strokeColor=#B03A2E;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="320" y="140" width="215" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v8" value="&lt;b&gt;3. Stop Requested / Fault&lt;/b&gt;&lt;br/&gt;טריגר: Stop מנסהאל, Revoke,&lt;br/&gt;Expiry, Timeout או Crash" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#7D3C98;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="590" y="140" width="230" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v9" value="&lt;b&gt;4. Stop Confirmed&lt;/b&gt;&lt;br/&gt;אימות עצירת קונטיינר וכל ה-PIDs&lt;br/&gt;&lt;i&gt;(Stop Requested ≠ Confirmed)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2EB;strokeColor=#148F77;strokeWidth=1.8;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="140" width="235" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v10" value="&lt;b&gt;5. Local Teardown&lt;/b&gt;&lt;br/&gt;מחיקת Staging וקונטיינר ארעי&lt;br/&gt;&lt;b&gt;אינו מבטל אפקט שיצא לספק!&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#C0392B;strokeWidth=1.6;dashed=1;fontColor=#78281F;fontSize=10.5;align=right;verticalAlign=top;spacing=7;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="140" width="270" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v11" value="&lt;b&gt;A. Authority Valid&lt;/b&gt;&lt;br/&gt;TaskContract + K + CAP בתוקף&lt;br/&gt;(D1 OPEN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D6EAF8;strokeColor=#2874A6;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="395" width="215" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v12" value="&lt;b&gt;B. Reserve / Cut / Latch&lt;/b&gt;&lt;br/&gt;אימות X/W/O_req ונעילת זכות&lt;br/&gt;לפני כל שיגור חיצוני" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF3CF;strokeColor=#B7950B;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="320" y="395" width="215" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v13" value="&lt;b&gt;C. Dispatched to Connector&lt;/b&gt;&lt;br/&gt;Winning Handoff בלבד&lt;br/&gt;אל Notion / GitHub" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF3CF;strokeColor=#B7950B;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="590" y="395" width="230" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v14" value="&lt;b&gt;D. PENDING / UNKNOWN&lt;/b&gt;&lt;br/&gt;בתקלה / Timeout / Crash / Revoke:&lt;br/&gt;• שמירת K/CAP/latch&lt;br/&gt;• &lt;b&gt;איסור Blind Retry&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;איסור הוצאת זכות חדשה&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#D35400;strokeWidth=2.5;fontColor=#7E5109;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="370" width="245" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v15" value="&lt;b&gt;E. Reconciled Outcome&lt;/b&gt;&lt;br/&gt;הכרעה מול מקור סמכות הספק (E):&lt;br/&gt;SUCCEEDED / DENIED /&lt;br/&gt;FAILED / UNKNOWN&lt;br/&gt;&lt;i&gt;שחזור Worker ≠ שחזור סמכות&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF3CF;strokeColor=#B7950B;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="370" width="270" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v16" value="&lt;b&gt;A (Admission)&lt;/b&gt;&lt;br/&gt;החלטת Gate 2&lt;br/&gt;&lt;i&gt;(שלומי)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAFAF1;strokeColor=#1E8449;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=right;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="50" y="645" width="195" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v17" value="&lt;b&gt;T (Transport / Infra)&lt;/b&gt;&lt;br/&gt;Local Guard + Relay + חיישן&lt;br/&gt;&lt;i&gt;(משה)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAFAF1;strokeColor=#1E8449;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=right;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="285" y="645" width="225" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v18" value="&lt;b&gt;E (Provider Effect)&lt;/b&gt;&lt;br/&gt;מצב אמת ב-Notion / GitHub&lt;br/&gt;&lt;i&gt;(שלומי / ספק)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAFAF1;strokeColor=#1E8449;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=right;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="550" y="645" width="225" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v19" value="&lt;b&gt;D (Delivery)&lt;/b&gt;&lt;br/&gt;אימות תוכן ומקבל בנתיב מבוקר&lt;br/&gt;&lt;i&gt;(משה)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAFAF1;strokeColor=#1E8449;strokeWidth=2;fontColor=#1B2631;fontSize=11;align=right;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="815" y="645" width="225" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v20" value="&lt;b&gt;Management Status (נסהאל)&lt;/b&gt;&lt;br/&gt;מציג בנפרד: Worker State מול&lt;br/&gt;Provider Outcome; אי-ודאות ≠ PASS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8DAEF;strokeColor=#7D3C98;strokeWidth=1.6;fontColor=#1B2631;fontSize=11;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="640" width="340" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_v21" value="&lt;div dir='rtl'&gt;&lt;b&gt;הבדל קריטי מול ספרות C/R (כגון CRAB / Wu26):&lt;/b&gt; שחזור מקומי של קונטיינר או הרצה מחדש של פקודה שנקטעה אסורים מול שירותים חיצוניים (Notion / GitHub). ב-CapiFence, לאחר תקלה, עצירה או פקיעת תוקף, אין שיגור חוזר עיוור — Gate 2 שומר את מצב K/CAP/UNKNOWN ומפשר מול מקור הסמכות של הספק.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#ABB2B9;strokeWidth=1.5;verticalAlign=top;align=right;fontSize=11;fontColor=#2C3E50;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="792" width="1480" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v6" target="lifecycle_v7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e23" value="עצירה / תקלה" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=2;fontSize=10;fontColor=#5B2C6F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v7" target="lifecycle_v8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e24" value="הריגת תהליכים" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v8" target="lifecycle_v9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e25" value="ניקוי" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v9" target="lifecycle_v10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v11" target="lifecycle_v12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e27" value="אושר" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v12" target="lifecycle_v13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e28" value="תקלה / עצירה בטיסה" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D35400;strokeWidth=2.2;fontSize=10;fontColor=#A04000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v13" target="lifecycle_v14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e29" value="פישור מול ספק" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F618D;strokeWidth=2;fontSize=10;fontColor=#154360;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v14" target="lifecycle_v15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e30" value="אישור ספק ישיר" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v13" target="lifecycle_v15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="352" />
+              <mxPoint x="1315" y="352" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifecycle_e31" value="שלילת סמכות / הקפאה" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7D3C98;strokeWidth=2;fontSize=10;fontColor=#5B2C6F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v8" target="lifecycle_v14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="240" />
+              <mxPoint x="705" y="310" />
+              <mxPoint x="1002" y="310" />
+              <mxPoint x="1002" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifecycle_e32" value="הכרעה סופית" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v15" target="lifecycle_v20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle_e33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v16" target="lifecycle_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="147" y="758" />
+              <mxPoint x="1280" y="758" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifecycle_e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v17" target="lifecycle_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="397" y="758" />
+              <mxPoint x="1280" y="758" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifecycle_e35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v18" target="lifecycle_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="662" y="758" />
+              <mxPoint x="1280" y="758" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifecycle_e36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E8449;strokeWidth=1.8;dashed=1;dashPattern=6 3;fontSize=9.5;fontColor=#145A32;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lifecycle_v19" target="lifecycle_v20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="927" y="758" />
+              <mxPoint x="1280" y="758" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

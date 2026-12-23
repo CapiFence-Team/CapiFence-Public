@@ -1,0 +1,5590 @@
+{
+  "status": "HOLD",
+  "gaps": [
+    "row evidence requires review",
+    "input files unreadable"
+  ],
+  "invalid_rows": [],
+  "missing_keys": [],
+  "duplicate_keys": [],
+  "missing_pairs": [],
+  "reported_failures": [],
+  "rows": [
+    {
+      "key": [
+        0,
+        1,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5770686527,
+      "throughput": 5.545267421870479
+    },
+    {
+      "key": [
+        0,
+        1,
+        0,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5732206334,
+      "throughput": 5.582492697479371
+    },
+    {
+      "key": [
+        0,
+        1,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5813938038,
+      "throughput": 5.504014626720726
+    },
+    {
+      "key": [
+        0,
+        1,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5647043139,
+      "throughput": 5.666682405699965
+    },
+    {
+      "key": [
+        0,
+        1,
+        50,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5554907988,
+      "throughput": 5.760671476310329
+    },
+    {
+      "key": [
+        0,
+        1,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5666427044,
+      "throughput": 5.647297627150038
+    },
+    {
+      "key": [
+        0,
+        1,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5594110694,
+      "throughput": 5.720301536814745
+    },
+    {
+      "key": [
+        0,
+        1,
+        100,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5665326545,
+      "throughput": 5.64839462400309
+    },
+    {
+      "key": [
+        0,
+        1,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5914655562,
+      "throughput": 5.4102896888182315
+    },
+    {
+      "key": [
+        0,
+        8,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4180283073,
+      "throughput": 7.654983990602112
+    },
+    {
+      "key": [
+        0,
+        8,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 25,
+      "aborts": 7,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4016675710,
+      "throughput": 6.224052376884566
+    },
+    {
+      "key": [
+        0,
+        8,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4006981655,
+      "throughput": 7.986061019288595
+    },
+    {
+      "key": [
+        0,
+        8,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4079544605,
+      "throughput": 7.844012775538705
+    },
+    {
+      "key": [
+        0,
+        8,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 24,
+      "aborts": 8,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3865560382,
+      "throughput": 6.208672903353447
+    },
+    {
+      "key": [
+        0,
+        8,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3929706529,
+      "throughput": 8.14310172117181
+    },
+    {
+      "key": [
+        0,
+        8,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3951073867,
+      "throughput": 8.09906397024594
+    },
+    {
+      "key": [
+        0,
+        8,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 24,
+      "aborts": 8,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4111587082,
+      "throughput": 5.8371620304648095
+    },
+    {
+      "key": [
+        0,
+        8,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4047099686,
+      "throughput": 7.90689690958109
+    },
+    {
+      "key": [
+        0,
+        16,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4155825435,
+      "throughput": 7.700034686370314
+    },
+    {
+      "key": [
+        0,
+        16,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 17,
+      "aborts": 15,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3975451869,
+      "throughput": 4.276243446075538
+    },
+    {
+      "key": [
+        0,
+        16,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3985739322,
+      "throughput": 8.028623403284376
+    },
+    {
+      "key": [
+        0,
+        16,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4299785685,
+      "throughput": 7.442231391121067
+    },
+    {
+      "key": [
+        0,
+        16,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 14,
+      "aborts": 18,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4292577528,
+      "throughput": 3.261443715035914
+    },
+    {
+      "key": [
+        0,
+        16,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4415285614,
+      "throughput": 7.247549263525402
+    },
+    {
+      "key": [
+        0,
+        16,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4410357498,
+      "throughput": 7.25564764636683
+    },
+    {
+      "key": [
+        0,
+        16,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 16,
+      "aborts": 16,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4282749093,
+      "throughput": 3.7359181340208387
+    },
+    {
+      "key": [
+        0,
+        16,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3986044192,
+      "throughput": 8.02800933924016
+    },
+    {
+      "key": [
+        0,
+        32,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4051643300,
+      "throughput": 7.898029917885417
+    },
+    {
+      "key": [
+        0,
+        32,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 13,
+      "aborts": 19,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3849063807,
+      "throughput": 3.377444659752818
+    },
+    {
+      "key": [
+        0,
+        32,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3947626420,
+      "throughput": 8.106136851723674
+    },
+    {
+      "key": [
+        0,
+        32,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4083421068,
+      "throughput": 7.836566317093802
+    },
+    {
+      "key": [
+        0,
+        32,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 10,
+      "aborts": 22,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3865130925,
+      "throughput": 2.5872344802912464
+    },
+    {
+      "key": [
+        0,
+        32,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4146409093,
+      "throughput": 7.717521180923187
+    },
+    {
+      "key": [
+        0,
+        32,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4009350744,
+      "throughput": 7.98134212824559
+    },
+    {
+      "key": [
+        0,
+        32,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 9,
+      "aborts": 23,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3715812242,
+      "throughput": 2.422081476096283
+    },
+    {
+      "key": [
+        0,
+        32,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3928516554,
+      "throughput": 8.145568323345291
+    },
+    {
+      "key": [
+        1,
+        1,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6636387516,
+      "throughput": 4.821900457568156
+    },
+    {
+      "key": [
+        1,
+        1,
+        0,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 7578539553,
+      "throughput": 4.222449427915521
+    },
+    {
+      "key": [
+        1,
+        1,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6376917744,
+      "throughput": 5.018098285822894
+    },
+    {
+      "key": [
+        1,
+        1,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6560404853,
+      "throughput": 4.877747748352261
+    },
+    {
+      "key": [
+        1,
+        1,
+        50,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6866903066,
+      "throughput": 4.660033743368412
+    },
+    {
+      "key": [
+        1,
+        1,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6809434427,
+      "throughput": 4.699362383624287
+    },
+    {
+      "key": [
+        1,
+        1,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6545919234,
+      "throughput": 4.888541831342736
+    },
+    {
+      "key": [
+        1,
+        1,
+        100,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6756804429,
+      "throughput": 4.735966585425644
+    },
+    {
+      "key": [
+        1,
+        1,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6971658694,
+      "throughput": 4.590012420937943
+    },
+    {
+      "key": [
+        1,
+        8,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4788317713,
+      "throughput": 6.68293165115629
+    },
+    {
+      "key": [
+        1,
+        8,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 28,
+      "aborts": 4,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4791282223,
+      "throughput": 5.843947130809623
+    },
+    {
+      "key": [
+        1,
+        8,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5012335536,
+      "throughput": 6.38424937240674
+    },
+    {
+      "key": [
+        1,
+        8,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4894801235,
+      "throughput": 6.537548403638089
+    },
+    {
+      "key": [
+        1,
+        8,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 22,
+      "aborts": 10,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4706479030,
+      "throughput": 4.674407313783357
+    },
+    {
+      "key": [
+        1,
+        8,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4821906802,
+      "throughput": 6.636378784162158
+    },
+    {
+      "key": [
+        1,
+        8,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4643361727,
+      "throughput": 6.891558720038526
+    },
+    {
+      "key": [
+        1,
+        8,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 21,
+      "aborts": 11,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4697514192,
+      "throughput": 4.4704495062013
+    },
+    {
+      "key": [
+        1,
+        8,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4707402632,
+      "throughput": 6.797803906228516
+    },
+    {
+      "key": [
+        1,
+        16,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4911863958,
+      "throughput": 6.514838414423366
+    },
+    {
+      "key": [
+        1,
+        16,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 19,
+      "aborts": 13,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4694093306,
+      "throughput": 4.047640036407917
+    },
+    {
+      "key": [
+        1,
+        16,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4884156541,
+      "throughput": 6.551796555121921
+    },
+    {
+      "key": [
+        1,
+        16,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4971982368,
+      "throughput": 6.436064658224468
+    },
+    {
+      "key": [
+        1,
+        16,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 14,
+      "aborts": 18,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4647215912,
+      "throughput": 3.0125563918494347
+    },
+    {
+      "key": [
+        1,
+        16,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4814694097,
+      "throughput": 6.646320483774652
+    },
+    {
+      "key": [
+        1,
+        16,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4872726049,
+      "throughput": 6.567165828369761
+    },
+    {
+      "key": [
+        1,
+        16,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 14,
+      "aborts": 18,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4818244218,
+      "throughput": 2.9056227469124107
+    },
+    {
+      "key": [
+        1,
+        16,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4927134069,
+      "throughput": 6.494647710386872
+    },
+    {
+      "key": [
+        1,
+        32,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4794598905,
+      "throughput": 6.674176637930884
+    },
+    {
+      "key": [
+        1,
+        32,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 10,
+      "aborts": 22,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4795450611,
+      "throughput": 2.085309767774814
+    },
+    {
+      "key": [
+        1,
+        32,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5199459858,
+      "throughput": 6.154485441552956
+    },
+    {
+      "key": [
+        1,
+        32,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5040126823,
+      "throughput": 6.349046586282696
+    },
+    {
+      "key": [
+        1,
+        32,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 14,
+      "aborts": 18,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4831711036,
+      "throughput": 2.8975242715653162
+    },
+    {
+      "key": [
+        1,
+        32,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5245598871,
+      "throughput": 6.100352083135866
+    },
+    {
+      "key": [
+        1,
+        32,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4748227857,
+      "throughput": 6.739356442809395
+    },
+    {
+      "key": [
+        1,
+        32,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 8,
+      "aborts": 24,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4446129047,
+      "throughput": 1.7993179944693585
+    },
+    {
+      "key": [
+        1,
+        32,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5269217968,
+      "throughput": 6.073007454680417
+    },
+    {
+      "key": [
+        2,
+        1,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4961563783,
+      "throughput": 6.449579487346883
+    },
+    {
+      "key": [
+        2,
+        1,
+        0,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4903482531,
+      "throughput": 6.525974100589694
+    },
+    {
+      "key": [
+        2,
+        1,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5014420469,
+      "throughput": 6.381594881767383
+    },
+    {
+      "key": [
+        2,
+        1,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5056164892,
+      "throughput": 6.328907518548546
+    },
+    {
+      "key": [
+        2,
+        1,
+        50,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4981772099,
+      "throughput": 6.423417082130959
+    },
+    {
+      "key": [
+        2,
+        1,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5095738441,
+      "throughput": 6.27975716777964
+    },
+    {
+      "key": [
+        2,
+        1,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4985340957,
+      "throughput": 6.418818748007249
+    },
+    {
+      "key": [
+        2,
+        1,
+        100,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5044626307,
+      "throughput": 6.343383642827282
+    },
+    {
+      "key": [
+        2,
+        1,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5190033369,
+      "throughput": 6.165663633520272
+    },
+    {
+      "key": [
+        2,
+        8,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3745424884,
+      "throughput": 8.543756981137204
+    },
+    {
+      "key": [
+        2,
+        8,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 23,
+      "aborts": 9,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3657494016,
+      "throughput": 6.288458682197335
+    },
+    {
+      "key": [
+        2,
+        8,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3748255939,
+      "throughput": 8.537303887668168
+    },
+    {
+      "key": [
+        2,
+        8,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3806684706,
+      "throughput": 8.406264892272903
+    },
+    {
+      "key": [
+        2,
+        8,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 23,
+      "aborts": 9,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3803141778,
+      "throughput": 6.047631495898442
+    },
+    {
+      "key": [
+        2,
+        8,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3709509086,
+      "throughput": 8.626478398656765
+    },
+    {
+      "key": [
+        2,
+        8,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3865972522,
+      "throughput": 8.27734801990918
+    },
+    {
+      "key": [
+        2,
+        8,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 21,
+      "aborts": 11,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3813134254,
+      "throughput": 5.507280520734584
+    },
+    {
+      "key": [
+        2,
+        8,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3810826927,
+      "throughput": 8.39712760851918
+    },
+    {
+      "key": [
+        2,
+        16,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3905580166,
+      "throughput": 8.193404984636027
+    },
+    {
+      "key": [
+        2,
+        16,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 18,
+      "aborts": 14,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3672550254,
+      "throughput": 4.901226329141472
+    },
+    {
+      "key": [
+        2,
+        16,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3730588434,
+      "throughput": 8.577735273169509
+    },
+    {
+      "key": [
+        2,
+        16,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3782741344,
+      "throughput": 8.459473458516227
+    },
+    {
+      "key": [
+        2,
+        16,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 17,
+      "aborts": 15,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3742164993,
+      "throughput": 4.542824817131199
+    },
+    {
+      "key": [
+        2,
+        16,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3716138401,
+      "throughput": 8.611089401672691
+    },
+    {
+      "key": [
+        2,
+        16,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3758252050,
+      "throughput": 8.51459656624148
+    },
+    {
+      "key": [
+        2,
+        16,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 14,
+      "aborts": 18,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3617279374,
+      "throughput": 3.8703120639860202
+    },
+    {
+      "key": [
+        2,
+        16,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3681152983,
+      "throughput": 8.692928587260509
+    },
+    {
+      "key": [
+        2,
+        32,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3657259611,
+      "throughput": 8.74972066619309
+    },
+    {
+      "key": [
+        2,
+        32,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 13,
+      "aborts": 19,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3540886191,
+      "throughput": 3.6713972996484823
+    },
+    {
+      "key": [
+        2,
+        32,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3755681816,
+      "throughput": 8.520423605554981
+    },
+    {
+      "key": [
+        2,
+        32,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3685512831,
+      "throughput": 8.682645120873817
+    },
+    {
+      "key": [
+        2,
+        32,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 10,
+      "aborts": 22,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3405870209,
+      "throughput": 2.936107187401045
+    },
+    {
+      "key": [
+        2,
+        32,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3635424454,
+      "throughput": 8.802273408484917
+    },
+    {
+      "key": [
+        2,
+        32,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3676285661,
+      "throughput": 8.704437835033625
+    },
+    {
+      "key": [
+        2,
+        32,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 6,
+      "aborts": 26,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3534457871,
+      "throughput": 1.6975729288583732
+    },
+    {
+      "key": [
+        2,
+        32,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 3677326167,
+      "throughput": 8.701974898817834
+    },
+    {
+      "key": [
+        3,
+        1,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8186144275,
+      "throughput": 3.909044224608416
+    },
+    {
+      "key": [
+        3,
+        1,
+        0,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8096585709,
+      "throughput": 3.9522832401353387
+    },
+    {
+      "key": [
+        3,
+        1,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8165515620,
+      "throughput": 3.918919697076031
+    },
+    {
+      "key": [
+        3,
+        1,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8195241364,
+      "throughput": 3.9047050085149877
+    },
+    {
+      "key": [
+        3,
+        1,
+        50,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8154773216,
+      "throughput": 3.9240821482582353
+    },
+    {
+      "key": [
+        3,
+        1,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8155003080,
+      "throughput": 3.9239715406704665
+    },
+    {
+      "key": [
+        3,
+        1,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8349174687,
+      "throughput": 3.8327141543493255
+    },
+    {
+      "key": [
+        3,
+        1,
+        100,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8275323628,
+      "throughput": 3.86691825461983
+    },
+    {
+      "key": [
+        3,
+        1,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 8277312626,
+      "throughput": 3.865989052954734
+    },
+    {
+      "key": [
+        3,
+        8,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5843576473,
+      "throughput": 5.476098438662462
+    },
+    {
+      "key": [
+        3,
+        8,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 27,
+      "aborts": 5,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5815609327,
+      "throughput": 4.642677745674508
+    },
+    {
+      "key": [
+        3,
+        8,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5758092428,
+      "throughput": 5.557396030045108
+    },
+    {
+      "key": [
+        3,
+        8,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6004297012,
+      "throughput": 5.329516500607116
+    },
+    {
+      "key": [
+        3,
+        8,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 24,
+      "aborts": 8,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5823351394,
+      "throughput": 4.121338105189398
+    },
+    {
+      "key": [
+        3,
+        8,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5781149122,
+      "throughput": 5.535231720320948
+    },
+    {
+      "key": [
+        3,
+        8,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6038246142,
+      "throughput": 5.29955209633122
+    },
+    {
+      "key": [
+        3,
+        8,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 22,
+      "aborts": 10,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5785037185,
+      "throughput": 3.802914189911123
+    },
+    {
+      "key": [
+        3,
+        8,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5837288303,
+      "throughput": 5.481997519902179
+    },
+    {
+      "key": [
+        3,
+        16,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5644501291,
+      "throughput": 5.669234242363113
+    },
+    {
+      "key": [
+        3,
+        16,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 21,
+      "aborts": 11,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5617839047,
+      "throughput": 3.7380921426031732
+    },
+    {
+      "key": [
+        3,
+        16,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5625346290,
+      "throughput": 5.688538687277863
+    },
+    {
+      "key": [
+        3,
+        16,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5712526193,
+      "throughput": 5.601724861972987
+    },
+    {
+      "key": [
+        3,
+        16,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 16,
+      "aborts": 16,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5668880023,
+      "throughput": 2.8224269935303234
+    },
+    {
+      "key": [
+        3,
+        16,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5573415525,
+      "throughput": 5.741542121964789
+    },
+    {
+      "key": [
+        3,
+        16,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5911448529,
+      "throughput": 5.413224837028772
+    },
+    {
+      "key": [
+        3,
+        16,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 9,
+      "aborts": 23,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5694338840,
+      "throughput": 1.5805171158378064
+    },
+    {
+      "key": [
+        3,
+        16,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5997157292,
+      "throughput": 5.335861382639887
+    },
+    {
+      "key": [
+        3,
+        32,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5617927734,
+      "throughput": 5.6960504860776835
+    },
+    {
+      "key": [
+        3,
+        32,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 9,
+      "aborts": 23,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5707270203,
+      "throughput": 1.576936027186726
+    },
+    {
+      "key": [
+        3,
+        32,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5516303732,
+      "throughput": 5.80098586928208
+    },
+    {
+      "key": [
+        3,
+        32,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5677072097,
+      "throughput": 5.636708404127917
+    },
+    {
+      "key": [
+        3,
+        32,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 9,
+      "aborts": 23,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5537410457,
+      "throughput": 1.6253084487574587
+    },
+    {
+      "key": [
+        3,
+        32,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5696189010,
+      "throughput": 5.617791113290322
+    },
+    {
+      "key": [
+        3,
+        32,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5705420578,
+      "throughput": 5.608701332797696
+    },
+    {
+      "key": [
+        3,
+        32,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 5,
+      "aborts": 27,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 5357541840,
+      "throughput": 0.9332638268299552
+    },
+    {
+      "key": [
+        3,
+        32,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 5602152818,
+      "throughput": 5.712089805401663
+    },
+    {
+      "key": [
+        4,
+        1,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6332172744,
+      "throughput": 5.053557648173977
+    },
+    {
+      "key": [
+        4,
+        1,
+        0,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6072527415,
+      "throughput": 5.269634505223555
+    },
+    {
+      "key": [
+        4,
+        1,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6240362813,
+      "throughput": 5.127906975751027
+    },
+    {
+      "key": [
+        4,
+        1,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6825512379,
+      "throughput": 4.688292720478267
+    },
+    {
+      "key": [
+        4,
+        1,
+        50,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6171560441,
+      "throughput": 5.185074391787845
+    },
+    {
+      "key": [
+        4,
+        1,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6398021897,
+      "throughput": 5.001545870764312
+    },
+    {
+      "key": [
+        4,
+        1,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6597540405,
+      "throughput": 4.850292387106646
+    },
+    {
+      "key": [
+        4,
+        1,
+        100,
+        "B2"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6345056343,
+      "throughput": 5.043296429558593
+    },
+    {
+      "key": [
+        4,
+        1,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 6365588455,
+      "throughput": 5.027029351051567
+    },
+    {
+      "key": [
+        4,
+        8,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4236709462,
+      "throughput": 7.553031494610427
+    },
+    {
+      "key": [
+        4,
+        8,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 28,
+      "aborts": 4,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4183914520,
+      "throughput": 6.692297336896835
+    },
+    {
+      "key": [
+        4,
+        8,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4229861408,
+      "throughput": 7.565259689000193
+    },
+    {
+      "key": [
+        4,
+        8,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4187101931,
+      "throughput": 7.642517552076283
+    },
+    {
+      "key": [
+        4,
+        8,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 21,
+      "aborts": 11,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4208761844,
+      "throughput": 4.989590948211419
+    },
+    {
+      "key": [
+        4,
+        8,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4508075449,
+      "throughput": 7.0983727672744195
+    },
+    {
+      "key": [
+        4,
+        8,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4233599989,
+      "throughput": 7.55857900678958
+    },
+    {
+      "key": [
+        4,
+        8,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 18,
+      "aborts": 14,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4173971802,
+      "throughput": 4.312439291366348
+    },
+    {
+      "key": [
+        4,
+        8,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4588543205,
+      "throughput": 6.973890965030153
+    },
+    {
+      "key": [
+        4,
+        16,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4299511310,
+      "throughput": 7.442706320035241
+    },
+    {
+      "key": [
+        4,
+        16,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 23,
+      "aborts": 9,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4135807999,
+      "throughput": 5.561186594145856
+    },
+    {
+      "key": [
+        4,
+        16,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4334226596,
+      "throughput": 7.383093451904977
+    },
+    {
+      "key": [
+        4,
+        16,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4234075067,
+      "throughput": 7.557730907844578
+    },
+    {
+      "key": [
+        4,
+        16,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 13,
+      "aborts": 19,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4241124866,
+      "throughput": 3.065224536117207
+    },
+    {
+      "key": [
+        4,
+        16,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4234400687,
+      "throughput": 7.557149727998804
+    },
+    {
+      "key": [
+        4,
+        16,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4258976141,
+      "throughput": 7.513542912801211
+    },
+    {
+      "key": [
+        4,
+        16,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 16,
+      "aborts": 16,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4117883643,
+      "throughput": 3.8854910403304954
+    },
+    {
+      "key": [
+        4,
+        16,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4206708766,
+      "throughput": 7.606896930596788
+    },
+    {
+      "key": [
+        4,
+        32,
+        0,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4220257904,
+      "throughput": 7.582474988002534
+    },
+    {
+      "key": [
+        4,
+        32,
+        0,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 16,
+      "aborts": 16,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 4057934315,
+      "throughput": 3.9428928016051437
+    },
+    {
+      "key": [
+        4,
+        32,
+        0,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4118427706,
+      "throughput": 7.7699554986433945
+    },
+    {
+      "key": [
+        4,
+        32,
+        50,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4126481679,
+      "throughput": 7.7547902763874115
+    },
+    {
+      "key": [
+        4,
+        32,
+        50,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 10,
+      "aborts": 22,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3849678146,
+      "throughput": 2.597619754365824
+    },
+    {
+      "key": [
+        4,
+        32,
+        50,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4157776067,
+      "throughput": 7.696422194062333
+    },
+    {
+      "key": [
+        4,
+        32,
+        100,
+        "B1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4111377134,
+      "throughput": 7.783280141188818
+    },
+    {
+      "key": [
+        4,
+        32,
+        100,
+        "B2"
+      ],
+      "status": "HOLD",
+      "gaps": [
+        "unverified measured row",
+        "transaction error",
+        "noncompletion"
+      ],
+      "failures": [],
+      "completed": 11,
+      "aborts": 21,
+      "errors": [
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001",
+        "40001"
+      ],
+      "elapsed_ns": 3950486565,
+      "throughput": 2.7844671331011095
+    },
+    {
+      "key": [
+        4,
+        32,
+        100,
+        "C1"
+      ],
+      "status": "CONSISTENT_UNQUALIFIED",
+      "gaps": [],
+      "failures": [],
+      "completed": 32,
+      "aborts": 0,
+      "errors": [],
+      "elapsed_ns": 4166974446,
+      "throughput": 7.679432743034393
+    }
+  ],
+  "per_mode_status_counts": {
+    "B1": {
+      "CONSISTENT_UNQUALIFIED": 60
+    },
+    "C1": {
+      "CONSISTENT_UNQUALIFIED": 60
+    },
+    "B2": {
+      "CONSISTENT_UNQUALIFIED": 15,
+      "HOLD": 45
+    }
+  },
+  "pairs": [
+    {
+      "rep": 0,
+      "clients": 1,
+      "pct": 0,
+      "throughput_ratio": 0.9925607203383822,
+      "service_p95_ratio": 0.9770073362434712,
+      "service_p99_ratio": 1.5840890038843378,
+      "batch_p95_ratio": 1.0192765579514826,
+      "batch_p99_ratio": 1.007480678423349
+    },
+    {
+      "rep": 0,
+      "clients": 1,
+      "pct": 50,
+      "throughput_ratio": 0.9965791662277688,
+      "service_p95_ratio": 0.9934451658940633,
+      "service_p99_ratio": 0.9968726573122305,
+      "batch_p95_ratio": 1.0005282846727448,
+      "batch_p99_ratio": 1.0034294340928436
+    },
+    {
+      "rep": 0,
+      "clients": 1,
+      "pct": 100,
+      "throughput_ratio": 0.9458049814330001,
+      "service_p95_ratio": 1.0624984633823495,
+      "service_p99_ratio": 0.8736949282610722,
+      "batch_p95_ratio": 1.0650930712218218,
+      "batch_p99_ratio": 1.0573015841434774
+    },
+    {
+      "rep": 0,
+      "clients": 8,
+      "pct": 0,
+      "throughput_ratio": 1.0432498655899138,
+      "service_p95_ratio": 1.0958958616267895,
+      "service_p99_ratio": 1.0441483170198238,
+      "batch_p95_ratio": 0.95806519454745,
+      "batch_p99_ratio": 0.957278967517307
+    },
+    {
+      "rep": 0,
+      "clients": 8,
+      "pct": 50,
+      "throughput_ratio": 1.0381295842053961,
+      "service_p95_ratio": 0.9645407575331637,
+      "service_p99_ratio": 0.9759324369330789,
+      "batch_p95_ratio": 0.96331461154807,
+      "batch_p99_ratio": 0.9632793717523209
+    },
+    {
+      "rep": 0,
+      "clients": 8,
+      "pct": 100,
+      "throughput_ratio": 0.9762729296409034,
+      "service_p95_ratio": 1.1138359254727408,
+      "service_p99_ratio": 1.0824703404451894,
+      "batch_p95_ratio": 1.0243696081783955,
+      "batch_p99_ratio": 1.0243166167445055
+    },
+    {
+      "rep": 0,
+      "clients": 16,
+      "pct": 0,
+      "throughput_ratio": 1.0426736671064212,
+      "service_p95_ratio": 0.9286608707211638,
+      "service_p99_ratio": 0.9280341804714856,
+      "batch_p95_ratio": 0.9632900915110459,
+      "batch_p99_ratio": 0.9591118803575275
+    },
+    {
+      "rep": 0,
+      "clients": 16,
+      "pct": 50,
+      "throughput_ratio": 0.973840892957463,
+      "service_p95_ratio": 1.0174638594298995,
+      "service_p99_ratio": 0.9584657037424902,
+      "batch_p95_ratio": 1.0283841968635563,
+      "batch_p99_ratio": 1.0268098354856747
+    },
+    {
+      "rep": 0,
+      "clients": 16,
+      "pct": 100,
+      "throughput_ratio": 1.1064497244791207,
+      "service_p95_ratio": 0.8923694376974255,
+      "service_p99_ratio": 0.8829686719000145,
+      "batch_p95_ratio": 0.9017060525613614,
+      "batch_p99_ratio": 0.9034586910018773
+    },
+    {
+      "rep": 0,
+      "clients": 32,
+      "pct": 0,
+      "throughput_ratio": 1.0263492207552911,
+      "service_p95_ratio": 1.0005597515798181,
+      "service_p99_ratio": 0.9943560961125271,
+      "batch_p95_ratio": 0.9775515911103434,
+      "batch_p99_ratio": 0.9745497523949589
+    },
+    {
+      "rep": 0,
+      "clients": 32,
+      "pct": 50,
+      "throughput_ratio": 0.9848090182161869,
+      "service_p95_ratio": 1.0177650015276973,
+      "service_p99_ratio": 1.011430744995593,
+      "batch_p95_ratio": 1.0128721905478841,
+      "batch_p99_ratio": 1.0148226014983812
+    },
+    {
+      "rep": 0,
+      "clients": 32,
+      "pct": 100,
+      "throughput_ratio": 1.0205762630471023,
+      "service_p95_ratio": 0.980608586440523,
+      "service_p99_ratio": 0.9870482857370279,
+      "batch_p95_ratio": 0.978969815297515,
+      "batch_p99_ratio": 0.9795490517432797
+    },
+    {
+      "rep": 1,
+      "clients": 1,
+      "pct": 0,
+      "throughput_ratio": 1.0406889005655018,
+      "service_p95_ratio": 1.0272677646807433,
+      "service_p99_ratio": 0.5588445130977294,
+      "batch_p95_ratio": 0.9566696578329034,
+      "batch_p99_ratio": 0.9609194912938693
+    },
+    {
+      "rep": 1,
+      "clients": 1,
+      "pct": 50,
+      "throughput_ratio": 0.9634287433604507,
+      "service_p95_ratio": 1.072614659565447,
+      "service_p99_ratio": 1.663559232688127,
+      "batch_p95_ratio": 1.0036157246587578,
+      "batch_p99_ratio": 1.037960753145922
+    },
+    {
+      "rep": 1,
+      "clients": 1,
+      "pct": 100,
+      "throughput_ratio": 0.9389328309536433,
+      "service_p95_ratio": 1.2641634644573438,
+      "service_p99_ratio": 1.3135053852028964,
+      "batch_p95_ratio": 1.0512405736033577,
+      "batch_p99_ratio": 1.065036994413331
+    },
+    {
+      "rep": 1,
+      "clients": 8,
+      "pct": 0,
+      "throughput_ratio": 0.9553066985657602,
+      "service_p95_ratio": 0.9883702856243816,
+      "service_p99_ratio": 0.9624504430195392,
+      "batch_p95_ratio": 1.0535153963427588,
+      "batch_p99_ratio": 1.046781556733182
+    },
+    {
+      "rep": 1,
+      "clients": 8,
+      "pct": 50,
+      "throughput_ratio": 1.015117345895148,
+      "service_p95_ratio": 0.9963515253192444,
+      "service_p99_ratio": 0.9974755222648349,
+      "batch_p95_ratio": 0.9982869605216996,
+      "batch_p99_ratio": 0.9851702715867008
+    },
+    {
+      "rep": 1,
+      "clients": 8,
+      "pct": 100,
+      "throughput_ratio": 0.9863957026822684,
+      "service_p95_ratio": 1.0185489219735193,
+      "service_p99_ratio": 1.0111150524097479,
+      "batch_p95_ratio": 1.0169637938822376,
+      "batch_p99_ratio": 1.0137894343561467
+    },
+    {
+      "rep": 1,
+      "clients": 16,
+      "pct": 0,
+      "throughput_ratio": 1.0056729174766228,
+      "service_p95_ratio": 0.9309727265592194,
+      "service_p99_ratio": 0.9290907869718039,
+      "batch_p95_ratio": 0.9928906766255158,
+      "batch_p99_ratio": 0.9942015318507315
+    },
+    {
+      "rep": 1,
+      "clients": 16,
+      "pct": 50,
+      "throughput_ratio": 1.0326683830438999,
+      "service_p95_ratio": 1.0403943503748907,
+      "service_p99_ratio": 1.0319525002448688,
+      "batch_p95_ratio": 0.9638923358812486,
+      "batch_p99_ratio": 0.9685114437688318
+    },
+    {
+      "rep": 1,
+      "clients": 16,
+      "pct": 100,
+      "throughput_ratio": 0.98895747117126,
+      "service_p95_ratio": 1.0261552229207502,
+      "service_p99_ratio": 1.1225146269767323,
+      "batch_p95_ratio": 1.0229269606790967,
+      "batch_p99_ratio": 1.0116890593246075
+    },
+    {
+      "rep": 1,
+      "clients": 32,
+      "pct": 0,
+      "throughput_ratio": 0.9221340362158827,
+      "service_p95_ratio": 1.0830030522943823,
+      "service_p99_ratio": 1.0922374588077353,
+      "batch_p95_ratio": 1.0752545684229127,
+      "batch_p99_ratio": 1.0850190038234548
+    },
+    {
+      "rep": 1,
+      "clients": 32,
+      "pct": 50,
+      "throughput_ratio": 0.9608296301236564,
+      "service_p95_ratio": 1.0242916440173049,
+      "service_p99_ratio": 1.032543287539029,
+      "batch_p95_ratio": 1.0314539997297139,
+      "batch_p99_ratio": 1.0407959017938544
+    },
+    {
+      "rep": 1,
+      "clients": 32,
+      "pct": 100,
+      "throughput_ratio": 0.9011257241275695,
+      "service_p95_ratio": 1.114528488285536,
+      "service_p99_ratio": 1.123047163739816,
+      "batch_p95_ratio": 1.1112603959528606,
+      "batch_p99_ratio": 1.1093568777489276
+    },
+    {
+      "rep": 2,
+      "clients": 1,
+      "pct": 0,
+      "throughput_ratio": 0.9894590638486005,
+      "service_p95_ratio": 0.9749438048900744,
+      "service_p99_ratio": 1.0035107719922496,
+      "batch_p95_ratio": 1.0082352080831947,
+      "batch_p99_ratio": 1.0106536754914797
+    },
+    {
+      "rep": 2,
+      "clients": 1,
+      "pct": 50,
+      "throughput_ratio": 0.992233991312899,
+      "service_p95_ratio": 0.9781701699700749,
+      "service_p99_ratio": 0.98312011480019,
+      "batch_p95_ratio": 1.006873256454491,
+      "batch_p99_ratio": 1.0078382747547285
+    },
+    {
+      "rep": 2,
+      "clients": 1,
+      "pct": 100,
+      "throughput_ratio": 0.9605604824773141,
+      "service_p95_ratio": 1.0472859797725884,
+      "service_p99_ratio": 1.0676070848777692,
+      "batch_p95_ratio": 1.028125217502695,
+      "batch_p99_ratio": 1.041099080434174
+    },
+    {
+      "rep": 2,
+      "clients": 8,
+      "pct": 0,
+      "throughput_ratio": 0.9992447007231967,
+      "service_p95_ratio": 0.9468603629229533,
+      "service_p99_ratio": 0.9599216330269384,
+      "batch_p95_ratio": 0.9968831006335336,
+      "batch_p99_ratio": 1.0007572980926338
+    },
+    {
+      "rep": 2,
+      "clients": 8,
+      "pct": 50,
+      "throughput_ratio": 1.02619635583769,
+      "service_p95_ratio": 1.0555649218072198,
+      "service_p99_ratio": 1.0543275773464136,
+      "batch_p95_ratio": 0.9706098099656159,
+      "batch_p99_ratio": 0.9743011196424244
+    },
+    {
+      "rep": 2,
+      "clients": 8,
+      "pct": 100,
+      "throughput_ratio": 1.01447076869571,
+      "service_p95_ratio": 0.9589024994431236,
+      "service_p99_ratio": 0.9987856878989394,
+      "batch_p95_ratio": 0.9872872648951121,
+      "batch_p99_ratio": 0.9857081619082873
+    },
+    {
+      "rep": 2,
+      "clients": 16,
+      "pct": 0,
+      "throughput_ratio": 1.0469072735027944,
+      "service_p95_ratio": 0.8840012138331254,
+      "service_p99_ratio": 0.8466630307097025,
+      "batch_p95_ratio": 0.9667698604478066,
+      "batch_p99_ratio": 0.9553135410543047
+    },
+    {
+      "rep": 2,
+      "clients": 16,
+      "pct": 50,
+      "throughput_ratio": 1.0179226217683597,
+      "service_p95_ratio": 1.0842872896718772,
+      "service_p99_ratio": 1.0813313839495735,
+      "batch_p95_ratio": 0.9825625433744082,
+      "batch_p99_ratio": 0.982382271093059
+    },
+    {
+      "rep": 2,
+      "clients": 16,
+      "pct": 100,
+      "throughput_ratio": 1.0209442713617316,
+      "service_p95_ratio": 1.0545682955151896,
+      "service_p99_ratio": 1.045748630596139,
+      "batch_p95_ratio": 0.9791022123397544,
+      "batch_p99_ratio": 0.9794942999855578
+    },
+    {
+      "rep": 2,
+      "clients": 32,
+      "pct": 0,
+      "throughput_ratio": 0.9737937850377258,
+      "service_p95_ratio": 1.0286786833083659,
+      "service_p99_ratio": 1.0258157685889402,
+      "batch_p95_ratio": 1.0245987598691402,
+      "batch_p99_ratio": 1.0268685940812123
+    },
+    {
+      "rep": 2,
+      "clients": 32,
+      "pct": 50,
+      "throughput_ratio": 1.0137778621544147,
+      "service_p95_ratio": 0.9902817387552236,
+      "service_p99_ratio": 0.9800864081011875,
+      "batch_p95_ratio": 0.986068133462311,
+      "batch_p99_ratio": 0.986593773515501
+    },
+    {
+      "rep": 2,
+      "clients": 32,
+      "pct": 100,
+      "throughput_ratio": 0.9997170482158103,
+      "service_p95_ratio": 1.0287528038787246,
+      "service_p99_ratio": 1.0306379368856704,
+      "batch_p95_ratio": 1.0026953850363773,
+      "batch_p99_ratio": 1.0003090231320175
+    },
+    {
+      "rep": 3,
+      "clients": 1,
+      "pct": 0,
+      "throughput_ratio": 1.0025263138251153,
+      "service_p95_ratio": 1.0223864082976284,
+      "service_p99_ratio": 1.0598653561315543,
+      "batch_p95_ratio": 1.0000883765644966,
+      "batch_p99_ratio": 0.9974863447572845
+    },
+    {
+      "rep": 3,
+      "clients": 1,
+      "pct": 50,
+      "throughput_ratio": 1.0049341837894192,
+      "service_p95_ratio": 0.9777686731761408,
+      "service_p99_ratio": 0.8644281537203916,
+      "batch_p95_ratio": 0.9945190360783561,
+      "batch_p99_ratio": 0.995090570872063
+    },
+    {
+      "rep": 3,
+      "clients": 1,
+      "pct": 100,
+      "throughput_ratio": 1.008681810660899,
+      "service_p95_ratio": 0.9913008063595916,
+      "service_p99_ratio": 1.010698601947978,
+      "batch_p95_ratio": 0.9859224109671152,
+      "batch_p99_ratio": 0.9913897853739435
+    },
+    {
+      "rep": 3,
+      "clients": 8,
+      "pct": 0,
+      "throughput_ratio": 1.01484589663485,
+      "service_p95_ratio": 0.9656007483191776,
+      "service_p99_ratio": 0.9705163601573605,
+      "batch_p95_ratio": 0.9885775228980138,
+      "batch_p99_ratio": 0.9853914930282135
+    },
+    {
+      "rep": 3,
+      "clients": 8,
+      "pct": 50,
+      "throughput_ratio": 1.038599227470334,
+      "service_p95_ratio": 0.9965901807727285,
+      "service_p99_ratio": 0.9612153649881902,
+      "batch_p95_ratio": 0.963158555304373,
+      "batch_p99_ratio": 0.962757805279419
+    },
+    {
+      "rep": 3,
+      "clients": 8,
+      "pct": 100,
+      "throughput_ratio": 1.0344265742188405,
+      "service_p95_ratio": 0.9369347792908661,
+      "service_p99_ratio": 0.9680456328200181,
+      "batch_p95_ratio": 0.9648571279592738,
+      "batch_p99_ratio": 0.966552688820239
+    },
+    {
+      "rep": 3,
+      "clients": 16,
+      "pct": 0,
+      "throughput_ratio": 1.0034051238826045,
+      "service_p95_ratio": 0.946390334742472,
+      "service_p99_ratio": 0.9584482619360251,
+      "batch_p95_ratio": 0.9909990184509806,
+      "batch_p99_ratio": 0.9965918905058088
+    },
+    {
+      "rep": 3,
+      "clients": 16,
+      "pct": 50,
+      "throughput_ratio": 1.0249596799980207,
+      "service_p95_ratio": 0.9381475309734375,
+      "service_p99_ratio": 0.980486254863986,
+      "batch_p95_ratio": 0.9804518001120254,
+      "batch_p99_ratio": 0.9756702402225488
+    },
+    {
+      "rep": 3,
+      "clients": 16,
+      "pct": 100,
+      "throughput_ratio": 0.9857084350423271,
+      "service_p95_ratio": 1.0011980399609104,
+      "service_p99_ratio": 1.035447018407911,
+      "batch_p95_ratio": 1.012098561674738,
+      "batch_p99_ratio": 1.0142785093962623
+    },
+    {
+      "rep": 3,
+      "clients": 32,
+      "pct": 0,
+      "throughput_ratio": 1.0184224812369342,
+      "service_p95_ratio": 0.9681854949063231,
+      "service_p99_ratio": 0.9762561721621068,
+      "batch_p95_ratio": 0.9832040364550783,
+      "batch_p99_ratio": 0.9824361407908232
+    },
+    {
+      "rep": 3,
+      "clients": 32,
+      "pct": 50,
+      "throughput_ratio": 0.9966439117510955,
+      "service_p95_ratio": 1.0196862200963281,
+      "service_p99_ratio": 1.010053095373004,
+      "batch_p95_ratio": 1.0086868929712471,
+      "batch_p99_ratio": 1.0039272047831613
+    },
+    {
+      "rep": 3,
+      "clients": 32,
+      "pct": 100,
+      "throughput_ratio": 1.0184335849725832,
+      "service_p95_ratio": 0.9750540529317715,
+      "service_p99_ratio": 0.9761332891998801,
+      "batch_p95_ratio": 0.9845396580211985,
+      "batch_p99_ratio": 0.9819869003564446
+    },
+    {
+      "rep": 4,
+      "clients": 1,
+      "pct": 0,
+      "throughput_ratio": 1.0147122745505663,
+      "service_p95_ratio": 0.7671475156808574,
+      "service_p99_ratio": 0.8330187637170446,
+      "batch_p95_ratio": 0.9770819920699642,
+      "batch_p99_ratio": 0.985490277550743
+    },
+    {
+      "rep": 4,
+      "clients": 1,
+      "pct": 50,
+      "throughput_ratio": 1.0668160392199422,
+      "service_p95_ratio": 0.6296680039993539,
+      "service_p99_ratio": 0.6862094682696857,
+      "batch_p95_ratio": 0.9373650121577969,
+      "batch_p99_ratio": 0.9373746530240267
+    },
+    {
+      "rep": 4,
+      "clients": 1,
+      "pct": 100,
+      "throughput_ratio": 1.0364384143963639,
+      "service_p95_ratio": 0.9079586728143876,
+      "service_p99_ratio": 0.8428538084616214,
+      "batch_p95_ratio": 0.971462596325017,
+      "batch_p99_ratio": 0.964880577070615
+    },
+    {
+      "rep": 4,
+      "clients": 8,
+      "pct": 0,
+      "throughput_ratio": 1.0016189783398217,
+      "service_p95_ratio": 0.9846277095615906,
+      "service_p99_ratio": 0.9641141834925658,
+      "batch_p95_ratio": 1.0093465466859217,
+      "batch_p99_ratio": 0.9983774959532483
+    },
+    {
+      "rep": 4,
+      "clients": 8,
+      "pct": 50,
+      "throughput_ratio": 0.9288003225253918,
+      "service_p95_ratio": 1.0699113879551743,
+      "service_p99_ratio": 1.0487525874832915,
+      "batch_p95_ratio": 1.0877311626754664,
+      "batch_p99_ratio": 1.0766560969047623
+    },
+    {
+      "rep": 4,
+      "clients": 8,
+      "pct": 100,
+      "throughput_ratio": 0.9226457722762142,
+      "service_p95_ratio": 1.0835344226237005,
+      "service_p99_ratio": 1.1103416023850903,
+      "batch_p95_ratio": 1.0669998401185727,
+      "batch_p99_ratio": 1.0838310341379938
+    },
+    {
+      "rep": 4,
+      "clients": 16,
+      "pct": 0,
+      "throughput_ratio": 0.9919904312266372,
+      "service_p95_ratio": 0.9542335908646515,
+      "service_p99_ratio": 0.9908953670657704,
+      "batch_p95_ratio": 1.007011167678706,
+      "batch_p99_ratio": 1.0083978192581458
+    },
+    {
+      "rep": 4,
+      "clients": 16,
+      "pct": 50,
+      "throughput_ratio": 0.999923101278299,
+      "service_p95_ratio": 1.0251221942599642,
+      "service_p99_ratio": 1.0346008818485675,
+      "batch_p95_ratio": 1.006996335840558,
+      "batch_p99_ratio": 1.0002371777691685
+    },
+    {
+      "rep": 4,
+      "clients": 16,
+      "pct": 100,
+      "throughput_ratio": 1.0124247667018078,
+      "service_p95_ratio": 1.0703627151012258,
+      "service_p99_ratio": 1.0909340315267375,
+      "batch_p95_ratio": 0.9866576957498677,
+      "batch_p99_ratio": 0.9874015253876287
+    },
+    {
+      "rep": 4,
+      "clients": 32,
+      "pct": 0,
+      "throughput_ratio": 1.024725503339939,
+      "service_p95_ratio": 0.978360519125276,
+      "service_p99_ratio": 0.9741616187822777,
+      "batch_p95_ratio": 0.9712254439271718,
+      "batch_p99_ratio": 0.9762109855302654
+    },
+    {
+      "rep": 4,
+      "clients": 32,
+      "pct": 50,
+      "throughput_ratio": 0.9924732868014751,
+      "service_p95_ratio": 1.002229022053829,
+      "service_p99_ratio": 1.004029898504838,
+      "batch_p95_ratio": 1.015248806799497,
+      "batch_p99_ratio": 1.0080959151579547
+    },
+    {
+      "rep": 4,
+      "clients": 32,
+      "pct": 100,
+      "throughput_ratio": 0.9866576306813283,
+      "service_p95_ratio": 1.0082336377726957,
+      "service_p99_ratio": 1.0141745220022924,
+      "batch_p95_ratio": 1.0117636747594312,
+      "batch_p99_ratio": 1.0136198883690728
+    }
+  ],
+  "groups": [
+    {
+      "clients": 1,
+      "pct": 0,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0025263138251153,
+        "min": 0.9894590638486005,
+        "max": 1.0406889005655018
+      },
+      "service_p95_ratio": {
+        "median": 0.9770073362434712,
+        "min": 0.7671475156808574,
+        "max": 1.0272677646807433
+      },
+      "service_p99_ratio": {
+        "median": 1.0035107719922496,
+        "min": 0.5588445130977294,
+        "max": 1.5840890038843378
+      },
+      "batch_p95_ratio": {
+        "median": 1.0000883765644966,
+        "min": 0.9566696578329034,
+        "max": 1.0192765579514826
+      },
+      "batch_p99_ratio": {
+        "median": 0.9974863447572845,
+        "min": 0.9609194912938693,
+        "max": 1.0106536754914797
+      }
+    },
+    {
+      "clients": 1,
+      "pct": 50,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 0.9965791662277688,
+        "min": 0.9634287433604507,
+        "max": 1.0668160392199422
+      },
+      "service_p95_ratio": {
+        "median": 0.9781701699700749,
+        "min": 0.6296680039993539,
+        "max": 1.072614659565447
+      },
+      "service_p99_ratio": {
+        "median": 0.98312011480019,
+        "min": 0.6862094682696857,
+        "max": 1.663559232688127
+      },
+      "batch_p95_ratio": {
+        "median": 1.0005282846727448,
+        "min": 0.9373650121577969,
+        "max": 1.006873256454491
+      },
+      "batch_p99_ratio": {
+        "median": 1.0034294340928436,
+        "min": 0.9373746530240267,
+        "max": 1.037960753145922
+      }
+    },
+    {
+      "clients": 1,
+      "pct": 100,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 0.9605604824773141,
+        "min": 0.9389328309536433,
+        "max": 1.0364384143963639
+      },
+      "service_p95_ratio": {
+        "median": 1.0472859797725884,
+        "min": 0.9079586728143876,
+        "max": 1.2641634644573438
+      },
+      "service_p99_ratio": {
+        "median": 1.010698601947978,
+        "min": 0.8428538084616214,
+        "max": 1.3135053852028964
+      },
+      "batch_p95_ratio": {
+        "median": 1.028125217502695,
+        "min": 0.971462596325017,
+        "max": 1.0650930712218218
+      },
+      "batch_p99_ratio": {
+        "median": 1.041099080434174,
+        "min": 0.964880577070615,
+        "max": 1.065036994413331
+      }
+    },
+    {
+      "clients": 8,
+      "pct": 0,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0016189783398217,
+        "min": 0.9553066985657602,
+        "max": 1.0432498655899138
+      },
+      "service_p95_ratio": {
+        "median": 0.9846277095615906,
+        "min": 0.9468603629229533,
+        "max": 1.0958958616267895
+      },
+      "service_p99_ratio": {
+        "median": 0.9641141834925658,
+        "min": 0.9599216330269384,
+        "max": 1.0441483170198238
+      },
+      "batch_p95_ratio": {
+        "median": 0.9968831006335336,
+        "min": 0.95806519454745,
+        "max": 1.0535153963427588
+      },
+      "batch_p99_ratio": {
+        "median": 0.9983774959532483,
+        "min": 0.957278967517307,
+        "max": 1.046781556733182
+      }
+    },
+    {
+      "clients": 8,
+      "pct": 50,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.02619635583769,
+        "min": 0.9288003225253918,
+        "max": 1.038599227470334
+      },
+      "service_p95_ratio": {
+        "median": 0.9965901807727285,
+        "min": 0.9645407575331637,
+        "max": 1.0699113879551743
+      },
+      "service_p99_ratio": {
+        "median": 0.9974755222648349,
+        "min": 0.9612153649881902,
+        "max": 1.0543275773464136
+      },
+      "batch_p95_ratio": {
+        "median": 0.9706098099656159,
+        "min": 0.963158555304373,
+        "max": 1.0877311626754664
+      },
+      "batch_p99_ratio": {
+        "median": 0.9743011196424244,
+        "min": 0.962757805279419,
+        "max": 1.0766560969047623
+      }
+    },
+    {
+      "clients": 8,
+      "pct": 100,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 0.9863957026822684,
+        "min": 0.9226457722762142,
+        "max": 1.0344265742188405
+      },
+      "service_p95_ratio": {
+        "median": 1.0185489219735193,
+        "min": 0.9369347792908661,
+        "max": 1.1138359254727408
+      },
+      "service_p99_ratio": {
+        "median": 1.0111150524097479,
+        "min": 0.9680456328200181,
+        "max": 1.1103416023850903
+      },
+      "batch_p95_ratio": {
+        "median": 1.0169637938822376,
+        "min": 0.9648571279592738,
+        "max": 1.0669998401185727
+      },
+      "batch_p99_ratio": {
+        "median": 1.0137894343561467,
+        "min": 0.966552688820239,
+        "max": 1.0838310341379938
+      }
+    },
+    {
+      "clients": 16,
+      "pct": 0,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0056729174766228,
+        "min": 0.9919904312266372,
+        "max": 1.0469072735027944
+      },
+      "service_p95_ratio": {
+        "median": 0.9309727265592194,
+        "min": 0.8840012138331254,
+        "max": 0.9542335908646515
+      },
+      "service_p99_ratio": {
+        "median": 0.9290907869718039,
+        "min": 0.8466630307097025,
+        "max": 0.9908953670657704
+      },
+      "batch_p95_ratio": {
+        "median": 0.9909990184509806,
+        "min": 0.9632900915110459,
+        "max": 1.007011167678706
+      },
+      "batch_p99_ratio": {
+        "median": 0.9942015318507315,
+        "min": 0.9553135410543047,
+        "max": 1.0083978192581458
+      }
+    },
+    {
+      "clients": 16,
+      "pct": 50,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0179226217683597,
+        "min": 0.973840892957463,
+        "max": 1.0326683830438999
+      },
+      "service_p95_ratio": {
+        "median": 1.0251221942599642,
+        "min": 0.9381475309734375,
+        "max": 1.0842872896718772
+      },
+      "service_p99_ratio": {
+        "median": 1.0319525002448688,
+        "min": 0.9584657037424902,
+        "max": 1.0813313839495735
+      },
+      "batch_p95_ratio": {
+        "median": 0.9825625433744082,
+        "min": 0.9638923358812486,
+        "max": 1.0283841968635563
+      },
+      "batch_p99_ratio": {
+        "median": 0.982382271093059,
+        "min": 0.9685114437688318,
+        "max": 1.0268098354856747
+      }
+    },
+    {
+      "clients": 16,
+      "pct": 100,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0124247667018078,
+        "min": 0.9857084350423271,
+        "max": 1.1064497244791207
+      },
+      "service_p95_ratio": {
+        "median": 1.0261552229207502,
+        "min": 0.8923694376974255,
+        "max": 1.0703627151012258
+      },
+      "service_p99_ratio": {
+        "median": 1.045748630596139,
+        "min": 0.8829686719000145,
+        "max": 1.1225146269767323
+      },
+      "batch_p95_ratio": {
+        "median": 0.9866576957498677,
+        "min": 0.9017060525613614,
+        "max": 1.0229269606790967
+      },
+      "batch_p99_ratio": {
+        "median": 0.9874015253876287,
+        "min": 0.9034586910018773,
+        "max": 1.0142785093962623
+      }
+    },
+    {
+      "clients": 32,
+      "pct": 0,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 1.0184224812369342,
+        "min": 0.9221340362158827,
+        "max": 1.0263492207552911
+      },
+      "service_p95_ratio": {
+        "median": 1.0005597515798181,
+        "min": 0.9681854949063231,
+        "max": 1.0830030522943823
+      },
+      "service_p99_ratio": {
+        "median": 0.9943560961125271,
+        "min": 0.9741616187822777,
+        "max": 1.0922374588077353
+      },
+      "batch_p95_ratio": {
+        "median": 0.9832040364550783,
+        "min": 0.9712254439271718,
+        "max": 1.0752545684229127
+      },
+      "batch_p99_ratio": {
+        "median": 0.9824361407908232,
+        "min": 0.9745497523949589,
+        "max": 1.0850190038234548
+      }
+    },
+    {
+      "clients": 32,
+      "pct": 50,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 0.9924732868014751,
+        "min": 0.9608296301236564,
+        "max": 1.0137778621544147
+      },
+      "service_p95_ratio": {
+        "median": 1.0177650015276973,
+        "min": 0.9902817387552236,
+        "max": 1.0242916440173049
+      },
+      "service_p99_ratio": {
+        "median": 1.010053095373004,
+        "min": 0.9800864081011875,
+        "max": 1.032543287539029
+      },
+      "batch_p95_ratio": {
+        "median": 1.0128721905478841,
+        "min": 0.986068133462311,
+        "max": 1.0314539997297139
+      },
+      "batch_p99_ratio": {
+        "median": 1.0080959151579547,
+        "min": 0.986593773515501,
+        "max": 1.0407959017938544
+      }
+    },
+    {
+      "clients": 32,
+      "pct": 100,
+      "eligible_pairs": 5,
+      "expected_pairs": 5,
+      "status": "REVIEW_REQUIRED",
+      "throughput_ratio": {
+        "median": 0.9997170482158103,
+        "min": 0.9011257241275695,
+        "max": 1.0205762630471023
+      },
+      "service_p95_ratio": {
+        "median": 1.0082336377726957,
+        "min": 0.9750540529317715,
+        "max": 1.114528488285536
+      },
+      "service_p99_ratio": {
+        "median": 1.0141745220022924,
+        "min": 0.9761332891998801,
+        "max": 1.123047163739816
+      },
+      "batch_p95_ratio": {
+        "median": 1.0026953850363773,
+        "min": 0.978969815297515,
+        "max": 1.1112603959528606
+      },
+      "batch_p99_ratio": {
+        "median": 1.0003090231320175,
+        "min": 0.9795490517432797,
+        "max": 1.1093568777489276
+      }
+    }
+  ],
+  "proposed_primary_cells": [
+    {
+      "field": "throughput_ratio",
+      "clients": 32,
+      "pct": 0,
+      "proposed_limit": 1.2,
+      "comparison": ">=",
+      "median": 1.0184224812369342,
+      "eligible_pairs": 5,
+      "descriptive_matches_limit": false,
+      "status": "PROPOSED_NOT_ADOPTED"
+    },
+    {
+      "field": "service_p95_ratio",
+      "clients": 32,
+      "pct": 100,
+      "proposed_limit": 1.1,
+      "comparison": "<=",
+      "median": 1.0082336377726957,
+      "eligible_pairs": 5,
+      "descriptive_matches_limit": true,
+      "status": "PROPOSED_NOT_ADOPTED"
+    }
+  ],
+  "sensor_qualification": "UNCALIBRATED",
+  "approval": "NOT_FROZEN",
+  "qualification": "Five repetitions; range is not a confidence interval. P99 of 32 is maximum. No threshold or scientific acceptance verdict.",
+  "input_read_errors": [
+    {
+      "path": "rep_0/row-09.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-13.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-17.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-19.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-23.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-24.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-27.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-31.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_0/row-35.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-11.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-12.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-16.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-18.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-22.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-26.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-29.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-30.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_1/row-34.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-10.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-14.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-15.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-20.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-21.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-25.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-28.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-32.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_2/row-33.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-09.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-13.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-17.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-19.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-23.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-24.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-27.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-31.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_3/row-35.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-11.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-12.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-16.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-18.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-22.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-26.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-29.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-30.json",
+      "reason": "raw outcome mismatch or incomplete"
+    },
+    {
+      "path": "rep_4/row-34.json",
+      "reason": "raw outcome mismatch or incomplete"
+    }
+  ],
+  "job_reviews": {
+    "/workspace/scratch/b8d37f0dd72e/cf_rev2_run/rep_0": {
+      "status": "HOLD",
+      "partial_findings": [],
+      "gaps": [
+        {
+          "source": "row-09.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-13.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-17.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-19.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-23.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-24.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-27.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-31.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-35.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-09.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-13.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-17.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-19.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-23.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-24.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-27.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-31.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-35.jsonl",
+          "error": "noncompletion"
+        }
+      ],
+      "complete_inventory": true,
+      "control_evidence": true,
+      "cleanup_evidence": true,
+      "calibration_review": null,
+      "activation_receipt": {
+        "actor": "shlomigerbi1311-source",
+        "actor_id": "297635931",
+        "approved_commit": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "approved_manifest": "b71049b6a988cee9645deba64fb62d677cc56fa1e6973ae00648dbac57071d8d",
+        "approved_workflow": "5079a8a0d85771dcd5603940ebc35e34d31ef8068c4bb58d4f1d0982b6885535",
+        "calibration_receipt_sha256": "7bbba0bbadc966e1007ff32f825e1f6a541991a8e1978a8c5a0641e250ea6759",
+        "calibration_run_id": "50262160437",
+        "confirmation": "MATRIX_TIMEFIX_ONCE_180_AFTER_REVIEW",
+        "job_id": "rep_0",
+        "phase": "matrix",
+        "qualification": "trusted owner dispatch; external review and zero-cost evidence must be independently verified",
+        "ref": "refs/heads/main",
+        "rep": 0,
+        "repository": "shlomigerbi1311-source/CapiFence-PG-LAB",
+        "repository_id": "1501223380",
+        "review_receipt_sha256": "529cd9b4c2bc322a44bd76ba8318e02c8eea7a699008c7640080a4be08a5bac2",
+        "run_attempt": 1,
+        "run_id": "50287915452",
+        "run_number": 1,
+        "workflow_path": ".github/workflows/cfpg-r8-matrix-timefix-once.yml",
+        "zero_cost_receipt_sha256": "f682fff526968e8b986cb0f250cdfeaa5c182ffac7a7ab10382e55d194aa1988"
+      },
+      "job": {
+        "CFPG_PHASE": "matrix",
+        "CFPG_REP": "0",
+        "GITHUB_RUN_ATTEMPT": "1",
+        "GITHUB_RUN_ID": "50287915452",
+        "GITHUB_SHA": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "started_monotonic": 16.785598758
+      }
+    },
+    "/workspace/scratch/b8d37f0dd72e/cf_rev2_run/rep_1": {
+      "status": "HOLD",
+      "partial_findings": [],
+      "gaps": [
+        {
+          "source": "row-11.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-12.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-16.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-18.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-22.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-26.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-29.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-30.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-34.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-11.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-12.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-16.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-18.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-22.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-26.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-29.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-30.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-34.jsonl",
+          "error": "noncompletion"
+        }
+      ],
+      "complete_inventory": true,
+      "control_evidence": true,
+      "cleanup_evidence": true,
+      "calibration_review": null,
+      "activation_receipt": {
+        "actor": "shlomigerbi1311-source",
+        "actor_id": "297635931",
+        "approved_commit": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "approved_manifest": "b71049b6a988cee9645deba64fb62d677cc56fa1e6973ae00648dbac57071d8d",
+        "approved_workflow": "5079a8a0d85771dcd5603940ebc35e34d31ef8068c4bb58d4f1d0982b6885535",
+        "calibration_receipt_sha256": "7bbba0bbadc966e1007ff32f825e1f6a541991a8e1978a8c5a0641e250ea6759",
+        "calibration_run_id": "50262160437",
+        "confirmation": "MATRIX_TIMEFIX_ONCE_180_AFTER_REVIEW",
+        "job_id": "rep_1",
+        "phase": "matrix",
+        "qualification": "trusted owner dispatch; external review and zero-cost evidence must be independently verified",
+        "ref": "refs/heads/main",
+        "rep": 1,
+        "repository": "shlomigerbi1311-source/CapiFence-PG-LAB",
+        "repository_id": "1501223380",
+        "review_receipt_sha256": "529cd9b4c2bc322a44bd76ba8318e02c8eea7a699008c7640080a4be08a5bac2",
+        "run_attempt": 1,
+        "run_id": "50287915452",
+        "run_number": 1,
+        "workflow_path": ".github/workflows/cfpg-r8-matrix-timefix-once.yml",
+        "zero_cost_receipt_sha256": "f682fff526968e8b986cb0f250cdfeaa5c182ffac7a7ab10382e55d194aa1988"
+      },
+      "job": {
+        "CFPG_PHASE": "matrix",
+        "CFPG_REP": "1",
+        "GITHUB_RUN_ATTEMPT": "1",
+        "GITHUB_RUN_ID": "50287915452",
+        "GITHUB_SHA": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "started_monotonic": 18.993716484
+      }
+    },
+    "/workspace/scratch/b8d37f0dd72e/cf_rev2_run/rep_2": {
+      "status": "HOLD",
+      "partial_findings": [],
+      "gaps": [
+        {
+          "source": "row-10.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-14.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-15.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-20.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-21.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-25.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-28.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-32.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-33.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-10.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-14.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-15.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-20.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-21.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-25.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-28.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-32.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-33.jsonl",
+          "error": "noncompletion"
+        }
+      ],
+      "complete_inventory": true,
+      "control_evidence": true,
+      "cleanup_evidence": true,
+      "calibration_review": null,
+      "activation_receipt": {
+        "actor": "shlomigerbi1311-source",
+        "actor_id": "297635931",
+        "approved_commit": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "approved_manifest": "b71049b6a988cee9645deba64fb62d677cc56fa1e6973ae00648dbac57071d8d",
+        "approved_workflow": "5079a8a0d85771dcd5603940ebc35e34d31ef8068c4bb58d4f1d0982b6885535",
+        "calibration_receipt_sha256": "7bbba0bbadc966e1007ff32f825e1f6a541991a8e1978a8c5a0641e250ea6759",
+        "calibration_run_id": "50262160437",
+        "confirmation": "MATRIX_TIMEFIX_ONCE_180_AFTER_REVIEW",
+        "job_id": "rep_2",
+        "phase": "matrix",
+        "qualification": "trusted owner dispatch; external review and zero-cost evidence must be independently verified",
+        "ref": "refs/heads/main",
+        "rep": 2,
+        "repository": "shlomigerbi1311-source/CapiFence-PG-LAB",
+        "repository_id": "1501223380",
+        "review_receipt_sha256": "529cd9b4c2bc322a44bd76ba8318e02c8eea7a699008c7640080a4be08a5bac2",
+        "run_attempt": 1,
+        "run_id": "50287915452",
+        "run_number": 1,
+        "workflow_path": ".github/workflows/cfpg-r8-matrix-timefix-once.yml",
+        "zero_cost_receipt_sha256": "f682fff526968e8b986cb0f250cdfeaa5c182ffac7a7ab10382e55d194aa1988"
+      },
+      "job": {
+        "CFPG_PHASE": "matrix",
+        "CFPG_REP": "2",
+        "GITHUB_RUN_ATTEMPT": "1",
+        "GITHUB_RUN_ID": "50287915452",
+        "GITHUB_SHA": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "started_monotonic": 37.301904884
+      }
+    },
+    "/workspace/scratch/b8d37f0dd72e/cf_rev2_run/rep_3": {
+      "status": "HOLD",
+      "partial_findings": [],
+      "gaps": [
+        {
+          "source": "row-09.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-13.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-17.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-19.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-23.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-24.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-27.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-31.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-35.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-09.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-13.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-17.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-19.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-23.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-24.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-27.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-31.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-35.jsonl",
+          "error": "noncompletion"
+        }
+      ],
+      "complete_inventory": true,
+      "control_evidence": true,
+      "cleanup_evidence": true,
+      "calibration_review": null,
+      "activation_receipt": {
+        "actor": "shlomigerbi1311-source",
+        "actor_id": "297635931",
+        "approved_commit": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "approved_manifest": "b71049b6a988cee9645deba64fb62d677cc56fa1e6973ae00648dbac57071d8d",
+        "approved_workflow": "5079a8a0d85771dcd5603940ebc35e34d31ef8068c4bb58d4f1d0982b6885535",
+        "calibration_receipt_sha256": "7bbba0bbadc966e1007ff32f825e1f6a541991a8e1978a8c5a0641e250ea6759",
+        "calibration_run_id": "50262160437",
+        "confirmation": "MATRIX_TIMEFIX_ONCE_180_AFTER_REVIEW",
+        "job_id": "rep_3",
+        "phase": "matrix",
+        "qualification": "trusted owner dispatch; external review and zero-cost evidence must be independently verified",
+        "ref": "refs/heads/main",
+        "rep": 3,
+        "repository": "shlomigerbi1311-source/CapiFence-PG-LAB",
+        "repository_id": "1501223380",
+        "review_receipt_sha256": "529cd9b4c2bc322a44bd76ba8318e02c8eea7a699008c7640080a4be08a5bac2",
+        "run_attempt": 1,
+        "run_id": "50287915452",
+        "run_number": 1,
+        "workflow_path": ".github/workflows/cfpg-r8-matrix-timefix-once.yml",
+        "zero_cost_receipt_sha256": "f682fff526968e8b986cb0f250cdfeaa5c182ffac7a7ab10382e55d194aa1988"
+      },
+      "job": {
+        "CFPG_PHASE": "matrix",
+        "CFPG_REP": "3",
+        "GITHUB_RUN_ATTEMPT": "1",
+        "GITHUB_RUN_ID": "50287915452",
+        "GITHUB_SHA": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "started_monotonic": 23.055460199
+      }
+    },
+    "/workspace/scratch/b8d37f0dd72e/cf_rev2_run/rep_4": {
+      "status": "HOLD",
+      "partial_findings": [],
+      "gaps": [
+        {
+          "source": "row-11.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-12.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-16.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-18.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-22.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-26.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-29.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-30.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "row-34.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-11.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-12.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-16.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-18.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-22.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-26.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-29.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-30.jsonl",
+          "error": "noncompletion"
+        },
+        {
+          "source": "warm-34.jsonl",
+          "error": "noncompletion"
+        }
+      ],
+      "complete_inventory": true,
+      "control_evidence": true,
+      "cleanup_evidence": true,
+      "calibration_review": null,
+      "activation_receipt": {
+        "actor": "shlomigerbi1311-source",
+        "actor_id": "297635931",
+        "approved_commit": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "approved_manifest": "b71049b6a988cee9645deba64fb62d677cc56fa1e6973ae00648dbac57071d8d",
+        "approved_workflow": "5079a8a0d85771dcd5603940ebc35e34d31ef8068c4bb58d4f1d0982b6885535",
+        "calibration_receipt_sha256": "7bbba0bbadc966e1007ff32f825e1f6a541991a8e1978a8c5a0641e250ea6759",
+        "calibration_run_id": "50262160437",
+        "confirmation": "MATRIX_TIMEFIX_ONCE_180_AFTER_REVIEW",
+        "job_id": "rep_4",
+        "phase": "matrix",
+        "qualification": "trusted owner dispatch; external review and zero-cost evidence must be independently verified",
+        "ref": "refs/heads/main",
+        "rep": 4,
+        "repository": "shlomigerbi1311-source/CapiFence-PG-LAB",
+        "repository_id": "1501223380",
+        "review_receipt_sha256": "529cd9b4c2bc322a44bd76ba8318e02c8eea7a699008c7640080a4be08a5bac2",
+        "run_attempt": 1,
+        "run_id": "50287915452",
+        "run_number": 1,
+        "workflow_path": ".github/workflows/cfpg-r8-matrix-timefix-once.yml",
+        "zero_cost_receipt_sha256": "f682fff526968e8b986cb0f250cdfeaa5c182ffac7a7ab10382e55d194aa1988"
+      },
+      "job": {
+        "CFPG_PHASE": "matrix",
+        "CFPG_REP": "4",
+        "GITHUB_RUN_ATTEMPT": "1",
+        "GITHUB_RUN_ID": "50287915452",
+        "GITHUB_SHA": "d986f517a5a0bc9bba46a4c43059803a8bd40503",
+        "started_monotonic": 23.300325832
+      }
+    }
+  }
+}

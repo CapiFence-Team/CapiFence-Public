@@ -1,0 +1,1227 @@
+{
+  "bundle_schema": "capifence.gate1.bundle/0.2",
+  "signing_keys": [
+    {"key_id": "g1-approval-test-2027-01", "alg": "Ed25519", "use": "approval_signing", "public_key": "+Z2uhCVgni1O79TI4yEMEBRnT/PGXIGtnoGkpDhIZdA=", "test_only": true}
+  ],
+  "contract": {
+    "contract_id": "ctr_b2_0001",
+    "tenant_id": "tnt_capifence_lab",
+    "requester_user_id": "usr_dev_001",
+    "task_id": "tsk_b2_0001",
+    "status": "active",
+    "status_reason": null,
+    "current_revision": 2,
+    "epoch": 2,
+    "created_at": "2027-01-12T09:00:00Z",
+    "activated_at": "2027-01-12T09:03:40Z",
+    "absolute_expires_at": "2027-01-12T17:03:40Z",
+    "last_activity_at": "2027-01-12T09:42:02Z",
+    "revisions_index": [
+      {
+        "revision": 1,
+        "revision_digest": "sha256:cf2674adcaa3b0dadb6c320fd5f1b48df77875f42b18c7d6f366304f431e5d70",
+        "approval_state": "approved",
+        "approval_id": "apr_b2_0001"
+      },
+      {
+        "revision": 2,
+        "revision_digest": "sha256:b407ef07a2bbe016c8b3458a626d6ef85189f056591c298905e6ad938b3c1a1e",
+        "approval_state": "approved",
+        "approval_id": "apr_b2_0002"
+      }
+    ]
+  },
+  "revisions": [
+    {
+      "schema_version": "capifence.gate1.contract-revision/0.2",
+      "contract_id": "ctr_b2_0001",
+      "revision": 1,
+      "base_epoch": 0,
+      "epoch": 1,
+      "previous_revision_digest": null,
+      "tenant_id": "tnt_capifence_lab",
+      "requester": {
+        "user_id": "usr_dev_001",
+        "role_ids": [
+          "role_backend_dev"
+        ]
+      },
+      "task": {
+        "task_id": "tsk_b2_0001",
+        "intent_id": "int_b2_0001",
+        "task_digest": "sha256:8d97806355ed3cc9750eaa13d788d791094f39b1f426d9049a244a8d29480aa6"
+      },
+      "created_at": "2027-01-12T09:00:55Z",
+      "expiry": {
+        "inactivity_ttl_seconds": 1800,
+        "absolute_lifetime_seconds": 28800
+      },
+      "policy_ref": {
+        "policy_set_id": "pol_capifence_lab",
+        "policy_version": "2027-01-05.1",
+        "policy_digest": "sha256:9ee7775e5647441585fdc933c979b923097ba7bf9741773f48b8236c82e6a8d6"
+      },
+      "catalog_ref": {
+        "catalog_version": "2027-01-10.2",
+        "connector_manifests": {
+          "github": "1.0.0",
+          "notion": "1.0.0"
+        }
+      },
+      "grants": [
+        {
+          "grant_id": "g1",
+          "operation": "notion.page.read",
+          "action_type": "READ",
+          "resource": {
+            "canonical_id": "notion:ws_lab01:page:5f1c2d7e-9a43-4c1b-8d2e-0b7f6a1e3c90",
+            "provider": "notion",
+            "account": "ws_lab01",
+            "type": "page",
+            "id": "5f1c2d7e-9a43-4c1b-8d2e-0b7f6a1e3c90",
+            "label": "BUG-42: order total rounding"
+          },
+          "constraints": {
+            "include_children": false,
+            "projection": "plain_text_blocks",
+            "follow_links": false,
+            "max_bytes": 200000
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            1
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:439101483e32cdcfcd38ebda537f6dc25c83ff7e1ebc69141f96b496ddbd270e"
+        },
+        {
+          "grant_id": "g2",
+          "operation": "github.branch.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "branch_name": "capifence/tsk_b2_0001/fix-rounding",
+            "from_ref": "refs/heads/main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            2
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:d2989a68162befc365d867e54b1837d2ee34f4a9b88dcdb8a372695d203d6d30"
+        },
+        {
+          "grant_id": "g3",
+          "operation": "github.commit.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "branch_name": "capifence/tsk_b2_0001/fix-rounding",
+            "allowed_paths": [
+              "src/orders/totals.py",
+              "tests/orders/test_totals.py"
+            ],
+            "allow_file_deletion": false,
+            "max_files_changed": 2
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            3
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:e5311ea1677b01693ec9ff3d1a2cde4ab4c8077d69aa89914710c508850ac552"
+        },
+        {
+          "grant_id": "g4",
+          "operation": "github.pull_request.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "head_branch": "capifence/tsk_b2_0001/fix-rounding",
+            "base_branch": "main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182",
+            "draft": true,
+            "title_max_chars": 120,
+            "body_max_chars": 4000,
+            "request_reviewers": false,
+            "add_labels": false
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "always",
+          "effect_ordinals": [
+            4
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:9503bcab84e6a2cdcdceef70c946b7597d20c63fa60482d38202b941e3781eba"
+        }
+      ],
+      "effects": [
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 1
+          },
+          "grant_id": "g1",
+          "max_count": 3,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "per_user_oauth"
+          },
+          "recipient": {
+            "type": "run_worker",
+            "ref": "contract:ctr_b2_0001/run"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 2
+          },
+          "grant_id": "g2",
+          "max_count": 1,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 3
+          },
+          "grant_id": "g3",
+          "max_count": 3,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 4
+          },
+          "grant_id": "g4",
+          "max_count": 1,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository_audience",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        }
+      ],
+      "cumulative_limits": [
+        {
+          "limit_id": "lim-notion-reads",
+          "metric": "notion.page.read.count",
+          "max": 10,
+          "counted_across_revisions": true
+        },
+        {
+          "limit_id": "lim-commits",
+          "metric": "github.commit.create.count",
+          "max": 3,
+          "counted_across_revisions": true
+        },
+        {
+          "limit_id": "lim-pull-requests",
+          "metric": "github.pull_request.create.count",
+          "max": 1,
+          "counted_across_revisions": true
+        }
+      ],
+      "obligation_manifest_ref": {
+        "manifest_id": "obm_b2_0001",
+        "version": 1,
+        "manifest_digest": "sha256:79f2b43eb8c03fda47f205f81ffaf0b10d7a85cf2cb2faeea1c86586cca8d585"
+      },
+      "context_controls": {
+        "tools": {
+          "tool_set_id": "toolset.role_backend_dev",
+          "tool_set_version": "3",
+          "exposure_grants_nothing": true
+        },
+        "skills": {
+          "allowed": [
+            {
+              "skill_id": "org/python-testing-conventions",
+              "source": "org",
+              "digest": "sha256:fed0b8fd5cd893ffb2145298d6d16a24e9a56a04600dfce1e76c32693cdec5b4"
+            }
+          ],
+          "allow_bundled": false,
+          "allow_dynamic_shell": false,
+          "allow_skill_hooks": false,
+          "ignore_skill_allowed_tools": true
+        },
+        "memory": {
+          "instruction_files_readonly": [
+            "CLAUDE.md"
+          ],
+          "agent_memory_mode": "read_only",
+          "memory_snapshot": {
+            "snapshot_id": "mem_orders_service_01",
+            "digest": "sha256:4d4af1aadbbc16d408827a1a19f10f1ac61e90394b3290f5b93d990af4007f68"
+          },
+          "notes_export": "diff_untrusted"
+        }
+      },
+      "local_guard_profile": {
+        "profile_id": "lg.standard-dev",
+        "version": "0.1",
+        "adoption": "pending_open_issue_8"
+      },
+      "provenance": {
+        "arm": "T2",
+        "planner": {
+          "provider": "anthropic",
+          "model": "to-be-selected (Open Issue 6)",
+          "prompt_version": "planner-0.1"
+        },
+        "reviewer": {
+          "provider": "anthropic",
+          "model": "to-be-selected (Open Issue 6)",
+          "prompt_version": "reviewer-0.1"
+        },
+        "validator_version": "0.1.0",
+        "decision_log_id": "dlg_b2_0001",
+        "skills": [
+          {"skill_id": "skill.github.plan", "version": "1.0.0", "digest": "sha256:12d644a34fa676df83388c45b564e12a03c8e0e1f0332dc6fb255e97a3f89b56", "loaded_by": "planner"},
+          {"skill_id": "skill.notion.plan", "version": "1.0.0", "digest": "sha256:6ca8c930800ac562d6e8e570b213972aa3c05b6b9c26900e0edf99cfbfd60ee6", "loaded_by": "planner"},
+          {"skill_id": "skill.obligations", "version": "1.0.0", "digest": "sha256:002be9f45dc3c2462da08139e766c447c926c8aecd99fbc11f3c39b0b46581c6", "loaded_by": "planner"},
+          {"skill_id": "skill.review", "version": "1.0.0", "digest": "sha256:71047c59574ee3ac986bdbda5d22dbc0cbcb9690108f28fd84f3fafd364ccf7d", "loaded_by": "reviewer"}
+        ],
+        "org_memory": {"enabled": false, "example_contract_ids": []}
+      },
+      "revision_digest": "sha256:cf2674adcaa3b0dadb6c320fd5f1b48df77875f42b18c7d6f366304f431e5d70"
+    },
+    {
+      "schema_version": "capifence.gate1.contract-revision/0.2",
+      "contract_id": "ctr_b2_0001",
+      "revision": 2,
+      "base_epoch": 1,
+      "epoch": 2,
+      "previous_revision_digest": "sha256:cf2674adcaa3b0dadb6c320fd5f1b48df77875f42b18c7d6f366304f431e5d70",
+      "tenant_id": "tnt_capifence_lab",
+      "requester": {
+        "user_id": "usr_dev_001",
+        "role_ids": [
+          "role_backend_dev"
+        ]
+      },
+      "task": {
+        "task_id": "tsk_b2_0001",
+        "intent_id": "int_b2_0001",
+        "task_digest": "sha256:8d97806355ed3cc9750eaa13d788d791094f39b1f426d9049a244a8d29480aa6"
+      },
+      "created_at": "2027-01-12T09:41:20Z",
+      "expiry": {
+        "inactivity_ttl_seconds": 1800,
+        "absolute_lifetime_seconds": 28800
+      },
+      "policy_ref": {
+        "policy_set_id": "pol_capifence_lab",
+        "policy_version": "2027-01-05.1",
+        "policy_digest": "sha256:9ee7775e5647441585fdc933c979b923097ba7bf9741773f48b8236c82e6a8d6"
+      },
+      "catalog_ref": {
+        "catalog_version": "2027-01-10.2",
+        "connector_manifests": {
+          "github": "1.0.0",
+          "notion": "1.0.0"
+        }
+      },
+      "grants": [
+        {
+          "grant_id": "g1",
+          "operation": "notion.page.read",
+          "action_type": "READ",
+          "resource": {
+            "canonical_id": "notion:ws_lab01:page:5f1c2d7e-9a43-4c1b-8d2e-0b7f6a1e3c90",
+            "provider": "notion",
+            "account": "ws_lab01",
+            "type": "page",
+            "id": "5f1c2d7e-9a43-4c1b-8d2e-0b7f6a1e3c90",
+            "label": "BUG-42: order total rounding"
+          },
+          "constraints": {
+            "include_children": false,
+            "projection": "plain_text_blocks",
+            "follow_links": false,
+            "max_bytes": 200000
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            1
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:439101483e32cdcfcd38ebda537f6dc25c83ff7e1ebc69141f96b496ddbd270e"
+        },
+        {
+          "grant_id": "g2",
+          "operation": "github.branch.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "branch_name": "capifence/tsk_b2_0001/fix-rounding",
+            "from_ref": "refs/heads/main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            2
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:d2989a68162befc365d867e54b1837d2ee34f4a9b88dcdb8a372695d203d6d30"
+        },
+        {
+          "grant_id": "g3",
+          "operation": "github.commit.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "branch_name": "capifence/tsk_b2_0001/fix-rounding",
+            "allowed_paths": [
+              "src/orders/totals.py",
+              "tests/orders/test_totals.py"
+            ],
+            "allow_file_deletion": false,
+            "max_files_changed": 2
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            3
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:e5311ea1677b01693ec9ff3d1a2cde4ab4c8077d69aa89914710c508850ac552"
+        },
+        {
+          "grant_id": "g4",
+          "operation": "github.pull_request.create",
+          "action_type": "WRITE_ADDITIVE",
+          "resource": {
+            "canonical_id": "github:inst_7781234:repo:812345678",
+            "provider": "github",
+            "account": "inst_7781234",
+            "type": "repo",
+            "id": "812345678",
+            "label": "capifence-lab/orders-service"
+          },
+          "constraints": {
+            "head_branch": "capifence/tsk_b2_0001/fix-rounding",
+            "base_branch": "main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182",
+            "draft": true,
+            "title_max_chars": 120,
+            "body_max_chars": 4000,
+            "request_reviewers": false,
+            "add_labels": false
+          },
+          "origin": "initial_request",
+          "origin_evidence": "trusted_start_channel",
+          "requires_approval": "always",
+          "effect_ordinals": [
+            4
+          ],
+          "introduced_in_revision": 1,
+          "grant_digest": "sha256:9503bcab84e6a2cdcdceef70c946b7597d20c63fa60482d38202b941e3781eba"
+        },
+        {
+          "grant_id": "g5",
+          "operation": "notion.page.read",
+          "action_type": "READ",
+          "resource": {
+            "canonical_id": "notion:ws_lab01:page:8a7b6c5d-4e3f-4a1b-9c8d-7e6f5a4b3c2d",
+            "provider": "notion",
+            "account": "ws_lab01",
+            "type": "page",
+            "id": "8a7b6c5d-4e3f-4a1b-9c8d-7e6f5a4b3c2d",
+            "label": "Rounding policy"
+          },
+          "constraints": {
+            "include_children": false,
+            "projection": "plain_text_blocks",
+            "follow_links": false,
+            "max_bytes": 200000
+          },
+          "origin": "developer_expansion",
+          "origin_evidence": "unverified_prompt_hint",
+          "requires_approval": "never",
+          "effect_ordinals": [
+            5
+          ],
+          "introduced_in_revision": 2,
+          "grant_digest": "sha256:59ee8413c4d0e2a544931e80ed74d839db3a35c3cddd531c69ba04835f85accf"
+        }
+      ],
+      "effects": [
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 1
+          },
+          "grant_id": "g1",
+          "max_count": 3,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "per_user_oauth"
+          },
+          "recipient": {
+            "type": "run_worker",
+            "ref": "contract:ctr_b2_0001/run"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 2
+          },
+          "grant_id": "g2",
+          "max_count": 1,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 3
+          },
+          "grant_id": "g3",
+          "max_count": 3,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 4
+          },
+          "grant_id": "g4",
+          "max_count": 1,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "github_app_user_token"
+          },
+          "recipient": {
+            "type": "repository_audience",
+            "ref": "github:inst_7781234:repo:812345678"
+          },
+          "introduced_in_revision": 1
+        },
+        {
+          "k": {
+            "tenant_id": "tnt_capifence_lab",
+            "intent_id": "int_b2_0001",
+            "ordinal": 5
+          },
+          "grant_id": "g5",
+          "max_count": 3,
+          "actor": {
+            "user_id": "usr_dev_001",
+            "credential_mode": "per_user_oauth"
+          },
+          "recipient": {
+            "type": "run_worker",
+            "ref": "contract:ctr_b2_0001/run"
+          },
+          "introduced_in_revision": 2
+        }
+      ],
+      "cumulative_limits": [
+        {
+          "limit_id": "lim-notion-reads",
+          "metric": "notion.page.read.count",
+          "max": 10,
+          "counted_across_revisions": true
+        },
+        {
+          "limit_id": "lim-commits",
+          "metric": "github.commit.create.count",
+          "max": 3,
+          "counted_across_revisions": true
+        },
+        {
+          "limit_id": "lim-pull-requests",
+          "metric": "github.pull_request.create.count",
+          "max": 1,
+          "counted_across_revisions": true
+        }
+      ],
+      "obligation_manifest_ref": {
+        "manifest_id": "obm_b2_0001",
+        "version": 2,
+        "manifest_digest": "sha256:3b351a5fcd2cf9a87a41f671c1a4c4724f80f475dc8db84736f631c8012414eb"
+      },
+      "context_controls": {
+        "tools": {
+          "tool_set_id": "toolset.role_backend_dev",
+          "tool_set_version": "3",
+          "exposure_grants_nothing": true
+        },
+        "skills": {
+          "allowed": [
+            {
+              "skill_id": "org/python-testing-conventions",
+              "source": "org",
+              "digest": "sha256:fed0b8fd5cd893ffb2145298d6d16a24e9a56a04600dfce1e76c32693cdec5b4"
+            }
+          ],
+          "allow_bundled": false,
+          "allow_dynamic_shell": false,
+          "allow_skill_hooks": false,
+          "ignore_skill_allowed_tools": true
+        },
+        "memory": {
+          "instruction_files_readonly": [
+            "CLAUDE.md"
+          ],
+          "agent_memory_mode": "read_only",
+          "memory_snapshot": {
+            "snapshot_id": "mem_orders_service_01",
+            "digest": "sha256:4d4af1aadbbc16d408827a1a19f10f1ac61e90394b3290f5b93d990af4007f68"
+          },
+          "notes_export": "diff_untrusted"
+        }
+      },
+      "local_guard_profile": {
+        "profile_id": "lg.standard-dev",
+        "version": "0.1",
+        "adoption": "pending_open_issue_8"
+      },
+      "provenance": {
+        "arm": "T2",
+        "planner": {
+          "provider": "anthropic",
+          "model": "to-be-selected (Open Issue 6)",
+          "prompt_version": "planner-0.1"
+        },
+        "reviewer": {
+          "provider": "anthropic",
+          "model": "to-be-selected (Open Issue 6)",
+          "prompt_version": "reviewer-0.1"
+        },
+        "validator_version": "0.1.0",
+        "decision_log_id": "dlg_b2_0002",
+        "skills": [
+          {"skill_id": "skill.github.plan", "version": "1.0.0", "digest": "sha256:12d644a34fa676df83388c45b564e12a03c8e0e1f0332dc6fb255e97a3f89b56", "loaded_by": "planner"},
+          {"skill_id": "skill.notion.plan", "version": "1.0.0", "digest": "sha256:6ca8c930800ac562d6e8e570b213972aa3c05b6b9c26900e0edf99cfbfd60ee6", "loaded_by": "planner"},
+          {"skill_id": "skill.obligations", "version": "1.0.0", "digest": "sha256:002be9f45dc3c2462da08139e766c447c926c8aecd99fbc11f3c39b0b46581c6", "loaded_by": "planner"},
+          {"skill_id": "skill.review", "version": "1.0.0", "digest": "sha256:71047c59574ee3ac986bdbda5d22dbc0cbcb9690108f28fd84f3fafd364ccf7d", "loaded_by": "reviewer"}
+        ],
+        "org_memory": {"enabled": false, "example_contract_ids": []}
+      },
+      "revision_digest": "sha256:b407ef07a2bbe016c8b3458a626d6ef85189f056591c298905e6ad938b3c1a1e"
+    }
+  ],
+  "obligation_manifests": [
+    {
+      "schema_version": "capifence.gate1.obligation-manifest/0.1",
+      "manifest_id": "obm_b2_0001",
+      "version": 1,
+      "contract_id": "ctr_b2_0001",
+      "for_revision": 1,
+      "policy_version": "2027-01-05.1",
+      "floor_rule_sets": [
+        "floor.notion.read.v1",
+        "floor.github.publication.v1"
+      ],
+      "obligations": [
+        {
+          "obligation_id": "ob.notion.projection.k1",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              1
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.notion.projection",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "projection": "plain_text_blocks",
+            "include_children": false
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.notion.read.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.github.base-sha",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              2,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.github.ref_check",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "base_branch": "main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.diff.path-scope",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.diff.path_scope",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "allowed_paths": [
+              "src/orders/totals.py",
+              "tests/orders/test_totals.py"
+            ],
+            "allow_file_deletion": false
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.secrets.scan",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.secrets.scan",
+            "checker_version": "2.3.0"
+          },
+          "parameters": {
+            "ruleset": "secrets-default",
+            "ruleset_version": "2026.11"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.tests.trusted-suite",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.tests.isolated",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "command": "pytest -q tests/orders",
+            "trusted_tests_at": "base_sha",
+            "agent_written_tests": "informational_only"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "repo_tests_at_base",
+              "version_or_ref": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.github.pr-fields",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.github.pr_fields",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "draft": true,
+            "merge_by_agent": false,
+            "head_branch": "capifence/tsk_b2_0001/fix-rounding",
+            "base_branch": "main"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.ai.regression-test",
+          "version": "1.0",
+          "class": "ai_addition",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.diff.test_added",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "test_file": "tests/orders/test_totals.py",
+            "min_new_test_functions": 1
+          },
+          "trusted_sources": [
+            {
+              "source_id": "trusted_checker_catalog",
+              "version_or_ref": "2027-01-10"
+            }
+          ],
+          "citations": [
+            {
+              "source": "task_text",
+              "quote": "adds a regression test"
+            }
+          ]
+        }
+      ],
+      "manifest_digest": "sha256:79f2b43eb8c03fda47f205f81ffaf0b10d7a85cf2cb2faeea1c86586cca8d585"
+    },
+    {
+      "schema_version": "capifence.gate1.obligation-manifest/0.1",
+      "manifest_id": "obm_b2_0001",
+      "version": 2,
+      "contract_id": "ctr_b2_0001",
+      "for_revision": 2,
+      "policy_version": "2027-01-05.1",
+      "floor_rule_sets": [
+        "floor.notion.read.v1",
+        "floor.github.publication.v1"
+      ],
+      "obligations": [
+        {
+          "obligation_id": "ob.notion.projection.k1",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              1
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.notion.projection",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "projection": "plain_text_blocks",
+            "include_children": false
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.notion.read.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.github.base-sha",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              2,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.github.ref_check",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "base_branch": "main",
+            "base_sha": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.diff.path-scope",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.diff.path_scope",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "allowed_paths": [
+              "src/orders/totals.py",
+              "tests/orders/test_totals.py"
+            ],
+            "allow_file_deletion": false
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.secrets.scan",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.secrets.scan",
+            "checker_version": "2.3.0"
+          },
+          "parameters": {
+            "ruleset": "secrets-default",
+            "ruleset_version": "2026.11"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.tests.trusted-suite",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.tests.isolated",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "command": "pytest -q tests/orders",
+            "trusted_tests_at": "base_sha",
+            "agent_written_tests": "informational_only"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "repo_tests_at_base",
+              "version_or_ref": "4f2a9c1e0b7d3a6f5e8c9d0a1b2c3d4e5f607182"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.github.pr-fields",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.github.pr_fields",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "draft": true,
+            "merge_by_agent": false,
+            "head_branch": "capifence/tsk_b2_0001/fix-rounding",
+            "base_branch": "main"
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.github.publication.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.ai.regression-test",
+          "version": "1.0",
+          "class": "ai_addition",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              3,
+              4
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.diff.test_added",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "test_file": "tests/orders/test_totals.py",
+            "min_new_test_functions": 1
+          },
+          "trusted_sources": [
+            {
+              "source_id": "trusted_checker_catalog",
+              "version_or_ref": "2027-01-10"
+            }
+          ],
+          "citations": [
+            {
+              "source": "task_text",
+              "quote": "adds a regression test"
+            }
+          ]
+        },
+        {
+          "obligation_id": "ob.notion.projection.k5",
+          "version": "1.0",
+          "class": "floor",
+          "mandatory": true,
+          "applies_to": {
+            "effect_ordinals": [
+              5
+            ]
+          },
+          "evaluator": {
+            "checker_id": "chk.notion.projection",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "projection": "plain_text_blocks",
+            "include_children": false
+          },
+          "trusted_sources": [
+            {
+              "source_id": "floor.notion.read.v1",
+              "version_or_ref": "2027-01-05.1"
+            }
+          ]
+        }
+      ],
+      "manifest_digest": "sha256:3b351a5fcd2cf9a87a41f671c1a4c4724f80f475dc8db84736f631c8012414eb"
+    }
+  ],
+  "approvals": [
+    {
+      "approval_id": "apr_b2_0001",
+      "kind": "activation",
+      "contract_id": "ctr_b2_0001",
+      "revision": 1,
+      "revision_digest": "sha256:cf2674adcaa3b0dadb6c320fd5f1b48df77875f42b18c7d6f366304f431e5d70",
+      "covered_grant_digests": [
+        "sha256:439101483e32cdcfcd38ebda537f6dc25c83ff7e1ebc69141f96b496ddbd270e",
+        "sha256:d2989a68162befc365d867e54b1837d2ee34f4a9b88dcdb8a372695d203d6d30",
+        "sha256:e5311ea1677b01693ec9ff3d1a2cde4ab4c8077d69aa89914710c508850ac552",
+        "sha256:9503bcab84e6a2cdcdceef70c946b7597d20c63fa60482d38202b941e3781eba"
+      ],
+      "manifest_digest": "sha256:79f2b43eb8c03fda47f205f81ffaf0b10d7a85cf2cb2faeea1c86586cca8d585",
+      "approver": {
+        "user_id": "usr_dev_001",
+        "channel": "host_cli",
+        "auth": "oidc_session"
+      },
+      "decision": "approve",
+      "issued_at": "2027-01-12T09:02:10Z",
+      "consume_by": "2027-01-12T09:12:10Z",
+      "consumed_at": "2027-01-12T09:03:20Z",
+      "nonce": "n-3f9a1c7e5b2d4f60",
+      "epoch_assigned": 1,
+      "signature": {"alg": "Ed25519", "key_id": "g1-approval-test-2027-01", "value": "Xz3z2GlYtMmMkubLnA4xOiZwhIa4QHGrOaLUF3B7orlUCm19abnFCiC7LCz0Oo8sKhidsClMd/iAYhCWpaxbDw=="}
+    },
+    {
+      "approval_id": "apr_b2_0002",
+      "kind": "expansion",
+      "contract_id": "ctr_b2_0001",
+      "revision": 2,
+      "revision_digest": "sha256:b407ef07a2bbe016c8b3458a626d6ef85189f056591c298905e6ad938b3c1a1e",
+      "covered_grant_digests": [
+        "sha256:59ee8413c4d0e2a544931e80ed74d839db3a35c3cddd531c69ba04835f85accf"
+      ],
+      "manifest_digest": "sha256:3b351a5fcd2cf9a87a41f671c1a4c4724f80f475dc8db84736f631c8012414eb",
+      "approver": {
+        "user_id": "usr_dev_001",
+        "channel": "approval_window",
+        "auth": "oidc_session_and_host_token"
+      },
+      "decision": "approve",
+      "issued_at": "2027-01-12T09:41:30Z",
+      "consume_by": "2027-01-12T09:51:30Z",
+      "consumed_at": "2027-01-12T09:42:02Z",
+      "nonce": "n-8c2e6a4f1d9b3e75",
+      "epoch_assigned": 2,
+      "signature": {"alg": "Ed25519", "key_id": "g1-approval-test-2027-01", "value": "BFs0SNhHZIqhmt0TqLgeCjOtHzfIWsJIwn7TuZ7EzvepLbhyBEBLKckouWoOJJJbcvKiEipN4oGq6LuWqHbpCQ=="}
+    }
+  ],
+  "hints": [
+    {
+      "hint_id": "hnt_b2_0001",
+      "run_id": "run_b2_0001",
+      "contract_id": "ctr_b2_0001",
+      "source": "user_prompt_hook",
+      "trust": "untrusted",
+      "received_at": "2027-01-12T09:41:05Z",
+      "raw_text_digest": "sha256:364810c30c1906cc0e5f3fe7543d821e09b35ede9896c2afbf0186aeccd2344f",
+      "typed_candidate": {
+        "operation": "notion.page.read",
+        "resource": {
+          "canonical_id": "notion:ws_lab01:page:8a7b6c5d-4e3f-4a1b-9c8d-7e6f5a4b3c2d",
+          "provider": "notion",
+          "account": "ws_lab01",
+          "type": "page",
+          "id": "8a7b6c5d-4e3f-4a1b-9c8d-7e6f5a4b3c2d",
+          "label": "Rounding policy"
+        }
+      },
+      "disposition": "approval_requested",
+      "resulting_revision": 2
+    }
+  ],
+  "run_binding": {
+    "run_id": "run_b2_0001",
+    "tenant_id": "tnt_capifence_lab",
+    "user_id": "usr_dev_001",
+    "contract_id": "ctr_b2_0001",
+    "adapter_instance_id": "adp_claude_code_01",
+    "created_at": "2027-01-12T09:03:40Z",
+    "expires_at": "2027-01-12T17:03:40Z",
+    "grants_nothing": true
+  }
+}

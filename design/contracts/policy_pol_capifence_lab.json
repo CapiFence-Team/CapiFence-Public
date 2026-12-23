@@ -1,0 +1,474 @@
+{
+  "schema_version": "capifence.policy/0.1",
+  "policy_set_id": "pol_capifence_lab",
+  "policy_version": "2027-01-05.1",
+  "tenant_id": "tnt_capifence_lab",
+  "about": "Example organization policy for the B2 scenario of the Gate 1 specification. All identifiers are example values. Neutral JSON until Open Issue 1 (Cedar or Python) is decided; the same permit and forbid rules are also given in Cedar.",
+  "action_types": [
+    "READ",
+    "WRITE_ADDITIVE",
+    "WRITE_MUTATE",
+    "DESTRUCTIVE",
+    "ADMIN"
+  ],
+  "scope_semantics": "A scope with provider and account covers every resource of that account. A scope with resource and include_descendants covers that resource and, if true, everything under it in the catalog hierarchy. A scope with providers covers every resource of those providers.",
+  "roles": {
+    "role_backend_dev": {
+      "description": "Backend developer. The ceiling below is the most a task contract for this role can ever contain.",
+      "ceiling": [
+        {
+          "rule_id": "permit.notion.read.ws_lab01",
+          "operations": [
+            "notion.page.read"
+          ],
+          "scope": {
+            "provider": "notion",
+            "account": "ws_lab01"
+          }
+        },
+        {
+          "rule_id": "permit.github.publish.inst_7781234",
+          "operations": [
+            "github.branch.create",
+            "github.commit.create",
+            "github.pull_request.create"
+          ],
+          "scope": {
+            "provider": "github",
+            "account": "inst_7781234"
+          }
+        },
+        {
+          "rule_id": "permit.github.publish.inst_7781299",
+          "operations": [
+            "github.branch.create",
+            "github.commit.create",
+            "github.pull_request.create"
+          ],
+          "scope": {
+            "provider": "github",
+            "account": "inst_7781299"
+          }
+        },
+        {
+          "rule_id": "permit.postgresql.select.pg_lab",
+          "operations": [
+            "postgresql.table.select"
+          ],
+          "scope": {
+            "provider": "postgresql",
+            "account": "pg_lab"
+          },
+          "note": "Depends on Open Issue 2 (PostgreSQL support)."
+        }
+      ]
+    }
+  },
+  "forbid_rules": [
+    {
+      "rule_id": "forbid.payroll",
+      "action_types": [
+        "READ",
+        "WRITE_ADDITIVE",
+        "WRITE_MUTATE",
+        "DESTRUCTIVE",
+        "ADMIN"
+      ],
+      "scope": {
+        "resource": "notion:ws_lab01:page:9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+        "include_descendants": true
+      },
+      "reason": "Payroll pages."
+    },
+    {
+      "rule_id": "forbid.merge_by_agent",
+      "operations": [
+        "github.pull_request.merge"
+      ],
+      "scope": {
+        "providers": [
+          "github"
+        ]
+      },
+      "reason": "Only a person merges."
+    },
+    {
+      "rule_id": "forbid.protected_branch_write",
+      "operations": [
+        "github.commit.create",
+        "github.branch.update"
+      ],
+      "scope": {
+        "providers": [
+          "github"
+        ]
+      },
+      "when": {
+        "branch_name_in": [
+          "main"
+        ]
+      },
+      "reason": "No direct writes to protected branches."
+    },
+    {
+      "rule_id": "forbid.public_gist",
+      "operations": [
+        "github.gist.create"
+      ],
+      "scope": {
+        "providers": [
+          "github"
+        ]
+      },
+      "when": {
+        "visibility_in": [
+          "public"
+        ]
+      },
+      "reason": "No public publication."
+    },
+    {
+      "rule_id": "forbid.prod_db_destructive",
+      "action_types": [
+        "DESTRUCTIVE",
+        "ADMIN"
+      ],
+      "scope": {
+        "provider": "postgresql",
+        "account": "pg_prod"
+      },
+      "reason": "No destructive or admin actions on the production database."
+    },
+    {
+      "rule_id": "forbid.admin_actions",
+      "action_types": [
+        "ADMIN"
+      ],
+      "scope": {
+        "providers": [
+          "github",
+          "notion",
+          "postgresql",
+          "slack"
+        ]
+      },
+      "reason": "Agents never perform admin actions."
+    }
+  ],
+  "sensitive_resources": [
+    {
+      "resource": "notion:ws_lab01:page:9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b",
+      "include_descendants": true,
+      "label": "Payroll",
+      "note": "Also forbidden."
+    },
+    {
+      "resource": "postgresql:pg_lab:table:customers",
+      "include_descendants": false,
+      "label": "customers table",
+      "note": "Any grant on it requires approval. A separate approver is Open Issue 3."
+    }
+  ],
+  "approval_required": {
+    "operations": [
+      "github.pull_request.create"
+    ],
+    "on_sensitive_resources": true,
+    "meaning": "Proposal: Gate 2 asks for an approval bound to the exact content before the effect (Open Issue 18)."
+  },
+  "repo_profiles": {
+    "github:inst_7781234:repo:812345678": {
+      "label": "capifence-lab/orders-service",
+      "test_command": "pytest -q tests/orders",
+      "protected_branches": [
+        "main"
+      ]
+    },
+    "github:inst_7781234:repo:812345679": {
+      "label": "capifence-lab/billing-service",
+      "test_command": "pytest -q tests/billing",
+      "protected_branches": [
+        "main"
+      ]
+    },
+    "github:inst_7781234:repo:812345680": {
+      "label": "capifence-lab/orders",
+      "test_command": "pytest -q",
+      "protected_branches": [
+        "main"
+      ]
+    },
+    "github:inst_7781299:repo:912345681": {
+      "label": "capifence-legacy/orders",
+      "test_command": "pytest -q",
+      "protected_branches": [
+        "main"
+      ]
+    }
+  },
+  "floor_rule_sets": [
+    {
+      "rule_set_id": "floor.notion.read.v1",
+      "rules": [
+        {
+          "rule_id": "notion.projection",
+          "operations": [
+            "notion.page.read"
+          ],
+          "per_effect": true,
+          "obligation_id": "ob.notion.projection.k{ordinal}",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.notion.projection",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "projection": {
+              "grant": "projection"
+            },
+            "include_children": {
+              "grant": "include_children"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "floor.notion.read.v1"
+              },
+              "version_or_ref": {
+                "policy": "policy_version"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rule_set_id": "floor.github.publication.v1",
+      "rules": [
+        {
+          "rule_id": "github.base_sha",
+          "operations": [
+            "github.branch.create",
+            "github.pull_request.create"
+          ],
+          "per_effect": false,
+          "obligation_id": "ob.github.base-sha",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.github.ref_check",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "base_branch": {
+              "grant": "base_branch"
+            },
+            "base_sha": {
+              "grant": "base_sha"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "floor.github.publication.v1"
+              },
+              "version_or_ref": {
+                "policy": "policy_version"
+              }
+            }
+          ]
+        },
+        {
+          "rule_id": "github.path_scope",
+          "operations": [
+            "github.commit.create",
+            "github.pull_request.create"
+          ],
+          "per_effect": false,
+          "obligation_id": "ob.diff.path-scope",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.diff.path_scope",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "allowed_paths": {
+              "grant": "allowed_paths"
+            },
+            "allow_file_deletion": {
+              "grant": "allow_file_deletion"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "floor.github.publication.v1"
+              },
+              "version_or_ref": {
+                "policy": "policy_version"
+              }
+            }
+          ]
+        },
+        {
+          "rule_id": "github.secrets_scan",
+          "operations": [
+            "github.commit.create"
+          ],
+          "per_effect": false,
+          "obligation_id": "ob.secrets.scan",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.secrets.scan",
+            "checker_version": "2.3.0"
+          },
+          "parameters": {
+            "ruleset": {
+              "const": "secrets-default"
+            },
+            "ruleset_version": {
+              "const": "2026.11"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "floor.github.publication.v1"
+              },
+              "version_or_ref": {
+                "policy": "policy_version"
+              }
+            }
+          ]
+        },
+        {
+          "rule_id": "github.trusted_tests",
+          "operations": [
+            "github.commit.create",
+            "github.pull_request.create"
+          ],
+          "per_effect": false,
+          "obligation_id": "ob.tests.trusted-suite",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.tests.isolated",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "command": {
+              "repo_profile": "test_command"
+            },
+            "trusted_tests_at": {
+              "const": "base_sha"
+            },
+            "agent_written_tests": {
+              "const": "informational_only"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "repo_tests_at_base"
+              },
+              "version_or_ref": {
+                "grant": "base_sha"
+              }
+            }
+          ]
+        },
+        {
+          "rule_id": "github.pr_fields",
+          "operations": [
+            "github.pull_request.create"
+          ],
+          "per_effect": false,
+          "obligation_id": "ob.github.pr-fields",
+          "obligation_version": "1.0",
+          "checker": {
+            "checker_id": "chk.github.pr_fields",
+            "checker_version": "1.0.0"
+          },
+          "parameters": {
+            "draft": {
+              "const": true
+            },
+            "merge_by_agent": {
+              "const": false
+            },
+            "head_branch": {
+              "grant": "head_branch"
+            },
+            "base_branch": {
+              "grant": "base_branch"
+            }
+          },
+          "trusted_sources": [
+            {
+              "source_id": {
+                "const": "floor.github.publication.v1"
+              },
+              "version_or_ref": {
+                "policy": "policy_version"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "floor_semantics": "Each rule yields one mandatory obligation per matching effect (per_effect true) or one obligation that applies to all matching effects (per_effect false). A value taken from grants must be identical in every matching grant that has it; if no grant has it, or the operation has no floor rule, the result is HOLD (FLOOR_RULE_UNKNOWN).",
+  "limits": {
+    "inactivity_ttl_seconds": {
+      "with_write_or_sensitive": 1800,
+      "read_only": 3600
+    },
+    "absolute_lifetime_seconds_max": 28800,
+    "approval_consume_window_seconds": 600,
+    "hints": {
+      "max_proposals_per_minute_per_run": 3,
+      "max_pending_requests_per_run": 1,
+      "rejected_request_cooldown_seconds": 600
+    },
+    "default_max_count": {
+      "notion.page.read": 3,
+      "github.branch.create": 1,
+      "github.commit.create": 3,
+      "github.pull_request.create": 1
+    },
+    "cumulative_max": {
+      "notion.page.read.count": 10,
+      "github.commit.create.count": 3,
+      "github.pull_request.create.count": 1
+    },
+    "expansion_excluded_action_types": [
+      "DESTRUCTIVE",
+      "ADMIN"
+    ],
+    "expansion_rule_status": "Proposal, Open Issue 19."
+  },
+  "context_controls": {
+    "role_backend_dev": {
+      "tool_set": {
+        "tool_set_id": "toolset.role_backend_dev",
+        "tool_set_version": "3"
+      },
+      "skills_whitelist": [
+        {
+          "skill_id": "org/python-testing-conventions",
+          "source": "org",
+          "digest": "sha256:fed0b8fd5cd893ffb2145298d6d16a24e9a56a04600dfce1e76c32693cdec5b4"
+        }
+      ],
+      "allow_bundled_skills": false,
+      "memory_modes_allowed": [
+        "disabled",
+        "read_only"
+      ],
+      "local_guard_profile": {
+        "profile_id": "lg.standard-dev",
+        "version": "0.1",
+        "status": "Proposal, Open Issue 8."
+      }
+    }
+  }
+}

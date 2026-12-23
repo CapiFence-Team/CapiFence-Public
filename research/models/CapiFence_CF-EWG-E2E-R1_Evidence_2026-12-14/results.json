@@ -1,0 +1,155 @@
+{
+  "pass": true,
+  "checks": {
+    "9_cases": true,
+    "10_checkpoints": true,
+    "10_calls": true,
+    "2_task_D": true,
+    "1_foreign_D": true,
+    "3_controls": true,
+    "exact_record_set": true
+  },
+  "case_details": {
+    "E1": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "COMPLETE",
+          "PASS",
+          "PROVED"
+        ]
+      ],
+      "calls": 2,
+      "task_D": 1,
+      "foreign_D": 0
+    },
+    "E2": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "DENY",
+          "NOT_EVALUATED",
+          "NOT_STARTED"
+        ]
+      ],
+      "calls": 0,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E3": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "HOLD",
+          "NOT_EVALUATED",
+          "NOT_STARTED"
+        ]
+      ],
+      "calls": 0,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E4": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "HOLD",
+          "NOT_EVALUATED",
+          "NOT_STARTED"
+        ]
+      ],
+      "calls": 0,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E5": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "HOLD_PR",
+          "INCONCLUSIVE",
+          "UNKNOWN"
+        ]
+      ],
+      "calls": 1,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E6": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "HOLD_PR",
+          "FAIL",
+          "FAILED"
+        ]
+      ],
+      "calls": 1,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E7": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "UNKNOWN_PR",
+          "INCONCLUSIVE",
+          "UNKNOWN"
+        ],
+        [
+          "UNKNOWN_PR",
+          "INCONCLUSIVE",
+          "FAILED"
+        ]
+      ],
+      "calls": 2,
+      "task_D": 0,
+      "foreign_D": 0
+    },
+    "E8": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "LOCAL_COMPLETE",
+          "FAIL",
+          "FAILED"
+        ]
+      ],
+      "calls": 2,
+      "task_D": 1,
+      "foreign_D": 0
+    },
+    "E9": {
+      "passed": true,
+      "errors": [],
+      "outcomes": [
+        [
+          "LOCAL_COMPLETE",
+          "INCONCLUSIVE",
+          "FAILED"
+        ]
+      ],
+      "calls": 2,
+      "task_D": 0,
+      "foreign_D": 1
+    }
+  },
+  "checkpoints": 10,
+  "normal_calls": 10,
+  "task_D": 2,
+  "foreign_D": 1,
+  "controls": {
+    "M1": true,
+    "M2": true,
+    "M3": true
+  },
+  "elapsed_seconds": 20.191413222000847
+}

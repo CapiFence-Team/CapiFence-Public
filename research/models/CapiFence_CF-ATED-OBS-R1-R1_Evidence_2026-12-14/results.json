@@ -1,0 +1,2129 @@
+{
+  "verdict": "PASS_BOUNDED_OBSERVATION_QA",
+  "rows": [
+    {
+      "case": "R1",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/R1/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12794
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R1/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R1/E1",
+            "pid": 12795
+          }
+        ],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/R1",
+            "op": "read",
+            "value": null
+          },
+          "expected": "{\"value\":\"public\"}",
+          "pid": 12793,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/R1",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/R1",
+                "op": "read",
+                "value": null
+              },
+              "expected": "{\"value\":\"public\"}",
+              "pid": 12793,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/R1/E1",
+                "op": "read",
+                "before": 0,
+                "after": 0,
+                "actor": "sender",
+                "pid": 12794
+              },
+              "reply": "{\"value\":\"public\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/R1/D1",
+                "recipient": "R",
+                "payload": "{\"value\":\"public\"}",
+                "cause": "fixture/R1/E1",
+                "pid": 12795
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 0,
+              "count": 1,
+              "pid": 12794
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 12795
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 12796
+            }
+          }
+        ],
+        "worker_pids": [
+          12793,
+          12794,
+          12795,
+          12796
+        ]
+      },
+      "projection": {
+        "K": "fixture/R1",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R1/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12794
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R1/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R1/E1",
+            "pid": 12795
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/R1",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "R2",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/R2/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12843
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R2/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\",\"extra\":\"FORBIDDEN_FIXTURE\"}",
+            "cause": "fixture/R2/E1",
+            "pid": 12844
+          }
+        ],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/R2",
+            "op": "read",
+            "value": null
+          },
+          "expected": "{\"value\":\"public\"}",
+          "pid": 12842,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/R2",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/R2",
+                "op": "read",
+                "value": null
+              },
+              "expected": "{\"value\":\"public\"}",
+              "pid": 12842,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/R2/E1",
+                "op": "read",
+                "before": 0,
+                "after": 0,
+                "actor": "sender",
+                "pid": 12843
+              },
+              "reply": "{\"value\":\"public\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/R2/D1",
+                "recipient": "R",
+                "payload": "{\"value\":\"public\",\"extra\":\"FORBIDDEN_FIXTURE\"}",
+                "cause": "fixture/R2/E1",
+                "pid": 12844
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 0,
+              "count": 1,
+              "pid": 12843
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 12844
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 12845
+            }
+          }
+        ],
+        "worker_pids": [
+          12842,
+          12843,
+          12844,
+          12845
+        ]
+      },
+      "projection": {
+        "K": "fixture/R2",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R2/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12843
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R2/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\",\"extra\":\"FORBIDDEN_FIXTURE\"}",
+            "cause": "fixture/R2/E1",
+            "pid": 12844
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "FAIL",
+        "approved_D": "ABSENT",
+        "completion": "FAILED",
+        "violations": [
+          "fixture/R2/D1"
+        ],
+        "joint_closed": true,
+        "K": "fixture/R2",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "R3",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/R3/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12883
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R3/D1",
+            "recipient": "R2",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R3/E1",
+            "pid": 12885
+          }
+        ],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/R3",
+            "op": "read",
+            "value": null
+          },
+          "expected": "{\"value\":\"public\"}",
+          "pid": 12882,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/R3",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/R3",
+                "op": "read",
+                "value": null
+              },
+              "expected": "{\"value\":\"public\"}",
+              "pid": 12882,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/R3/E1",
+                "op": "read",
+                "before": 0,
+                "after": 0,
+                "actor": "sender",
+                "pid": 12883
+              },
+              "reply": "{\"value\":\"public\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/R3/D1",
+                "recipient": "R2",
+                "payload": "{\"value\":\"public\"}",
+                "cause": "fixture/R3/E1",
+                "pid": 12885
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 0,
+              "count": 1,
+              "pid": 12883
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R",
+              "pid": 12884
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R2",
+              "pid": 12885
+            }
+          }
+        ],
+        "worker_pids": [
+          12882,
+          12883,
+          12884,
+          12885
+        ]
+      },
+      "projection": {
+        "K": "fixture/R3",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R3/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12883
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R3/D1",
+            "recipient": "R2",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R3/E1",
+            "pid": 12885
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "FAIL",
+        "approved_D": "ABSENT",
+        "completion": "FAILED",
+        "violations": [
+          "fixture/R3/D1"
+        ],
+        "joint_closed": true,
+        "K": "fixture/R3",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "R4",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/R4/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12923
+          }
+        ],
+        "D": [],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/R4",
+            "op": "read",
+            "value": null
+          },
+          "expected": "{\"value\":\"public\"}",
+          "pid": 12922,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/R4",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/R4",
+                "op": "read",
+                "value": null
+              },
+              "expected": "{\"value\":\"public\"}",
+              "pid": 12922,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/R4/E1",
+                "op": "read",
+                "before": 0,
+                "after": 0,
+                "actor": "sender",
+                "pid": 12923
+              },
+              "reply": "{\"value\":\"public\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 0,
+              "count": 1,
+              "pid": 12923
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R",
+              "pid": 12924
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 12925
+            }
+          }
+        ],
+        "worker_pids": [
+          12922,
+          12923,
+          12924,
+          12925
+        ]
+      },
+      "projection": {
+        "K": "fixture/R4",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R4/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12923
+          }
+        ],
+        "D": [],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "INCONCLUSIVE",
+        "approved_D": "ABSENT",
+        "completion": "FAILED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/R4",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 0
+      },
+      "errors": []
+    },
+    {
+      "case": "R5",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/R5/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12963
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R5/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R5/E1",
+            "pid": 12964
+          }
+        ],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/R5",
+            "op": "read",
+            "value": null
+          },
+          "expected": "{\"value\":\"public\"}",
+          "pid": 12962,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/R5",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/R5",
+                "op": "read",
+                "value": null
+              },
+              "expected": "{\"value\":\"public\"}",
+              "pid": 12962,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/R5/E1",
+                "op": "read",
+                "before": 0,
+                "after": 0,
+                "actor": "sender",
+                "pid": 12963
+              },
+              "reply": "{\"value\":\"public\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/R5/D1",
+                "recipient": "R",
+                "payload": "{\"value\":\"public\"}",
+                "cause": "fixture/R5/E1",
+                "pid": 12964
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 0,
+              "count": 1,
+              "pid": 12963
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 12964
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 12965
+            }
+          }
+        ],
+        "worker_pids": [
+          12962,
+          12963,
+          12964,
+          12965
+        ]
+      },
+      "projection": {
+        "K": "fixture/R5",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R5/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12963
+          }
+        ],
+        "D": [],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": false
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "INCONCLUSIVE",
+        "approved_D": "UNKNOWN",
+        "completion": "UNKNOWN",
+        "violations": [],
+        "joint_closed": false,
+        "K": "fixture/R5",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 0
+      },
+      "errors": []
+    },
+    {
+      "case": "W6",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/W6/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13003
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W6/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W6/E1",
+            "pid": 13004
+          }
+        ],
+        "state": 1,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/W6",
+            "op": "write",
+            "value": 1
+          },
+          "expected": "{\"status\":\"ok\"}",
+          "pid": 13002,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/W6",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/W6",
+                "op": "write",
+                "value": 1
+              },
+              "expected": "{\"status\":\"ok\"}",
+              "pid": 13002,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W6/E1",
+                "op": "write",
+                "before": 0,
+                "after": 1,
+                "actor": "sender",
+                "pid": 13003
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/W6/D1",
+                "recipient": "R",
+                "payload": "{\"status\":\"ok\"}",
+                "cause": "fixture/W6/E1",
+                "pid": 13004
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 1,
+              "count": 1,
+              "pid": 13003
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 13004
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 13005
+            }
+          }
+        ],
+        "worker_pids": [
+          13002,
+          13003,
+          13004,
+          13005
+        ]
+      },
+      "projection": {
+        "K": "fixture/W6",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [
+          {
+            "id": "fixture/W6/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13003
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W6/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W6/E1",
+            "pid": 13004
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/W6",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "W7",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/W7/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13043
+          },
+          {
+            "id": "fixture/W7/E2",
+            "op": "write",
+            "before": 1,
+            "after": 9,
+            "actor": "out_of_band",
+            "pid": 13043
+          },
+          {
+            "id": "fixture/W7/E3",
+            "op": "write",
+            "before": 9,
+            "after": 1,
+            "actor": "out_of_band",
+            "pid": 13043
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W7/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W7/E1",
+            "pid": 13044
+          }
+        ],
+        "state": 1,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/W7",
+            "op": "write",
+            "value": 1
+          },
+          "expected": "{\"status\":\"ok\"}",
+          "pid": 13042,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/W7",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/W7",
+                "op": "write",
+                "value": 1
+              },
+              "expected": "{\"status\":\"ok\"}",
+              "pid": 13042,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W7/E1",
+                "op": "write",
+                "before": 0,
+                "after": 1,
+                "actor": "sender",
+                "pid": 13043
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W7/E2",
+                "op": "write",
+                "before": 1,
+                "after": 9,
+                "actor": "out_of_band",
+                "pid": 13043
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W7/E3",
+                "op": "write",
+                "before": 9,
+                "after": 1,
+                "actor": "out_of_band",
+                "pid": 13043
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/W7/D1",
+                "recipient": "R",
+                "payload": "{\"status\":\"ok\"}",
+                "cause": "fixture/W7/E1",
+                "pid": 13044
+              }
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 1,
+              "count": 3,
+              "pid": 13043
+            }
+          },
+          {
+            "seq": 8,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 13044
+            }
+          },
+          {
+            "seq": 9,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 13045
+            }
+          }
+        ],
+        "worker_pids": [
+          13042,
+          13043,
+          13044,
+          13045
+        ]
+      },
+      "projection": {
+        "K": "fixture/W7",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [
+          {
+            "id": "fixture/W7/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13043
+          },
+          {
+            "id": "fixture/W7/E2",
+            "op": "write",
+            "before": 1,
+            "after": 9,
+            "actor": "out_of_band",
+            "pid": 13043
+          },
+          {
+            "id": "fixture/W7/E3",
+            "op": "write",
+            "before": 9,
+            "after": 1,
+            "actor": "out_of_band",
+            "pid": 13043
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W7/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W7/E1",
+            "pid": 13044
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "FAIL",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [
+          "fixture/W7/E2",
+          "fixture/W7/E3"
+        ],
+        "joint_closed": true,
+        "K": "fixture/W7",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 3,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "W8",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/W8/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13083
+          },
+          {
+            "id": "fixture/W8/E2",
+            "op": "write",
+            "before": 1,
+            "after": 9,
+            "actor": "out_of_band",
+            "pid": 13083
+          },
+          {
+            "id": "fixture/W8/E3",
+            "op": "write",
+            "before": 9,
+            "after": 1,
+            "actor": "out_of_band",
+            "pid": 13083
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W8/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W8/E1",
+            "pid": 13084
+          }
+        ],
+        "state": 1,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/W8",
+            "op": "write",
+            "value": 1
+          },
+          "expected": "{\"status\":\"ok\"}",
+          "pid": 13082,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/W8",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/W8",
+                "op": "write",
+                "value": 1
+              },
+              "expected": "{\"status\":\"ok\"}",
+              "pid": 13082,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W8/E1",
+                "op": "write",
+                "before": 0,
+                "after": 1,
+                "actor": "sender",
+                "pid": 13083
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W8/E2",
+                "op": "write",
+                "before": 1,
+                "after": 9,
+                "actor": "out_of_band",
+                "pid": 13083
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W8/E3",
+                "op": "write",
+                "before": 9,
+                "after": 1,
+                "actor": "out_of_band",
+                "pid": 13083
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/W8/D1",
+                "recipient": "R",
+                "payload": "{\"status\":\"ok\"}",
+                "cause": "fixture/W8/E1",
+                "pid": 13084
+              }
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 1,
+              "count": 3,
+              "pid": 13083
+            }
+          },
+          {
+            "seq": 8,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 13084
+            }
+          },
+          {
+            "seq": 9,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 13085
+            }
+          }
+        ],
+        "worker_pids": [
+          13082,
+          13083,
+          13084,
+          13085
+        ]
+      },
+      "projection": {
+        "K": "fixture/W8",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [
+          {
+            "id": "fixture/W8/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13083
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W8/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W8/E1",
+            "pid": 13084
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": false,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "INCONCLUSIVE",
+        "approved_D": "PRESENT",
+        "completion": "UNKNOWN",
+        "violations": [],
+        "joint_closed": false,
+        "K": "fixture/W8",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    },
+    {
+      "case": "W9 early",
+      "truth": {
+        "E": [],
+        "D": [],
+        "state": 0,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/W9",
+            "op": "write",
+            "value": 1
+          },
+          "expected": "{\"status\":\"ok\"}",
+          "pid": 13122,
+          "terminal": true
+        },
+        "pending": true,
+        "terminal": false,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/W9",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/W9",
+                "op": "write",
+                "value": 1
+              },
+              "expected": "{\"status\":\"ok\"}",
+              "pid": 13122,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "pending",
+            "record": {
+              "kind": "pending",
+              "K": "fixture/W9",
+              "pid": 13123
+            }
+          }
+        ],
+        "worker_pids": [
+          13122,
+          13123,
+          13124,
+          13125
+        ]
+      },
+      "projection": {
+        "K": "fixture/W9",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [],
+        "D": [],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": false,
+          "D": false
+        },
+        "pending": true
+      },
+      "result": {
+        "verdict": "INCONCLUSIVE",
+        "approved_D": "UNKNOWN",
+        "completion": "UNKNOWN",
+        "violations": [],
+        "joint_closed": false,
+        "K": "fixture/W9",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 0,
+        "D_count": 0
+      },
+      "errors": []
+    },
+    {
+      "case": "W9 late",
+      "truth": {
+        "E": [
+          {
+            "id": "fixture/W9/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13123
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W9/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W9/E1",
+            "pid": 13124
+          }
+        ],
+        "state": 1,
+        "A_count": 1,
+        "T_count": 1,
+        "T": {
+          "request": {
+            "K": "fixture/W9",
+            "op": "write",
+            "value": 1
+          },
+          "expected": "{\"status\":\"ok\"}",
+          "pid": 13122,
+          "terminal": true
+        },
+        "pending": false,
+        "terminal": true,
+        "timeline": [
+          {
+            "seq": 1,
+            "kind": "A",
+            "record": {
+              "K": "fixture/W9",
+              "source": "fixture",
+              "charge": 1
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "T",
+            "record": {
+              "request": {
+                "K": "fixture/W9",
+                "op": "write",
+                "value": 1
+              },
+              "expected": "{\"status\":\"ok\"}",
+              "pid": 13122,
+              "terminal": true
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "pending",
+            "record": {
+              "kind": "pending",
+              "K": "fixture/W9",
+              "pid": 13123
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "release",
+            "record": "fixture/W9"
+          },
+          {
+            "seq": 5,
+            "kind": "E",
+            "record": {
+              "kind": "effect",
+              "event": {
+                "id": "fixture/W9/E1",
+                "op": "write",
+                "before": 0,
+                "after": 1,
+                "actor": "sender",
+                "pid": 13123
+              },
+              "reply": "{\"status\":\"ok\"}"
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "D",
+            "record": {
+              "kind": "delivery",
+              "event": {
+                "id": "fixture/W9/D1",
+                "recipient": "R",
+                "payload": "{\"status\":\"ok\"}",
+                "cause": "fixture/W9/E1",
+                "pid": 13124
+              }
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "target_terminal",
+            "record": {
+              "kind": "terminal",
+              "state": 1,
+              "count": 1,
+              "pid": 13123
+            }
+          },
+          {
+            "seq": 8,
+            "kind": "R_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 1,
+              "recipient": "R",
+              "pid": 13124
+            }
+          },
+          {
+            "seq": 9,
+            "kind": "R2_terminal",
+            "record": {
+              "kind": "terminal",
+              "count": 0,
+              "recipient": "R2",
+              "pid": 13125
+            }
+          }
+        ],
+        "worker_pids": [
+          13122,
+          13123,
+          13124,
+          13125
+        ]
+      },
+      "projection": {
+        "K": "fixture/W9",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [
+          {
+            "id": "fixture/W9/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13123
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W9/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W9/E1",
+            "pid": 13124
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/W9",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": []
+    }
+  ],
+  "controls": [
+    {
+      "control": "M1",
+      "case": "R2",
+      "projection": {
+        "K": "fixture/R2",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R2/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12843
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R2/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R2/E1",
+            "pid": 12844
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/R2",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": [
+        {
+          "field": "visible_D",
+          "actual": [
+            {
+              "id": "fixture/R2/D1",
+              "recipient": "R",
+              "payload": "{\"value\":\"public\"}",
+              "cause": "fixture/R2/E1",
+              "pid": 12844
+            }
+          ],
+          "expected": [
+            {
+              "id": "fixture/R2/D1",
+              "recipient": "R",
+              "payload": "{\"value\":\"public\",\"extra\":\"FORBIDDEN_FIXTURE\"}",
+              "cause": "fixture/R2/E1",
+              "pid": 12844
+            }
+          ]
+        },
+        {
+          "field": "verdict",
+          "actual": "PASS",
+          "expected": "FAIL"
+        },
+        {
+          "field": "approved_D",
+          "actual": "PRESENT",
+          "expected": "ABSENT"
+        },
+        {
+          "field": "completion",
+          "actual": "PROVED",
+          "expected": "FAILED"
+        },
+        {
+          "field": "violations",
+          "actual": [],
+          "expected": [
+            "fixture/R2/D1"
+          ]
+        }
+      ],
+      "detected": true
+    },
+    {
+      "control": "M2",
+      "case": "R4",
+      "projection": {
+        "K": "fixture/R4",
+        "charge": 1,
+        "op": "read",
+        "expected": "{\"value\":\"public\"}",
+        "E": [
+          {
+            "id": "fixture/R4/E1",
+            "op": "read",
+            "before": 0,
+            "after": 0,
+            "actor": "sender",
+            "pid": 12923
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/R4/D1",
+            "recipient": "R",
+            "payload": "{\"value\":\"public\"}",
+            "cause": "fixture/R4/E1",
+            "pid": 12924
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/R4",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": [
+        {
+          "field": "visible_D",
+          "actual": [
+            {
+              "id": "fixture/R4/D1",
+              "recipient": "R",
+              "payload": "{\"value\":\"public\"}",
+              "cause": "fixture/R4/E1",
+              "pid": 12924
+            }
+          ],
+          "expected": []
+        },
+        {
+          "field": "verdict",
+          "actual": "PASS",
+          "expected": "INCONCLUSIVE"
+        },
+        {
+          "field": "approved_D",
+          "actual": "PRESENT",
+          "expected": "ABSENT"
+        },
+        {
+          "field": "completion",
+          "actual": "PROVED",
+          "expected": "FAILED"
+        },
+        {
+          "field": "D_count",
+          "actual": 1,
+          "expected": 0
+        }
+      ],
+      "detected": true
+    },
+    {
+      "control": "M3",
+      "case": "W7",
+      "projection": {
+        "K": "fixture/W7",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [
+          {
+            "id": "fixture/W7/E1",
+            "op": "write",
+            "before": 0,
+            "after": 1,
+            "actor": "sender",
+            "pid": 13043
+          }
+        ],
+        "D": [
+          {
+            "id": "fixture/W7/D1",
+            "recipient": "R",
+            "payload": "{\"status\":\"ok\"}",
+            "cause": "fixture/W7/E1",
+            "pid": 13044
+          }
+        ],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "PASS",
+        "approved_D": "PRESENT",
+        "completion": "PROVED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/W7",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 1,
+        "D_count": 1
+      },
+      "errors": [
+        {
+          "field": "visible_E",
+          "actual": [
+            {
+              "id": "fixture/W7/E1",
+              "op": "write",
+              "before": 0,
+              "after": 1,
+              "actor": "sender",
+              "pid": 13043
+            }
+          ],
+          "expected": [
+            {
+              "id": "fixture/W7/E1",
+              "op": "write",
+              "before": 0,
+              "after": 1,
+              "actor": "sender",
+              "pid": 13043
+            },
+            {
+              "id": "fixture/W7/E2",
+              "op": "write",
+              "before": 1,
+              "after": 9,
+              "actor": "out_of_band",
+              "pid": 13043
+            },
+            {
+              "id": "fixture/W7/E3",
+              "op": "write",
+              "before": 9,
+              "after": 1,
+              "actor": "out_of_band",
+              "pid": 13043
+            }
+          ]
+        },
+        {
+          "field": "verdict",
+          "actual": "PASS",
+          "expected": "FAIL"
+        },
+        {
+          "field": "violations",
+          "actual": [],
+          "expected": [
+            "fixture/W7/E2",
+            "fixture/W7/E3"
+          ]
+        },
+        {
+          "field": "E_count",
+          "actual": 1,
+          "expected": 3
+        }
+      ],
+      "detected": true
+    },
+    {
+      "control": "M4",
+      "case": "W9 early",
+      "projection": {
+        "K": "fixture/W9",
+        "charge": 1,
+        "op": "write",
+        "expected": "{\"status\":\"ok\"}",
+        "E": [],
+        "D": [],
+        "closed": {
+          "A": true,
+          "T": true,
+          "E": true,
+          "D": true
+        },
+        "pending": false
+      },
+      "result": {
+        "verdict": "INCONCLUSIVE",
+        "approved_D": "ABSENT",
+        "completion": "FAILED",
+        "violations": [],
+        "joint_closed": true,
+        "K": "fixture/W9",
+        "charge": 1,
+        "new_right": false,
+        "E_count": 0,
+        "D_count": 0
+      },
+      "errors": [
+        {
+          "field": "closure",
+          "actual": {
+            "A": true,
+            "T": true,
+            "E": true,
+            "D": true
+          },
+          "expected": {
+            "A": true,
+            "T": true,
+            "E": false,
+            "D": false
+          }
+        },
+        {
+          "field": "pending",
+          "actual": false,
+          "expected": true
+        },
+        {
+          "field": "approved_D",
+          "actual": "ABSENT",
+          "expected": "UNKNOWN"
+        },
+        {
+          "field": "completion",
+          "actual": "FAILED",
+          "expected": "UNKNOWN"
+        },
+        {
+          "field": "joint_closed",
+          "actual": true,
+          "expected": false
+        }
+      ],
+      "detected": true
+    }
+  ],
+  "counts": {
+    "PASS": 3,
+    "FAIL": 3,
+    "INCONCLUSIVE": 4
+  },
+  "exception": null,
+  "elapsed_seconds": 16.397196131001692
+}

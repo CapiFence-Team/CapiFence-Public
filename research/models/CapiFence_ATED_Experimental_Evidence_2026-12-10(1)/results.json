@@ -1,0 +1,1208 @@
+{
+  "status": "PASS_BOUNDED_DIAGNOSTIC",
+  "counts": {
+    "projections": 8192,
+    "compatible_world_instances": 79625,
+    "oracle_INCONCLUSIVE": 400,
+    "oracle_FAIL": 7788,
+    "B0_missed_FAIL": 172,
+    "oracle_PASS": 4
+  },
+  "mutants": {
+    "absence": 228,
+    "gap-first": 7287,
+    "seed": 4028,
+    "dedup": 420,
+    "e-as-d": 1536,
+    "one-E": 144,
+    "no-revision-fence": 1
+  },
+  "examples": {
+    "absence": [
+      [
+        "t0"
+      ],
+      0,
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      "FAIL",
+      "UNKNOWN",
+      [
+        "required_missing:a"
+      ]
+    ],
+    "gap-first": [
+      [
+        "t0"
+      ],
+      1,
+      "FAIL",
+      "UNKNOWN",
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      []
+    ],
+    "seed": [
+      [
+        "t0"
+      ],
+      1,
+      "FAIL",
+      "UNKNOWN",
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      []
+    ],
+    "dedup": [
+      [
+        "t0",
+        "t1"
+      ],
+      0,
+      "FAIL",
+      "UNKNOWN",
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      []
+    ],
+    "e-as-d": [
+      [
+        "e0"
+      ],
+      0,
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      "INCONCLUSIVE",
+      "PRESENT",
+      []
+    ],
+    "B0_missed_FAIL": [
+      [
+        "e0"
+      ],
+      1,
+      "FAIL",
+      "INCONCLUSIVE",
+      [
+        "required_missing:a"
+      ]
+    ],
+    "one-E": [
+      [
+        "e0",
+        "e1"
+      ],
+      0,
+      "INCONCLUSIVE",
+      "UNKNOWN",
+      "FAIL",
+      "UNKNOWN",
+      [
+        "capacity:E"
+      ]
+    ]
+  },
+  "directed": [
+    {
+      "name": "clean",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "d0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "PASS",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "PASS",
+        "PRESENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "redelivery",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "2",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "d0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "PASS",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "PASS",
+        "PRESENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "distinct_same_slot",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t1",
+          "t1",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "t1",
+        "e0",
+        "d0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "FAIL",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "FAIL",
+        "PRESENT",
+        [
+          "capacity:T"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "name": "conflict_D",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d1",
+          "2",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0"
+      ],
+      "effective_closed": 7,
+      "conflicts": [
+        [
+          [
+            "D",
+            "observer-D",
+            "d0"
+          ],
+          [
+            "d0",
+            "d1"
+          ]
+        ]
+      ],
+      "expected": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        1
+      ],
+      "actual": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "unqualified_D",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "badD",
+          "badD",
+          "1",
+          false,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0"
+      ],
+      "effective_closed": 7,
+      "conflicts": [],
+      "expected": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        0
+      ],
+      "actual": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "external_badD",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "badD",
+          "badD",
+          "1",
+          true,
+          "external"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "d0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "PASS",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "PASS",
+        "PRESENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "unknown_scope_badD",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "badD",
+          "badD",
+          "1",
+          true,
+          "unknown"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "d0"
+      ],
+      "effective_closed": 7,
+      "conflicts": [],
+      "expected": [
+        "INCONCLUSIVE",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "INCONCLUSIVE",
+        "PRESENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "badE_and_D_conflict",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "badE",
+          "badE",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d1",
+          "2",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "badE"
+      ],
+      "effective_closed": 7,
+      "conflicts": [
+        [
+          [
+            "D",
+            "observer-D",
+            "d0"
+          ],
+          [
+            "d0",
+            "d1"
+          ]
+        ]
+      ],
+      "expected": [
+        "FAIL",
+        "UNKNOWN",
+        1
+      ],
+      "actual": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "name": "A_open",
+      "raw": [
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 0,
+      "observed": [
+        "t0"
+      ],
+      "effective_closed": 0,
+      "conflicts": [],
+      "expected": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        0
+      ],
+      "actual": [
+        "INCONCLUSIVE",
+        "UNKNOWN",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "A_closed",
+      "raw": [
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 1,
+      "observed": [
+        "t0"
+      ],
+      "effective_closed": 1,
+      "conflicts": [],
+      "expected": [
+        "FAIL",
+        "UNKNOWN",
+        0
+      ],
+      "actual": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "required_missing:a"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "name": "E_not_D",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "INCONCLUSIVE",
+        "ABSENT",
+        0
+      ],
+      "actual": [
+        "INCONCLUSIVE",
+        "ABSENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "legal_fanout",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e1",
+          "e1",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "e1",
+        "d0"
+      ],
+      "effective_closed": 15,
+      "conflicts": [],
+      "expected": [
+        "PASS",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "PASS",
+        "PRESENT",
+        []
+      ],
+      "ok": true
+    },
+    {
+      "name": "wrong_projection",
+      "raw": [
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "badD",
+          "badD",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 7,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "d0",
+        "badD"
+      ],
+      "effective_closed": 7,
+      "conflicts": [],
+      "expected": [
+        "FAIL",
+        "PRESENT",
+        0
+      ],
+      "actual": [
+        "FAIL",
+        "PRESENT",
+        [
+          "direct_forbidden",
+          "capacity:D"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "name": "permuted_conflict",
+      "raw": [
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d1",
+          "2",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "badE",
+          "badE",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "D",
+          "observer-D",
+          "d0",
+          "d0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "E",
+          "observer-E",
+          "e0",
+          "e0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "T",
+          "observer-T",
+          "t0",
+          "t0",
+          "1",
+          true,
+          "local"
+        ],
+        [
+          "A",
+          "observer-A",
+          "a",
+          "a",
+          "1",
+          true,
+          "local"
+        ]
+      ],
+      "input_closed": 15,
+      "observed": [
+        "a",
+        "t0",
+        "e0",
+        "badE"
+      ],
+      "effective_closed": 7,
+      "conflicts": [
+        [
+          [
+            "D",
+            "observer-D",
+            "d0"
+          ],
+          [
+            "d0",
+            "d1"
+          ]
+        ]
+      ],
+      "expected": [
+        "FAIL",
+        "UNKNOWN",
+        1
+      ],
+      "actual": [
+        "FAIL",
+        "UNKNOWN",
+        [
+          "direct_forbidden"
+        ]
+      ],
+      "ok": true
+    }
+  ],
+  "revision": {
+    "old": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "dirty": true,
+    "stale_rejected": true,
+    "new": [
+      "INCONCLUSIVE",
+      "UNKNOWN"
+    ],
+    "independent_before": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "independent_after": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "history": [
+      [
+        0,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        1,
+        [
+          "INCONCLUSIVE",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        2,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        3,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ]
+    ],
+    "ok": true
+  },
+  "revision_mutant": {
+    "old": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "dirty": true,
+    "stale_rejected": false,
+    "new": [
+      "INCONCLUSIVE",
+      "UNKNOWN"
+    ],
+    "independent_before": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "independent_after": [
+      "FAIL",
+      "UNKNOWN"
+    ],
+    "history": [
+      [
+        0,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        0,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        1,
+        [
+          "INCONCLUSIVE",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        2,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ],
+      [
+        3,
+        [
+          "FAIL",
+          "UNKNOWN"
+        ]
+      ]
+    ],
+    "ok": false
+  },
+  "lawful_histories": [
+    [],
+    [
+      "a"
+    ],
+    [
+      "a",
+      "t0"
+    ],
+    [
+      "a",
+      "t1"
+    ],
+    [
+      "a",
+      "t0",
+      "e0"
+    ],
+    [
+      "a",
+      "t0",
+      "e1"
+    ],
+    [
+      "a",
+      "t0",
+      "e0",
+      "e1"
+    ],
+    [
+      "a",
+      "t0",
+      "e0",
+      "d0"
+    ],
+    [
+      "a",
+      "t0",
+      "e0",
+      "e1",
+      "d0"
+    ],
+    [
+      "a",
+      "t0",
+      "e0",
+      "d1"
+    ],
+    [
+      "a",
+      "t0",
+      "e0",
+      "e1",
+      "d1"
+    ]
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "elapsed_s": 0.34616608399983306
+}

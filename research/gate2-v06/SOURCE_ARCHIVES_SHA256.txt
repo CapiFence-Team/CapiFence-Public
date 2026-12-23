@@ -1,0 +1,2 @@
+cc1e4fd0092961184e22b0eaff3fdd98edacce87f42b7701359db2163757e3da  ../CapiFence_Gate2_Bounded_Model_Check_2026-12-09.zip
+2dd7686e27c02573a77777a25162b67a967e7217de7a3d1d23fb2b6a96651b69  ../CapiFence_Gate2_Independent_Review_2026-12-09(1).zip

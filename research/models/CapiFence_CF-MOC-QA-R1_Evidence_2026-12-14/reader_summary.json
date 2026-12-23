@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "single": 22620,
+    "bundle": 4680,
+    "invalid": 8,
+    "mutant": 5
+  },
+  "stats": {
+    "empty_eligible": 1554,
+    "redundant": 5826,
+    "harmful_exclusion": 6516,
+    "legitimate_exclusion": 6516,
+    "unknown_exclusion": 6516,
+    "mixed_H_L": 1522,
+    "equal_bundle": 1554
+  },
+  "reader": "separate same-author bit-mask record checker",
+  "status": "PASS"
+}

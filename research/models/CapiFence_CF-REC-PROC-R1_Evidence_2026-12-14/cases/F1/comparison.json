@@ -1,0 +1,110 @@
+{
+  "base": "F1",
+  "calibrated": true,
+  "execution": {
+    "checkpoint": {
+      "checkpoint": "before_commit",
+      "k": "tenant-test/intent-test/0"
+    },
+    "kill_verified": true,
+    "returncode": -9
+  },
+  "id": "F1",
+  "mismatches": [],
+  "mutant": "none",
+  "pass": true,
+  "post": {
+    "c": [
+      0,
+      0
+    ],
+    "effects_exact": true,
+    "external_marker": 0,
+    "generation": 0,
+    "history": [
+      "RESERVE"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "RESERVED",
+    "r": [
+      0,
+      0
+    ],
+    "raw_effects": [],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "RESERVED",
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slots": 1,
+    "target": 0,
+    "target_integrity": "ok"
+  },
+  "pre": {
+    "c": [
+      0,
+      0
+    ],
+    "effects_exact": true,
+    "external_marker": 0,
+    "generation": 0,
+    "history": [
+      "RESERVE"
+    ],
+    "history_exact": true,
+    "identity_ok": true,
+    "ledger_integrity": "ok",
+    "phase": "RESERVED",
+    "r": [
+      0,
+      0
+    ],
+    "raw_effects": [],
+    "raw_history": [
+      [
+        "tenant-test/intent-test/0",
+        "RESERVE"
+      ]
+    ],
+    "raw_slots": [
+      [
+        "tenant-test/intent-test/0",
+        "synthetic-exact-X",
+        "RESERVED",
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slots": 1,
+    "target": 0,
+    "target_integrity": "ok"
+  },
+  "recovery": {
+    "admitted_new": false,
+    "continuity": true,
+    "decision": "NO_RIGHT_HOLD",
+    "observed_generation": 0,
+    "observed_phase": "RESERVED",
+    "reason": "RESTART_NO_LIVE_LATCH",
+    "right": false
+  },
+  "recovery_returncode": 0
+}

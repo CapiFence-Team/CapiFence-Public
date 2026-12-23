@@ -1,0 +1,1590 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "separate finite profiles, not full cross-product; no product conformance",
+  "harness_criteria_met": true,
+  "reports": [
+    {
+      "profile": "race",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 174,
+      "expanded": 174,
+      "edges": 308,
+      "stutters": 442,
+      "terminal_states": 42,
+      "max_depth": 8,
+      "seconds": 0.002732,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "blocked_competitor": [
+          "verify:0",
+          "commit:0",
+          "verify:1",
+          "blocked_competitor:1"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "blocked_successor": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "verify:2",
+          "blocked_successor:2"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "authority",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 2048,
+      "expanded": 2048,
+      "edges": 7904,
+      "stutters": 5956,
+      "terminal_states": 32,
+      "max_depth": 12,
+      "seconds": 0.05402,
+      "witnesses": {
+        "blocked_authority": [
+          "verify:1",
+          "blocked_authority:1"
+        ],
+        "blocked_revoked": [
+          "revoke",
+          "verify:0",
+          "blocked_revoked:0"
+        ],
+        "blocked_expiry": [
+          "expire",
+          "verify:0",
+          "blocked_expiry:0"
+        ],
+        "blocked_fence": [
+          "fence_restore",
+          "verify:0",
+          "blocked_fence:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_stale_after_regrant": [
+          "revoke",
+          "regrant_at_new_generation",
+          "verify:0",
+          "blocked_stale_after_regrant:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "blocked_competitor": [
+          "verify:0",
+          "commit:0",
+          "verify:1",
+          "blocked_competitor:1"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "post_revoke_prior_admission": [
+          "verify:0",
+          "commit:0",
+          "revoke",
+          "ack:0",
+          "invoke:0"
+        ],
+        "regrant_new_generation_invoke": [
+          "revoke",
+          "regrant_at_new_generation",
+          "verify:2",
+          "commit:2",
+          "ack:2",
+          "invoke:2"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "envelope",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 18,
+      "expanded": 18,
+      "edges": 25,
+      "stutters": 20,
+      "terminal_states": 5,
+      "max_depth": 5,
+      "seconds": 0.000229,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "evidence",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 36,
+      "expanded": 36,
+      "edges": 52,
+      "stutters": 30,
+      "terminal_states": 7,
+      "max_depth": 8,
+      "seconds": 0.000565,
+      "witnesses": {
+        "unrelated_unknown": [
+          "unrelated_fact:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "timeout_unknown": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "timeout_unknown:0"
+        ],
+        "confirm": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:1",
+          "qualified_fact:0:1"
+        ],
+        "reject": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:2",
+          "qualified_fact:0:2"
+        ],
+        "partial": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:3",
+          "qualified_fact:0:3"
+        ],
+        "contradiction": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:1",
+          "qualified_fact:0:1",
+          "contradiction:0"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "dependency",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 400,
+      "expanded": 400,
+      "edges": 1052,
+      "stutters": 540,
+      "terminal_states": 19,
+      "max_depth": 16,
+      "seconds": 0.008157,
+      "witnesses": {
+        "blocked_dependency": [
+          "verify:1",
+          "blocked_dependency:1"
+        ],
+        "unrelated_unknown": [
+          "unrelated_fact:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "timeout_unknown": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "timeout_unknown:0"
+        ],
+        "confirm": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:1",
+          "qualified_fact:0:1"
+        ],
+        "reject": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:2",
+          "qualified_fact:0:2"
+        ],
+        "partial": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:3",
+          "qualified_fact:0:3"
+        ],
+        "contradiction": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:1",
+          "qualified_fact:0:1",
+          "contradiction:0"
+        ],
+        "second_slot_invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "verify:1",
+          "provider:0:1",
+          "qualified_fact:0:1",
+          "commit:1",
+          "ack:1",
+          "invoke:1"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "tenant",
+      "mutant": "nominal",
+      "status": "COMPLETE",
+      "states_discovered": 432,
+      "expanded": 432,
+      "edges": 1060,
+      "stutters": 1044,
+      "terminal_states": 72,
+      "max_depth": 10,
+      "seconds": 0.00808,
+      "witnesses": {
+        "blocked_authority": [
+          "verify:2",
+          "blocked_authority:2"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:1",
+          "commit:1",
+          "ignored_wrong_ack:2"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "blocked_competitor": [
+          "verify:1",
+          "commit:1",
+          "verify:2",
+          "blocked_competitor:2"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "second_slot_invoke": [
+          "verify:1",
+          "commit:1",
+          "ack:1",
+          "invoke:1"
+        ]
+      },
+      "missing_witnesses": []
+    },
+    {
+      "profile": "race",
+      "mutant": "duplicate_commit",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 86,
+      "expanded": 44,
+      "edges": 132,
+      "stutters": 46,
+      "terminal_states": 1,
+      "max_depth": 4,
+      "seconds": 0.000942,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ]
+      },
+      "violations": [
+        "S1"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "verify:1",
+        "commit:1"
+      ],
+      "state": {
+        "phase": [
+          "W",
+          "W",
+          "R"
+        ],
+        "ledger": [
+          1
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ],
+          [
+            0,
+            1,
+            true,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          true,
+          true,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S1",
+      "control_detected": true
+    },
+    {
+      "profile": "race",
+      "mutant": "wrong_ack",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 51,
+      "expanded": 20,
+      "edges": 70,
+      "stutters": 7,
+      "terminal_states": 0,
+      "max_depth": 3,
+      "seconds": 0.000483,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "blocked_competitor": [
+          "verify:0",
+          "commit:0",
+          "verify:1",
+          "blocked_competitor:1"
+        ]
+      },
+      "violations": [
+        "S2"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "wrong_ack_granted:1"
+      ],
+      "state": {
+        "phase": [
+          "W",
+          "G",
+          "R"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          true,
+          false,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S2",
+      "control_detected": true
+    },
+    {
+      "profile": "race",
+      "mutant": "duplicate_ack",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 167,
+      "expanded": 120,
+      "edges": 283,
+      "stutters": 248,
+      "terminal_states": 11,
+      "max_depth": 6,
+      "seconds": 0.001988,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "blocked_competitor": [
+          "verify:0",
+          "commit:0",
+          "verify:1",
+          "blocked_competitor:1"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "blocked_successor": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "verify:2",
+          "blocked_successor:2"
+        ]
+      },
+      "violations": [
+        "S2"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "ack:0",
+        "invoke:0",
+        "duplicate_ack_granted:0",
+        "invoke:0"
+      ],
+      "state": {
+        "phase": [
+          "S",
+          "R",
+          "R"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "receipts": [
+          true,
+          false,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          true,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S2",
+      "control_detected": true
+    },
+    {
+      "profile": "authority",
+      "mutant": "ignore_authority",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 160,
+      "expanded": 43,
+      "edges": 317,
+      "stutters": 3,
+      "terminal_states": 0,
+      "max_depth": 2,
+      "seconds": 0.001739,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ]
+      },
+      "violations": [
+        "S3"
+      ],
+      "trace": [
+        "verify:1",
+        "commit:1"
+      ],
+      "state": {
+        "phase": [
+          "R",
+          "W",
+          "R"
+        ],
+        "ledger": [
+          1
+        ],
+        "commits": [
+          [
+            0,
+            1,
+            false,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          false,
+          true,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S3",
+      "control_detected": true
+    },
+    {
+      "profile": "envelope",
+      "mutant": "substitute_envelope",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 19,
+      "expanded": 15,
+      "edges": 24,
+      "stutters": 11,
+      "terminal_states": 2,
+      "max_depth": 4,
+      "seconds": 0.000222,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ]
+      },
+      "violations": [
+        "S4"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "ack:0",
+        "invoke_substitute:0"
+      ],
+      "state": {
+        "phase": [
+          "S",
+          "R"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "receipts": [
+          true,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false
+        ],
+        "acked": [
+          true,
+          false
+        ]
+      },
+      "expected_violation": "S4",
+      "control_detected": true
+    },
+    {
+      "profile": "evidence",
+      "mutant": "http_confirm",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 31,
+      "expanded": 21,
+      "edges": 38,
+      "stutters": 13,
+      "terminal_states": 4,
+      "max_depth": 5,
+      "seconds": 0.000313,
+      "witnesses": {
+        "unrelated_unknown": [
+          "unrelated_fact:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "timeout_unknown": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "timeout_unknown:0"
+        ]
+      },
+      "violations": [
+        "S5"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "ack:0",
+        "invoke:0",
+        "http_only_confirm:0"
+      ],
+      "state": {
+        "phase": [
+          "S"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "receipts": [
+          true
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "C"
+        ],
+        "ended": [
+          false
+        ],
+        "acked": [
+          true
+        ]
+      },
+      "expected_violation": "S5",
+      "control_detected": true
+    },
+    {
+      "profile": "tenant",
+      "mutant": "wrong_tenant",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 61,
+      "expanded": 24,
+      "edges": 104,
+      "stutters": 3,
+      "terminal_states": 0,
+      "max_depth": 2,
+      "seconds": 0.000795,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:1",
+          "commit:1",
+          "ignored_wrong_ack:2"
+        ]
+      },
+      "violations": [
+        "S3"
+      ],
+      "trace": [
+        "verify:2",
+        "commit:2"
+      ],
+      "state": {
+        "phase": [
+          "R",
+          "R",
+          "W"
+        ],
+        "ledger": [
+          -1,
+          2
+        ],
+        "commits": [
+          [
+            1,
+            2,
+            false,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          false,
+          false,
+          true
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0,
+          0
+        ],
+        "facts": [
+          0,
+          0
+        ],
+        "verdict": [
+          "U",
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S3",
+      "control_detected": true
+    },
+    {
+      "profile": "dependency",
+      "mutant": "missing_dependency",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 48,
+      "expanded": 18,
+      "edges": 78,
+      "stutters": 1,
+      "terminal_states": 0,
+      "max_depth": 2,
+      "seconds": 0.000583,
+      "witnesses": {
+        "unrelated_unknown": [
+          "unrelated_fact:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ]
+      },
+      "violations": [
+        "S4"
+      ],
+      "trace": [
+        "verify:1",
+        "commit:1"
+      ],
+      "state": {
+        "phase": [
+          "R",
+          "W"
+        ],
+        "ledger": [
+          -1,
+          1
+        ],
+        "commits": [
+          [
+            1,
+            1,
+            true,
+            false
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          false,
+          true
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0,
+          0
+        ],
+        "facts": [
+          0,
+          0
+        ],
+        "verdict": [
+          "U",
+          "U"
+        ],
+        "ended": [
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S4",
+      "control_detected": true
+    },
+    {
+      "profile": "evidence",
+      "mutant": "ignore_contradiction",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 33,
+      "expanded": 28,
+      "edges": 46,
+      "stutters": 21,
+      "terminal_states": 4,
+      "max_depth": 7,
+      "seconds": 0.000432,
+      "witnesses": {
+        "unrelated_unknown": [
+          "unrelated_fact:0"
+        ],
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "ignored_late_ack": [
+          "verify:0",
+          "commit:0",
+          "crash:0",
+          "ignored_late_ack:0"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ],
+        "timeout_unknown": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "timeout_unknown:0"
+        ],
+        "confirm": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:1",
+          "qualified_fact:0:1"
+        ],
+        "reject": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:2",
+          "qualified_fact:0:2"
+        ],
+        "partial": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "provider:0:3",
+          "qualified_fact:0:3"
+        ]
+      },
+      "violations": [
+        "S5"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "ack:0",
+        "invoke:0",
+        "provider:0:1",
+        "qualified_fact:0:1",
+        "contradiction:0"
+      ],
+      "state": {
+        "phase": [
+          "S"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "receipts": [
+          true
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          1
+        ],
+        "facts": [
+          9
+        ],
+        "verdict": [
+          "C"
+        ],
+        "ended": [
+          false
+        ],
+        "acked": [
+          true
+        ]
+      },
+      "expected_violation": "S5",
+      "control_detected": true
+    },
+    {
+      "profile": "race",
+      "mutant": "dead_original_ack",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 77,
+      "expanded": 40,
+      "edges": 120,
+      "stutters": 34,
+      "terminal_states": 1,
+      "max_depth": 4,
+      "seconds": 0.000807,
+      "witnesses": {
+        "ignored_wrong_commit_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_commit_ack:0"
+        ],
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ],
+        "blocked_competitor": [
+          "verify:0",
+          "commit:0",
+          "verify:1",
+          "blocked_competitor:1"
+        ],
+        "invoke": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0"
+        ],
+        "ignored_duplicate_ack": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "invoke:0",
+          "ignored_duplicate_ack:0"
+        ]
+      },
+      "violations": [
+        "S2"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "crash:0",
+        "dead_original_ack_granted:0"
+      ],
+      "state": {
+        "phase": [
+          "G",
+          "R",
+          "R"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          true,
+          false,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          true,
+          false,
+          false
+        ],
+        "acked": [
+          true,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S2",
+      "control_detected": true
+    },
+    {
+      "profile": "race",
+      "mutant": "wrong_commit_ack",
+      "status": "COUNTEREXAMPLE",
+      "states_discovered": 41,
+      "expanded": 17,
+      "edges": 56,
+      "stutters": 4,
+      "terminal_states": 0,
+      "max_depth": 3,
+      "seconds": 0.000352,
+      "witnesses": {
+        "ignored_wrong_ack": [
+          "verify:0",
+          "commit:0",
+          "ignored_wrong_ack:1"
+        ],
+        "blocked_substitution": [
+          "verify:0",
+          "commit:0",
+          "ack:0",
+          "blocked_substitution:0"
+        ]
+      },
+      "violations": [
+        "S2"
+      ],
+      "trace": [
+        "verify:0",
+        "commit:0",
+        "wrong_commit_ack_granted:0"
+      ],
+      "state": {
+        "phase": [
+          "G",
+          "R",
+          "R"
+        ],
+        "ledger": [
+          0
+        ],
+        "commits": [
+          [
+            0,
+            0,
+            true,
+            true
+          ]
+        ],
+        "sends": [],
+        "receipts": [
+          true,
+          false,
+          false
+        ],
+        "gen": 0,
+        "active": true,
+        "clock": 0,
+        "fence": true,
+        "actual": [
+          0
+        ],
+        "facts": [
+          0
+        ],
+        "verdict": [
+          "U"
+        ],
+        "ended": [
+          false,
+          false,
+          false
+        ],
+        "acked": [
+          false,
+          false,
+          false
+        ]
+      },
+      "expected_violation": "S2",
+      "control_detected": true
+    }
+  ]
+}

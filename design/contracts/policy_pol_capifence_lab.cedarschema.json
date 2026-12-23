@@ -1,0 +1,87 @@
+{
+  "": {
+    "entityTypes": {
+      "Role": {},
+      "User": {"memberOfTypes": ["Role"]}
+    },
+    "actions": {
+      "READ": {},
+      "WRITE_ADDITIVE": {},
+      "WRITE_MUTATE": {},
+      "DESTRUCTIVE": {},
+      "ADMIN": {},
+      "notion.page.read": {
+        "memberOf": [{"id": "READ"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["Notion::Page"],
+                      "context": {"type": "Record", "attributes": {}}}
+      },
+      "github.branch.create": {
+        "memberOf": [{"id": "WRITE_ADDITIVE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {"branch_name": {"type": "String", "required": false}}}}
+      },
+      "github.commit.create": {
+        "memberOf": [{"id": "WRITE_ADDITIVE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {"branch_name": {"type": "String", "required": false}}}}
+      },
+      "github.pull_request.create": {
+        "memberOf": [{"id": "WRITE_ADDITIVE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {}}}
+      },
+      "github.pull_request.merge": {
+        "memberOf": [{"id": "WRITE_MUTATE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {}}}
+      },
+      "github.branch.update": {
+        "memberOf": [{"id": "WRITE_MUTATE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {"branch_name": {"type": "String", "required": false}}}}
+      },
+      "github.repo.settings.update": {
+        "memberOf": [{"id": "ADMIN"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Repo"],
+                      "context": {"type": "Record", "attributes": {}}}
+      },
+      "github.gist.create": {
+        "memberOf": [{"id": "WRITE_ADDITIVE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["GitHub::Gist"],
+                      "context": {"type": "Record", "attributes": {"visibility": {"type": "String", "required": false}}}}
+      },
+      "postgresql.table.select": {
+        "memberOf": [{"id": "READ"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["Postgres::Table"],
+                      "context": {"type": "Record", "attributes": {}}}
+      },
+      "postgresql.table.drop": {
+        "memberOf": [{"id": "DESTRUCTIVE"}],
+        "appliesTo": {"principalTypes": ["User"], "resourceTypes": ["Postgres::Table"],
+                      "context": {"type": "Record", "attributes": {}}}
+      }
+    }
+  },
+  "Notion": {
+    "entityTypes": {
+      "Workspace": {},
+      "Page": {"memberOfTypes": ["Page", "Workspace"]}
+    },
+    "actions": {}
+  },
+  "GitHub": {
+    "entityTypes": {
+      "Installation": {},
+      "Repo": {"memberOfTypes": ["Installation"]},
+      "Gist": {"memberOfTypes": ["Installation"]}
+    },
+    "actions": {}
+  },
+  "Postgres": {
+    "entityTypes": {
+      "Database": {},
+      "Table": {"memberOfTypes": ["Database"]}
+    },
+    "actions": {}
+  }
+}

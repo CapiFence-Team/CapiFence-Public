@@ -1,0 +1,10 @@
+{
+  "small": 91400,
+  "invalid": 8,
+  "mutations": 5,
+  "large": 72,
+  "timed": 648,
+  "memory": 216,
+  "warmup": 216,
+  "authority_changes": 0
+}
